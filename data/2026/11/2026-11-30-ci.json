@@ -1,28 +1,89 @@
 {
-  "pulled_at_utc": "2026-11-30T13:28:08Z",
+  "pulled_at_utc": "2026-11-30T23:15:00Z",
   "accessed": "November 30, 2026",
-  "filtered_at_utc": "2026-11-30T13:32:38Z",
+  "filtered_at_utc": "2026-11-30T23:20:21Z",
   "filter": "manual_title_review_terrorism_or_CI",
   "source_file": "newspull_merged.json",
-  "source_article_count": 2271,
-  "article_count": 358,
-  "dropped_count": 1913,
+  "source_article_count": 2275,
+  "article_count": 367,
+  "dropped_count": 1908,
   "term_count": 25,
   "note": "Title-only CI/terrorism screen. Transactional contract/award/market pieces excluded. Biztoc dropped.",
   "results": [
     {
       "query": "(Drone OR UAS OR UAV) AND (\"drone attack\" OR \"drone strike\" OR incursion OR \"hostile drone\" OR \"counter-UAS\" OR airport OR substation OR border OR port)",
-      "count": 8,
+      "count": 12,
       "error": null,
       "articles": [
         {
-          "author": "feedfeeder",
-          "title": "U.S. repelled drone incursion at British air base - The Washington Post",
-          "outlet": "Slashdot.org",
+          "author": "Robert Greenall",
+          "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+          "outlet": "BBC News",
           "published": "November 29, 2026",
-          "publishedAt": "2026-11-29T06:32:48Z",
-          "link": "https://slashdot.org/firehose.pl?op=view&id=186903821",
-          "citation": "(U) feedfeeder. \"U.S. repelled drone incursion at British air base - The Washington Post.\" Slashdot.org, November 29, 2026. https://slashdot.org/firehose.pl?op=view&id=186903821. Accessed November 30, 2026.",
+          "publishedAt": "2026-11-29T21:25:49Z",
+          "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
+          "citation": "(U) Robert Greenall. \"Houthis say they targeted Saudi gas facilities and port of Jeddah.\" BBC News, November 29, 2026. https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Jim Hoft",
+          "title": "PM Meloni Excoriates Zelensky Following Ukrainian Drone Attack on Libyan Port in Globalist Attempt to Ignite World War III",
+          "outlet": "Thegatewaypundit.com",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T21:00:05Z",
+          "link": "https://www.thegatewaypundit.com/2026/11/pm-meloni-excoriates-zelensky-following-ukrainian-drone-attack/",
+          "citation": "(U) Jim Hoft. \"PM Meloni Excoriates Zelensky Following Ukrainian Drone Attack on Libyan Port in Globalist Attempt to Ignite World War III.\" Thegatewaypundit.com, November 29, 2026. https://www.thegatewaypundit.com/2026/11/pm-meloni-excoriates-zelensky-following-ukrainian-drone-attack/. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bdrone (attack|strike|incursion|sighting)\\b"
+          ]
+        },
+        {
+          "author": "MUNIR AHMED Associated Press, SAMY MAGDY Associated Press",
+          "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+          "outlet": "Abcnews.com",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T18:52:24Z",
+          "link": "https://abcnews.com/Business/wireStory/pakistan-send-troops-saudi-arabia-strengthen-defenses-after-138517544",
+          "citation": "(U) MUNIR AHMED Associated Press, SAMY MAGDY Associated Press. \"Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks.\" Abcnews.com, November 29, 2026. https://abcnews.com/Business/wireStory/pakistan-send-troops-saudi-arabia-strengthen-defenses-after-138517544. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Eric G",
+          "title": "Quantum Systems Breaks World Speed Record with Its Counter-UAS Technology Demonstrator, Reaching 727 km/h",
+          "outlet": "Soldiersystems.net",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T18:00:00Z",
+          "link": "https://soldiersystems.net/2026/11/29/quantum-systems-breaks-world-speed-record-with-its-counter-uas-technology-demonstrator-reaching-727-km-h/",
+          "citation": "(U) Eric G. \"Quantum Systems Breaks World Speed Record with Its Counter-UAS Technology Demonstrator, Reaching 727 km/h.\" Soldiersystems.net, November 29, 2026. https://soldiersystems.net/2026/11/29/quantum-systems-breaks-world-speed-record-with-its-counter-uas-technology-demonstrator-reaching-727-km-h/. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bcounter-?uas\\b",
+            "\\buas\\b"
+          ]
+        },
+        {
+          "author": "Yitz Goldberg",
+          "title": "Saudi Arabia strikes Houthi targets as rebel group threatens Red Sea ports",
+          "outlet": "Israelnationalnews.com",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T15:33:00Z",
+          "link": "https://www.israelnationalnews.com/news/437382",
+          "citation": "(U) Yitz Goldberg. \"Saudi Arabia strikes Houthi targets as rebel group threatens Red Sea ports.\" Israelnationalnews.com, November 29, 2026. https://www.israelnationalnews.com/news/437382. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Cassandra MacDonald",
+          "title": "Elon Musk Was Reportedly Furious After Iran Used Starlink to Help Kill Six US Troops in Kuwait Drone Strike",
+          "outlet": "Thegatewaypundit.com",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T15:30:52Z",
+          "link": "https://www.thegatewaypundit.com/2026/11/elon-musk-is-reportedly-furious-after-iran-used/",
+          "citation": "(U) Cassandra MacDonald. \"Elon Musk Was Reportedly Furious After Iran Used Starlink to Help Kill Six US Troops in Kuwait Drone Strike.\" Thegatewaypundit.com, November 29, 2026. https://www.thegatewaypundit.com/2026/11/elon-musk-is-reportedly-furious-after-iran-used/. Accessed November 30, 2026.",
           "ci_match_patterns": [
             "\\bdrone (attack|strike|incursion|sighting)\\b"
           ]
@@ -99,26 +160,26 @@
             "\\bisis\\b",
             "\\bhouthi(s)?\\b"
           ]
-        },
-        {
-          "author": "Tom Cotterill",
-          "title": "Meloni warns Kyiv that war 'cannot spread to the Mediterranean' after bombing of Russian warship in Libya",
-          "outlet": "Dailymail.com",
-          "published": "November 27, 2026",
-          "publishedAt": "2026-11-27T13:51:09Z",
-          "link": "https://www.dailymail.com/news/article-16326607/Meloni-warns-Kyiv-war-spread-Mediterranean-Russian-warship-Libya.html",
-          "citation": "(U) Tom Cotterill. \"Meloni warns Kyiv that war 'cannot spread to the Mediterranean' after bombing of Russian warship in Libya.\" Dailymail.com, November 27, 2026. https://www.dailymail.com/news/article-16326607/Meloni-warns-Kyiv-war-spread-Mediterranean-Russian-warship-Libya.html. Accessed November 30, 2026.",
-          "ci_match_patterns": [
-            "\\bbombing\\b"
-          ]
         }
       ]
     },
     {
       "query": "(Bombing OR explosion OR IED OR \"improvised explosive device\") AND (plot OR arrested OR detonat OR foiled OR blast OR VBIED)",
-      "count": 8,
+      "count": 9,
       "error": null,
       "articles": [
+        {
+          "author": "Hurriyet Daily News Staff",
+          "title": "Foreign-made kamikaze drone crashes in Rize",
+          "outlet": "Hurriyet Daily News",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T13:51:47Z",
+          "link": "https://www.hurriyetdailynews.com/foreign-made-kamikaze-drone-crashes-in-rize-229976",
+          "citation": "(U) Hurriyet Daily News Staff. \"Foreign-made kamikaze drone crashes in Rize.\" Hurriyet Daily News, November 29, 2026. https://www.hurriyetdailynews.com/foreign-made-kamikaze-drone-crashes-in-rize-229976. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bkamikaze drone\\b"
+          ]
+        },
         {
           "author": "Protothema.gr Staff",
           "title": "Europe faces growing risk of deadly Russian sabotage, with Poland and Germany at the centre of the warning",
@@ -1176,9 +1237,33 @@
     },
     {
       "query": "(CBRN OR chemical OR biological OR radiological OR nuclear) AND (weapon OR plot OR attack OR seized OR ricin OR \"dirty bomb\")",
-      "count": 4,
+      "count": 5,
       "error": null,
       "articles": [
+        {
+          "author": "Cassandra MacDonald",
+          "title": "Elon Musk Was Reportedly Furious After Iran Used Starlink to Help Kill Six US Troops in Kuwait Drone Strike",
+          "outlet": "Thegatewaypundit.com",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T15:30:52Z",
+          "link": "https://www.thegatewaypundit.com/2026/11/elon-musk-is-reportedly-furious-after-iran-used/",
+          "citation": "(U) Cassandra MacDonald. \"Elon Musk Was Reportedly Furious After Iran Used Starlink to Help Kill Six US Troops in Kuwait Drone Strike.\" Thegatewaypundit.com, November 29, 2026. https://www.thegatewaypundit.com/2026/11/elon-musk-is-reportedly-furious-after-iran-used/. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bdrone (attack|strike|incursion|sighting)\\b"
+          ]
+        },
+        {
+          "author": "Azhar Sukri",
+          "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+          "outlet": "CNBC",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T13:36:33Z",
+          "link": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+          "citation": "(U) Azhar Sukri. \"Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports.\" CNBC, November 29, 2026. https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
         {
           "author": "RT",
           "title": "Retired Ukrainian colonel suggests using Chernobyl waste for ‘dirty bomb’ on Russia (VIDEO)",
@@ -1214,34 +1299,34 @@
           "ci_match_patterns": [
             "\\bsabotage\\b"
           ]
-        },
-        {
-          "author": "SAMYA KULLAB Associated Press, ELISE MORTON Associated Press",
-          "title": "Zelenskyy warns of imminent major Russian attack on Ukraine’s power grid",
-          "outlet": "Abcnews.com",
-          "published": "November 27, 2026",
-          "publishedAt": "2026-11-27T07:21:00Z",
-          "link": "https://abcnews.com/International/wireStory/zelenskyy-warns-imminent-major-russian-attack-ukraines-power-138468250",
-          "citation": "(U) SAMYA KULLAB Associated Press, ELISE MORTON Associated Press. \"Zelenskyy warns of imminent major Russian attack on Ukraine’s power grid.\" Abcnews.com, November 27, 2026. https://abcnews.com/International/wireStory/zelenskyy-warns-imminent-major-russian-attack-ukraines-power-138468250. Accessed November 30, 2026.",
-          "ci_match_patterns": [
-            "\\bpower grid\\b"
-          ]
         }
       ]
     },
     {
       "query": "(Cyberattack OR SCADA OR \"Industrial Control Systems\") AND (hack OR ransomware OR breach OR sabotage OR outage OR \"water utility\" OR \"power grid\")",
-      "count": 40,
+      "count": 37,
       "error": null,
       "articles": [
         {
-          "author": "feedfeeder",
-          "title": "UK cyberattack disrupts access to pension and benefit services - DW.com",
-          "outlet": "Slashdot.org",
+          "author": "Michael",
+          "title": "The U.S. Government Has Developed A Plan For A Catastrophic Level 5 “Black” Cyberattack",
+          "outlet": "Theeconomiccollapseblog.com",
           "published": "November 29, 2026",
-          "publishedAt": "2026-11-29T11:33:39Z",
-          "link": "https://slashdot.org/firehose.pl?op=view&id=186905375",
-          "citation": "(U) feedfeeder. \"UK cyberattack disrupts access to pension and benefit services - DW.com.\" Slashdot.org, November 29, 2026. https://slashdot.org/firehose.pl?op=view&id=186905375. Accessed November 30, 2026.",
+          "publishedAt": "2026-11-29T21:00:47Z",
+          "link": "http://theeconomiccollapseblog.com/the-u-s-government-has-developed-a-plan-for-a-catastrophic-level-5-black-cyberattack/",
+          "citation": "(U) Michael. \"The U.S. Government Has Developed A Plan For A Catastrophic Level 5 “Black” Cyberattack.\" Theeconomiccollapseblog.com, November 29, 2026. http://theeconomiccollapseblog.com/the-u-s-government-has-developed-a-plan-for-a-catastrophic-level-5-black-cyberattack/. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Amy Furr",
+          "title": "College Board: Cyberattack Involved 'Sophisticated AI Tools' Targeting Millions of Students",
+          "outlet": "Breitbart News",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T15:20:45Z",
+          "link": "https://www.breitbart.com/tech/2026/11/29/college-board-cyberattack-involved-sophisticated-ai-tools-targeting-millions-of-students/",
+          "citation": "(U) Amy Furr. \"College Board: Cyberattack Involved 'Sophisticated AI Tools' Targeting Millions of Students.\" Breitbart News, November 29, 2026. https://www.breitbart.com/tech/2026/11/29/college-board-cyberattack-involved-sophisticated-ai-tools-targeting-millions-of-students/. Accessed November 30, 2026.",
           "ci_match_patterns": [
             "\\bcyber ?attack\\b"
           ]
@@ -1665,54 +1750,6 @@
           "ci_match_patterns": [
             "\\bcyber ?attack\\b"
           ]
-        },
-        {
-          "author": "Andrew Dyer",
-          "title": "El Cajon cyberattack includes sensitive financial and police records, hackers say",
-          "outlet": "KPBS",
-          "published": "November 25, 2026",
-          "publishedAt": "2026-11-25T02:20:56Z",
-          "link": "https://www.kpbs.org/news/public-safety/2026/11/24/el-cajon-cyberattack-includes-sensitive-financial-and-police-records-hackers-say",
-          "citation": "(U) Andrew Dyer. \"El Cajon cyberattack includes sensitive financial and police records, hackers say.\" KPBS, November 25, 2026. https://www.kpbs.org/news/public-safety/2026/11/24/el-cajon-cyberattack-includes-sensitive-financial-and-police-records-hackers-say. Accessed November 30, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Vijaya Srivastava",
-          "title": "CIA hit by cyberattack amid string of US government system disruptions: Report",
-          "outlet": "The Times of India",
-          "published": "November 25, 2026",
-          "publishedAt": "2026-11-25T00:13:16Z",
-          "link": "https://timesofindia.indiatimes.com/world/us/cia-hit-by-cyberattack-amid-string-of-us-government-system-disruptions/articleshow/136144559.cms",
-          "citation": "(U) Vijaya Srivastava. \"CIA hit by cyberattack amid string of US government system disruptions: Report.\" The Times of India, November 25, 2026. https://timesofindia.indiatimes.com/world/us/cia-hit-by-cyberattack-amid-string-of-us-government-system-disruptions/articleshow/136144559.cms. Accessed November 30, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Cointelegraph by Felix Ng",
-          "title": "Hackers breach CIA intelligence network in latest US cyberattack",
-          "outlet": "Cointelegraph",
-          "published": "November 24, 2026",
-          "publishedAt": "2026-11-24T23:48:16Z",
-          "link": "https://cointelegraph.com/news/hackers-breach-cia-intelligence-network-in-latest-us-cyberattack",
-          "citation": "(U) Cointelegraph by Felix Ng. \"Hackers breach CIA intelligence network in latest US cyberattack.\" Cointelegraph, November 24, 2026. https://cointelegraph.com/news/hackers-breach-cia-intelligence-network-in-latest-us-cyberattack. Accessed November 30, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "AP- PTI",
-          "title": "CIA’s open-source intelligence system breached in cyberattack; no classified data involved",
-          "outlet": "BusinessLine",
-          "published": "November 24, 2026",
-          "publishedAt": "2026-11-24T23:34:37Z",
-          "link": "https://www.thehindubusinessline.com/news/world/cias-open-source-intelligence-system-breached-in-cyberattack-no-classified-data-involved/article71740205.ece",
-          "citation": "(U) AP- PTI. \"CIA’s open-source intelligence system breached in cyberattack; no classified data involved.\" BusinessLine, November 24, 2026. https://www.thehindubusinessline.com/news/world/cias-open-source-intelligence-system-breached-in-cyberattack-no-classified-data-involved/article71740205.ece. Accessed November 30, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
         }
       ]
     },
@@ -1864,9 +1901,45 @@
     },
     {
       "query": "(Terrorism OR terrorist OR \"extremist group\") AND (plot OR arrested OR charged OR foiled OR bombing) NOT memorial NOT anniversary",
-      "count": 19,
+      "count": 20,
       "error": null,
       "articles": [
+        {
+          "author": "Last Updated: 7 minutes ago",
+          "title": "Toronto police and security units shut down event allegedly run by terrorist group",
+          "outlet": "CBC News",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T22:38:59Z",
+          "link": "https://www.cbc.ca/news/canada/toronto/toronto-police-terrorism-masar-badil-9.7441226",
+          "citation": "(U) Last Updated: 7 minutes ago. \"Toronto police and security units shut down event allegedly run by terrorist group.\" CBC News, November 29, 2026. https://www.cbc.ca/news/canada/toronto/toronto-police-terrorism-masar-badil-9.7441226. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
+        {
+          "author": "Israelnationalnews.com Staff",
+          "title": "Zamir orders soldiers involved in extremist violence stripped of their weapons",
+          "outlet": "Israelnationalnews.com",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T16:24:46Z",
+          "link": "https://www.israelnationalnews.com/news/437387",
+          "citation": "(U) Israelnationalnews.com Staff. \"Zamir orders soldiers involved in extremist violence stripped of their weapons.\" Israelnationalnews.com, November 29, 2026. https://www.israelnationalnews.com/news/437387. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bextremist(s| group)?\\b"
+          ]
+        },
+        {
+          "author": "John Nichols Katrina vanden Heuvel",
+          "title": "‘Defending Human Rights Is Not Terrorism’",
+          "outlet": "Thenation.com",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T14:09:55Z",
+          "link": "https://www.thenation.com/article/world/francesca-albanese-interviewer-republish/",
+          "citation": "(U) John Nichols Katrina vanden Heuvel. \"‘Defending Human Rights Is Not Terrorism’.\" Thenation.com, November 29, 2026. https://www.thenation.com/article/world/francesca-albanese-interviewer-republish/. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
         {
           "author": "Jasmine Baehr",
           "title": "Fort Hood terrorist fights Texas transfer as feds call last-minute execution challenge 'meritless'",
@@ -2074,30 +2147,6 @@
           "ci_match_patterns": [
             "\\bal[- ]?qaeda\\b"
           ]
-        },
-        {
-          "author": "Duncan Gardham",
-          "title": "Boy, 13, stabbed in 'terrorist' classroom rampage asked teacher: 'Am I going to die?', court told",
-          "outlet": "Dailymail.com",
-          "published": "November 26, 2026",
-          "publishedAt": "2026-11-26T15:52:16Z",
-          "link": "https://www.dailymail.com/news/article-16324787/Boy-13-stabbed-terrorist-classroom-rampage-asked-teacher-going-die-court-told.html",
-          "citation": "(U) Duncan Gardham. \"Boy, 13, stabbed in 'terrorist' classroom rampage asked teacher: 'Am I going to die?', court told.\" Dailymail.com, November 26, 2026. https://www.dailymail.com/news/article-16324787/Boy-13-stabbed-terrorist-classroom-rampage-asked-teacher-going-die-court-told.html. Accessed November 30, 2026.",
-          "ci_match_patterns": [
-            "\\bterroris(m|t|ts)\\b"
-          ]
-        },
-        {
-          "author": "Prachi Kumawat",
-          "title": "Ex-terrorist wanted in 13 cases, including SPO killing, arrested in Jammu and Kashmir after more than 2 decades on run",
-          "outlet": "The Times of India",
-          "published": "November 26, 2026",
-          "publishedAt": "2026-11-26T13:00:57Z",
-          "link": "https://timesofindia.indiatimes.com/city/srinagar/ex-terrorist-wanted-in-13-cases-including-spo-killing-arrested-in-jammu-and-kashmir-after-more-than-two-decades-on-the-run/articleshow/136191669.cms",
-          "citation": "(U) Prachi Kumawat. \"Ex-terrorist wanted in 13 cases, including SPO killing, arrested in Jammu and Kashmir after more than 2 decades on run.\" The Times of India, November 26, 2026. https://timesofindia.indiatimes.com/city/srinagar/ex-terrorist-wanted-in-13-cases-including-spo-killing-arrested-in-jammu-and-kashmir-after-more-than-two-decades-on-the-run/articleshow/136191669.cms. Accessed November 30, 2026.",
-          "ci_match_patterns": [
-            "\\bterroris(m|t|ts)\\b"
-          ]
         }
       ]
     },
@@ -2218,9 +2267,22 @@
     },
     {
       "query": "\"Emerging threats\" AND (infrastructure OR drone OR cyber OR terrorism OR \"data center\")",
-      "count": 8,
+      "count": 9,
       "error": null,
       "articles": [
+        {
+          "author": "Eric G",
+          "title": "Quantum Systems Breaks World Speed Record with Its Counter-UAS Technology Demonstrator, Reaching 727 km/h",
+          "outlet": "Soldiersystems.net",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T18:00:00Z",
+          "link": "https://soldiersystems.net/2026/11/29/quantum-systems-breaks-world-speed-record-with-its-counter-uas-technology-demonstrator-reaching-727-km-h/",
+          "citation": "(U) Eric G. \"Quantum Systems Breaks World Speed Record with Its Counter-UAS Technology Demonstrator, Reaching 727 km/h.\" Soldiersystems.net, November 29, 2026. https://soldiersystems.net/2026/11/29/quantum-systems-breaks-world-speed-record-with-its-counter-uas-technology-demonstrator-reaching-727-km-h/. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bcounter-?uas\\b",
+            "\\buas\\b"
+          ]
+        },
         {
           "author": "Databricks Threat Research, Alessandra Rizzo, Panos Sakkos, Ariel Ropek",
           "title": "What 5,400 Malicious npm Packages Reveal about Software Supply Chain Risk in 2026",
@@ -2352,9 +2414,45 @@
     },
     {
       "query": "(pipeline OR refinery OR LNG OR tanker OR \"oil port\") AND (attack OR strike OR sabotage OR drone OR missile)",
-      "count": 16,
+      "count": 15,
       "error": null,
       "articles": [
+        {
+          "author": "RT",
+          "title": "Pakistan deploys troops to Saudi Arabia over escalating Houthi conflict",
+          "outlet": "Rt-english.com",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T17:51:52Z",
+          "link": "https://rt-english.com/news/649478-pakistan-deploys-troops-saudi-houthis/",
+          "citation": "(U) RT. \"Pakistan deploys troops to Saudi Arabia over escalating Houthi conflict.\" Rt-english.com, November 29, 2026. https://rt-english.com/news/649478-pakistan-deploys-troops-saudi-houthis/. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Yitz Goldberg",
+          "title": "Saudi Arabia strikes Houthi targets as rebel group threatens Red Sea ports",
+          "outlet": "Israelnationalnews.com",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T15:33:00Z",
+          "link": "https://www.israelnationalnews.com/news/437382",
+          "citation": "(U) Yitz Goldberg. \"Saudi Arabia strikes Houthi targets as rebel group threatens Red Sea ports.\" Israelnationalnews.com, November 29, 2026. https://www.israelnationalnews.com/news/437382. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Azhar Sukri",
+          "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+          "outlet": "CNBC",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T13:36:33Z",
+          "link": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+          "citation": "(U) Azhar Sukri. \"Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports.\" CNBC, November 29, 2026. https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
         {
           "author": "The Associated Press",
           "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
@@ -2500,63 +2598,110 @@
             "\\brefiner(y|ies)\\b",
             "\\bhouthi(s)?\\b"
           ]
-        },
-        {
-          "author": "Al Jazeera Staff",
-          "title": "Attack on Saudi’s Jazan refinery kills one person, disrupts operations",
-          "outlet": "Al Jazeera English",
-          "published": "November 26, 2026",
-          "publishedAt": "2026-11-26T20:34:34Z",
-          "link": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations",
-          "citation": "(U) Al Jazeera Staff. \"Attack on Saudi’s Jazan refinery kills one person, disrupts operations.\" Al Jazeera English, November 26, 2026. https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations. Accessed November 30, 2026.",
-          "ci_match_patterns": [
-            "\\brefiner(y|ies)\\b"
-          ]
-        },
-        {
-          "author": "RT",
-          "title": "Ukrainian drone attack injures four, causes oil spill in southern Russia",
-          "outlet": "Rt-english.com",
-          "published": "November 26, 2026",
-          "publishedAt": "2026-11-26T19:38:52Z",
-          "link": "https://rt-english.com/russia/649399-ukraine-drone-russia-oil-spill/",
-          "citation": "(U) RT. \"Ukrainian drone attack injures four, causes oil spill in southern Russia.\" Rt-english.com, November 26, 2026. https://rt-english.com/russia/649399-ukraine-drone-russia-oil-spill/. Accessed November 30, 2026.",
-          "ci_match_patterns": [
-            "\\bdrone (attack|strike|incursion|sighting)\\b"
-          ]
-        },
-        {
-          "author": "CNA Staff",
-          "title": "Saudi-led coalition says Houthis attacked Aramco's Jazan refinery",
-          "outlet": "CNA",
-          "published": "November 26, 2026",
-          "publishedAt": "2026-11-26T18:48:07Z",
-          "link": "https://www.channelnewsasia.com/world/saudi-led-coalition-says-houthis-attacked-aramcos-jazan-refinery-6585881",
-          "citation": "(U) CNA Staff. \"Saudi-led coalition says Houthis attacked Aramco's Jazan refinery.\" CNA, November 26, 2026. https://www.channelnewsasia.com/world/saudi-led-coalition-says-houthis-attacked-aramcos-jazan-refinery-6585881. Accessed November 30, 2026.",
-          "ci_match_patterns": [
-            "\\brefiner(y|ies)\\b",
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Robert McGreevy",
-          "title": "Bangkok oil refinery explosion injures at least 9, Thailand company monitoring air quality",
-          "outlet": "Fox News",
-          "published": "November 26, 2026",
-          "publishedAt": "2026-11-26T18:21:59Z",
-          "link": "https://www.foxnews.com/world/bangkok-oil-refinery-explosion-injures-least-9-thailand-company-monitoring-air-quality",
-          "citation": "(U) Robert McGreevy. \"Bangkok oil refinery explosion injures at least 9, Thailand company monitoring air quality.\" Fox News, November 26, 2026. https://www.foxnews.com/world/bangkok-oil-refinery-explosion-injures-least-9-thailand-company-monitoring-air-quality. Accessed November 30, 2026.",
-          "ci_match_patterns": [
-            "\\brefiner(y|ies)\\b"
-          ]
         }
       ]
     },
     {
       "query": "(ISIS OR \"Islamic State\" OR \"al-Qaeda\" OR \"al-Shabaab\" OR Houthi OR Houthis) AND (attack OR plot OR claimed OR drone OR missile)",
-      "count": 34,
+      "count": 39,
       "error": null,
       "articles": [
+        {
+          "author": "Robert Greenall",
+          "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+          "outlet": "BBC News",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T21:25:49Z",
+          "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
+          "citation": "(U) Robert Greenall. \"Houthis say they targeted Saudi gas facilities and port of Jeddah.\" BBC News, November 29, 2026. https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "MUNIR AHMED Associated Press, SAMY MAGDY Associated Press",
+          "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+          "outlet": "Abcnews.com",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T18:52:24Z",
+          "link": "https://abcnews.com/Business/wireStory/pakistan-send-troops-saudi-arabia-strengthen-defenses-after-138517544",
+          "citation": "(U) MUNIR AHMED Associated Press, SAMY MAGDY Associated Press. \"Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks.\" Abcnews.com, November 29, 2026. https://abcnews.com/Business/wireStory/pakistan-send-troops-saudi-arabia-strengthen-defenses-after-138517544. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Save Comments Share Aa + Text Size Small Medium Large Print",
+          "title": "Pakistan to send troops to Saudi Arabia for defence amid Houthi attacks",
+          "outlet": "The Times of India",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T18:51:12Z",
+          "link": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-to-send-troops-to-saudi-arabia-for-defence-amid-houthi-attacks/articleshow/136274660.cms",
+          "citation": "(U) Save Comments Share Aa + Text Size Small Medium Large Print. \"Pakistan to send troops to Saudi Arabia for defence amid Houthi attacks.\" The Times of India, November 29, 2026. https://timesofindia.indiatimes.com/world/pakistan/pakistan-to-send-troops-to-saudi-arabia-for-defence-amid-houthi-attacks/articleshow/136274660.cms. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "RT",
+          "title": "Pakistan deploys troops to Saudi Arabia over escalating Houthi conflict",
+          "outlet": "Rt-english.com",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T17:51:52Z",
+          "link": "https://rt-english.com/news/649478-pakistan-deploys-troops-saudi-houthis/",
+          "citation": "(U) RT. \"Pakistan deploys troops to Saudi Arabia over escalating Houthi conflict.\" Rt-english.com, November 29, 2026. https://rt-english.com/news/649478-pakistan-deploys-troops-saudi-houthis/. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Yitz Goldberg",
+          "title": "Saudi Arabia strikes Houthi targets as rebel group threatens Red Sea ports",
+          "outlet": "Israelnationalnews.com",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T15:33:00Z",
+          "link": "https://www.israelnationalnews.com/news/437382",
+          "citation": "(U) Yitz Goldberg. \"Saudi Arabia strikes Houthi targets as rebel group threatens Red Sea ports.\" Israelnationalnews.com, November 29, 2026. https://www.israelnationalnews.com/news/437382. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Reuters",
+          "title": "Houthis Threaten Saudi Red Sea Ports As Coalition Mounts ‘Military Response’",
+          "outlet": "gcaptain.com",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T15:08:11Z",
+          "link": "https://gcaptain.com/houthis-threaten-saudi-red-sea-ports-as-coalition-mounts-military-response/",
+          "citation": "(U) Reuters. \"Houthis Threaten Saudi Red Sea Ports As Coalition Mounts ‘Military Response’.\" gcaptain.com, November 29, 2026. https://gcaptain.com/houthis-threaten-saudi-red-sea-ports-as-coalition-mounts-military-response/. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Al Jazeera Staff",
+          "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
+          "outlet": "Al Jazeera English",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T13:40:35Z",
+          "link": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan",
+          "citation": "(U) Al Jazeera Staff. \"‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan.\" Al Jazeera English, November 29, 2026. https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Azhar Sukri",
+          "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+          "outlet": "CNBC",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T13:36:33Z",
+          "link": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+          "citation": "(U) Azhar Sukri. \"Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports.\" CNBC, November 29, 2026. https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
         {
           "author": "Rached El-Moctar",
           "title": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
@@ -2930,43 +3075,6 @@
           "ci_match_patterns": [
             "\\bhouthi(s)?\\b"
           ]
-        },
-        {
-          "author": "AP",
-          "title": "Saudi airstrikes hit Yemen, kill four as Houthi attacks target oil sites",
-          "outlet": "Business Standard",
-          "published": "November 27, 2026",
-          "publishedAt": "2026-11-27T02:23:28Z",
-          "link": "https://www.business-standard.com/world-news/saudi-airstrikes-hit-yemen-kill-four-as-houthi-attacks-target-oil-sites-126112700040_1.html",
-          "citation": "(U) AP. \"Saudi airstrikes hit Yemen, kill four as Houthi attacks target oil sites.\" Business Standard, November 27, 2026. https://www.business-standard.com/world-news/saudi-airstrikes-hit-yemen-kill-four-as-houthi-attacks-target-oil-sites-126112700040_1.html. Accessed November 30, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "team1",
-          "title": "Nepali dies in Houthis’ attack in Saudi Arabia",
-          "outlet": "Peoplesreview.com.np",
-          "published": "November 27, 2026",
-          "publishedAt": "2026-11-27T02:20:00Z",
-          "link": "https://peoplesreview.com.np/2026/11/27/nepali-dies-in-houthis-attack-in-saudi-arabia/",
-          "citation": "(U) team1. \"Nepali dies in Houthis’ attack in Saudi Arabia.\" Peoplesreview.com.np, November 27, 2026. https://peoplesreview.com.np/2026/11/27/nepali-dies-in-houthis-attack-in-saudi-arabia/. Accessed November 30, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Veer Sharma",
-          "title": "Oil Price Today (November 27): Brent crude above $96 as Houthis target Saudi refinery in fresh attack. What are experts saying?",
-          "outlet": "Economictimes.com",
-          "published": "November 27, 2026",
-          "publishedAt": "2026-11-27T02:15:13Z",
-          "link": "https://m.economictimes.com/markets/commodities/news/oil-price-today-november-27-brent-crude-above-96-as-houthis-target-saudi-refinery-in-fresh-attack-what-are-experts-saying/articleshow/136207117.cms",
-          "citation": "(U) Veer Sharma. \"Oil Price Today (November 27): Brent crude above $96 as Houthis target Saudi refinery in fresh attack. What are experts saying?.\" Economictimes.com, November 27, 2026. https://m.economictimes.com/markets/commodities/news/oil-price-today-november-27-brent-crude-above-96-as-houthis-target-saudi-refinery-in-fresh-attack-what-are-experts-saying/articleshow/136207117.cms. Accessed November 30, 2026.",
-          "ci_match_patterns": [
-            "\\brefiner(y|ies)\\b",
-            "\\bhouthi(s)?\\b"
-          ]
         }
       ]
     },
@@ -2994,6 +3102,18 @@
       "count": 20,
       "error": null,
       "articles": [
+        {
+          "author": "Michael",
+          "title": "The U.S. Government Has Developed A Plan For A Catastrophic Level 5 “Black” Cyberattack",
+          "outlet": "Theeconomiccollapseblog.com",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T21:00:47Z",
+          "link": "http://theeconomiccollapseblog.com/the-u-s-government-has-developed-a-plan-for-a-catastrophic-level-5-black-cyberattack/",
+          "citation": "(U) Michael. \"The U.S. Government Has Developed A Plan For A Catastrophic Level 5 “Black” Cyberattack.\" Theeconomiccollapseblog.com, November 29, 2026. http://theeconomiccollapseblog.com/the-u-s-government-has-developed-a-plan-for-a-catastrophic-level-5-black-cyberattack/. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
         {
           "author": "Breitbart London",
           "title": "Major UK Gov't Ministry Hit With Deliberate Cyberattack",
@@ -3222,18 +3342,6 @@
           "ci_match_patterns": [
             "\\bcritical infrastructure\\b"
           ]
-        },
-        {
-          "author": "Chris Melore, Stacy Liberatore",
-          "title": "I was the White House tech chief... the Trump administration must brace itself. A new, more devastating cyber crisis is looming and this is where America's enemies will hit next",
-          "outlet": "Dailymail.com",
-          "published": "November 21, 2026",
-          "publishedAt": "2026-11-21T18:26:18Z",
-          "link": "https://www.dailymail.com/sciencetech/article-16308573/white-house-tech-advisor-cyberattack-warning.html",
-          "citation": "(U) Chris Melore, Stacy Liberatore. \"I was the White House tech chief... the Trump administration must brace itself. A new, more devastating cyber crisis is looming and this is where America's enemies will hit next.\" Dailymail.com, November 21, 2026. https://www.dailymail.com/sciencetech/article-16308573/white-house-tech-advisor-cyberattack-warning.html. Accessed November 30, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
         }
       ]
     },
@@ -3429,9 +3537,21 @@
     },
     {
       "query": "(Espionage OR \"murder for hire\" OR assassination OR \"finance terrorism\" OR \"material support\") AND (charged OR indictment OR arrested OR plot OR expelled OR diplomat OR \"trade secret\" OR classified)",
-      "count": 12,
+      "count": 11,
       "error": null,
       "articles": [
+        {
+          "author": "Holly Williams",
+          "title": "Honey traps: The oldest espionage tactic",
+          "outlet": "CBS News",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T14:46:45Z",
+          "link": "https://www.cbsnews.com/news/honey-traps-the-oldest-espionage-tactic/",
+          "citation": "(U) Holly Williams. \"Honey traps: The oldest espionage tactic.\" CBS News, November 29, 2026. https://www.cbsnews.com/news/honey-traps-the-oldest-espionage-tactic/. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bespionage\\b"
+          ]
+        },
         {
           "author": "Al Jazeera English Staff",
           "title": "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
@@ -3550,31 +3670,6 @@
           "citation": "(U) ET Bureau. \"'Security was removed on purpose': Rahul Gandhi alleges plot behind Rajiv Gandhi's assassination.\" Economictimes.com, November 24, 2026. https://m.economictimes.com/news/politics-and-nation/security-was-removed-on-purpose-rahul-gandhi-alleges-plot-behind-rajiv-gandhis-assassination/articleshow/136140353.cms. Accessed November 30, 2026.",
           "ci_match_patterns": [
             "\\bassassination\\b"
-          ]
-        },
-        {
-          "author": "Karan Manral",
-          "title": "UK warns British firms supporting Ukraine of potential Russian sabotage attacks",
-          "outlet": "The Times of India",
-          "published": "November 24, 2026",
-          "publishedAt": "2026-11-24T14:55:09Z",
-          "link": "https://timesofindia.indiatimes.com/world/europe/uk-warns-british-firms-supporting-ukraine-of-potential-russian-sabotage-attacks/articleshow/136133842.cms",
-          "citation": "(U) Karan Manral. \"UK warns British firms supporting Ukraine of potential Russian sabotage attacks.\" The Times of India, November 24, 2026. https://timesofindia.indiatimes.com/world/europe/uk-warns-british-firms-supporting-ukraine-of-potential-russian-sabotage-attacks/articleshow/136133842.cms. Accessed November 30, 2026.",
-          "ci_match_patterns": [
-            "\\bsabotage\\b"
-          ]
-        },
-        {
-          "author": "Newsroom",
-          "title": "“If we do not respond, Putin’s pressure will intensify”: Relentless cyberattacks, assassination plots and missiles in the sky are shaking Europe",
-          "outlet": "Protothema.gr",
-          "published": "November 24, 2026",
-          "publishedAt": "2026-11-24T14:27:15Z",
-          "link": "https://en.protothema.gr/2026/11/24/if-we-do-not-respond-putins-pressure-will-intensify-relentless-cyberattacks-assassination-plots-and-missiles-in-the-sky-are-shaking-europe/",
-          "citation": "(U) Newsroom. \"“If we do not respond, Putin’s pressure will intensify”: Relentless cyberattacks, assassination plots and missiles in the sky are shaking Europe.\" Protothema.gr, November 24, 2026. https://en.protothema.gr/2026/11/24/if-we-do-not-respond-putins-pressure-will-intensify-relentless-cyberattacks-assassination-plots-and-missiles-in-the-sky-are-shaking-europe/. Accessed November 30, 2026.",
-          "ci_match_patterns": [
-            "\\bassassination\\b",
-            "\\bassassination plots?\\b"
           ]
         }
       ]
@@ -3881,9 +3976,21 @@
     },
     {
       "query": "(\"Chinese intelligence\" OR MSS OR \"Ministry of State Security\" OR Guoanbu OR MSSA OR \"United Front\" OR \"PLA intelligence\") AND (charged OR plot OR arrest OR sabotage OR surveillance OR espionage)",
-      "count": 2,
+      "count": 3,
       "error": null,
       "articles": [
+        {
+          "author": "Holly Williams",
+          "title": "Honey traps: The oldest espionage tactic",
+          "outlet": "CBS News",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T14:46:45Z",
+          "link": "https://www.cbsnews.com/news/honey-traps-the-oldest-espionage-tactic/",
+          "citation": "(U) Holly Williams. \"Honey traps: The oldest espionage tactic.\" CBS News, November 29, 2026. https://www.cbsnews.com/news/honey-traps-the-oldest-espionage-tactic/. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\bespionage\\b"
+          ]
+        },
         {
           "author": "Mark Hallam",
           "title": "Nvidia reinstates former CEO Jensen Huang despite China espionage scandal",
@@ -3912,9 +4019,21 @@
     },
     {
       "query": "(\"Iranian intelligence\" OR MOIS OR VEVAK OR \"IRGC\" OR \"Quds Force\" OR Quds) AND (charged OR plot OR arrest OR sabotage OR surveillance OR assassination)",
-      "count": 22,
+      "count": 23,
       "error": null,
       "articles": [
+        {
+          "author": "Yitz Goldberg",
+          "title": "Khamenei orders Iranian intelligence overhaul after Israeli operations",
+          "outlet": "Israelnationalnews.com",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T17:48:57Z",
+          "link": "https://www.israelnationalnews.com/news/437397",
+          "citation": "(U) Yitz Goldberg. \"Khamenei orders Iranian intelligence overhaul after Israeli operations.\" Israelnationalnews.com, November 29, 2026. https://www.israelnationalnews.com/news/437397. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\biranian intelligence\\b"
+          ]
+        },
         {
           "author": "Rory Tingle",
           "title": "Moment RAF terror plot 'mastermind' is filmed directing Iran-backed arson attack on a London synagogue by video call from a warehouse in Iraq",
@@ -4197,9 +4316,21 @@
     },
     {
       "query": "(\"intelligence service\" OR \"intelligence services\" OR \"foreign intelligence\" OR \"state intelligence\") AND (charged OR indictment OR plot OR arrest OR sabotage OR assassination OR \"murder for hire\")",
-      "count": 19,
+      "count": 18,
       "error": null,
       "articles": [
+        {
+          "author": "Yitz Goldberg",
+          "title": "Khamenei orders Iranian intelligence overhaul after Israeli operations",
+          "outlet": "Israelnationalnews.com",
+          "published": "November 29, 2026",
+          "publishedAt": "2026-11-29T17:48:57Z",
+          "link": "https://www.israelnationalnews.com/news/437397",
+          "citation": "(U) Yitz Goldberg. \"Khamenei orders Iranian intelligence overhaul after Israeli operations.\" Israelnationalnews.com, November 29, 2026. https://www.israelnationalnews.com/news/437397. Accessed November 30, 2026.",
+          "ci_match_patterns": [
+            "\\biranian intelligence\\b"
+          ]
+        },
         {
           "author": "Hurriyet Daily News Staff",
           "title": "UK pensions department confirms cyber attack",
@@ -4404,30 +4535,6 @@
           "citation": "(U) The Associated Press. \"Denmark accuses Russian intelligence of plotting to kill American Ukrainian on its soil.\" Abcnews.com, November 20, 2026. https://abcnews.com/International/wireStory/denmark-accuses-russian-intelligence-plotting-kill-american-ukrainian-138323497. Accessed November 30, 2026.",
           "ci_match_patterns": [
             "\\brussian intelligence\\b"
-          ]
-        },
-        {
-          "author": "Andrew Walsh",
-          "title": "Denmark to expel Russian diplomat over alleged plot to assassinate Ukrainian rapper",
-          "outlet": "TheJournal.ie",
-          "published": "November 20, 2026",
-          "publishedAt": "2026-11-20T17:28:33Z",
-          "link": "https://www.thejournal.ie/denmark-expel-russian-diplomat-assassination-plot-ukraine-rapper-7232897-Nov2026/",
-          "citation": "(U) Andrew Walsh. \"Denmark to expel Russian diplomat over alleged plot to assassinate Ukrainian rapper.\" TheJournal.ie, November 20, 2026. https://www.thejournal.ie/denmark-expel-russian-diplomat-assassination-plot-ukraine-rapper-7232897-Nov2026/. Accessed November 30, 2026.",
-          "ci_match_patterns": [
-            "\\bassassination\\b"
-          ]
-        },
-        {
-          "author": "Telewizja Polska",
-          "title": "A foiled Russian plot? Poland’s Kaliningrad alert shows Putin’s growing appetite for risk",
-          "outlet": "Freerepublic.com",
-          "published": "November 20, 2026",
-          "publishedAt": "2026-11-20T13:32:33Z",
-          "link": "https://freerepublic.com/focus/f-news/4403732/posts",
-          "citation": "(U) Telewizja Polska. \"A foiled Russian plot? Poland’s Kaliningrad alert shows Putin’s growing appetite for risk.\" Freerepublic.com, November 20, 2026. https://freerepublic.com/focus/f-news/4403732/posts. Accessed November 30, 2026.",
-          "ci_match_patterns": [
-            "\\brussian plots?\\b"
           ]
         }
       ]

@@ -1,20 +1,56 @@
 {
-  "pulled_at_utc": "2026-12-02T07:46:28Z",
+  "pulled_at_utc": "2026-12-02T13:12:28Z",
   "accessed": "December 2, 2026",
-  "filtered_at_utc": "2026-12-02T07:53:22Z",
+  "filtered_at_utc": "2026-12-02T13:18:39Z",
   "filter": "manual_title_review_terrorism_or_CI",
   "source_file": "newspull_merged.json",
-  "source_article_count": 2248,
-  "article_count": 361,
-  "dropped_count": 1887,
+  "source_article_count": 2250,
+  "article_count": 374,
+  "dropped_count": 1876,
   "term_count": 25,
   "note": "Title-only CI/terrorism screen. Transactional contract/award/market pieces excluded. Biztoc dropped.",
   "results": [
     {
       "query": "(Drone OR UAS OR UAV) AND (\"drone attack\" OR \"drone strike\" OR incursion OR \"hostile drone\" OR \"counter-UAS\" OR airport OR substation OR border OR port)",
-      "count": 22,
+      "count": 19,
       "error": null,
       "articles": [
+        {
+          "author": "RFE/RL's Ukrainian Service",
+          "title": "Russia Launches Ballistic Missile And Drone Attack On Kyiv And Other Cities",
+          "outlet": "Radio Free Europe/ Radio Liberty",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T11:19:42Z",
+          "link": "https://www.rferl.org/a/russia-launches-ballistic-missile-and-drone-attack-on-ukraine/33909093.html",
+          "citation": "(U) RFE/RL's Ukrainian Service. \"Russia Launches Ballistic Missile And Drone Attack On Kyiv And Other Cities.\" Radio Free Europe/ Radio Liberty, December 1, 2026. https://www.rferl.org/a/russia-launches-ballistic-missile-and-drone-attack-on-ukraine/33909093.html. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bdrone (attack|strike|incursion|sighting)\\b"
+          ]
+        },
+        {
+          "author": "Reuters",
+          "title": "Russian cargo ship sunk off Egypt’s coast in suspected drone attack, weeks before Ukraine blitz on warship off Libya: report",
+          "outlet": "New York Post",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T10:04:12Z",
+          "link": "https://nypost.com/2026/12/01/world-news/russian-cargo-ship-sunk-off-egypts-coast-in-suspected-drone-attack-weeks-before-ukraine-blitz-on-warship-off-libya-report/",
+          "citation": "(U) Reuters. \"Russian cargo ship sunk off Egypt’s coast in suspected drone attack, weeks before Ukraine blitz on warship off Libya: report.\" New York Post, December 1, 2026. https://nypost.com/2026/12/01/world-news/russian-cargo-ship-sunk-off-egypts-coast-in-suspected-drone-attack-weeks-before-ukraine-blitz-on-warship-off-libya-report/. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bdrone (attack|strike|incursion|sighting)\\b"
+          ]
+        },
+        {
+          "author": "Will Stewart, Eliana Silver",
+          "title": "Russian 'spy ship' sinks off Egypt in suspected Ukrainian drone attack - sparking fears Kyiv's seaborne war with Putin is spreading further",
+          "outlet": "Dailymail.com",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T10:00:27Z",
+          "link": "https://www.dailymail.com/news/article-16335201/Russian-spy-ship-sinks-Egypt-suspected-Ukrainian-drone-attack-sparking-fears-Kyivs-seaborne-war-Putin-spreading-further.html",
+          "citation": "(U) Will Stewart, Eliana Silver. \"Russian 'spy ship' sinks off Egypt in suspected Ukrainian drone attack - sparking fears Kyiv's seaborne war with Putin is spreading further.\" Dailymail.com, December 1, 2026. https://www.dailymail.com/news/article-16335201/Russian-spy-ship-sinks-Egypt-suspected-Ukrainian-drone-attack-sparking-fears-Kyivs-seaborne-war-Putin-spreading-further.html. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bdrone (attack|strike|incursion|sighting)\\b"
+          ]
+        },
         {
           "author": "Anniek Bao",
           "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
@@ -206,87 +242,27 @@
           "ci_match_patterns": [
             "\\bhouthi(s)?\\b"
           ]
-        },
-        {
-          "author": "Robert Greenall",
-          "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-          "outlet": "BBC News",
-          "published": "November 29, 2026",
-          "publishedAt": "2026-11-29T21:25:49Z",
-          "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
-          "citation": "(U) Robert Greenall. \"Houthis say they targeted Saudi gas facilities and port of Jeddah.\" BBC News, November 29, 2026. https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o. Accessed December 2, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Jim Hoft",
-          "title": "PM Meloni Excoriates Zelensky Following Ukrainian Drone Attack on Libyan Port in Globalist Attempt to Ignite World War III",
-          "outlet": "Thegatewaypundit.com",
-          "published": "November 29, 2026",
-          "publishedAt": "2026-11-29T21:00:05Z",
-          "link": "https://www.thegatewaypundit.com/2026/11/pm-meloni-excoriates-zelensky-following-ukrainian-drone-attack/",
-          "citation": "(U) Jim Hoft. \"PM Meloni Excoriates Zelensky Following Ukrainian Drone Attack on Libyan Port in Globalist Attempt to Ignite World War III.\" Thegatewaypundit.com, November 29, 2026. https://www.thegatewaypundit.com/2026/11/pm-meloni-excoriates-zelensky-following-ukrainian-drone-attack/. Accessed December 2, 2026.",
-          "ci_match_patterns": [
-            "\\bdrone (attack|strike|incursion|sighting)\\b"
-          ]
-        },
-        {
-          "author": "MUNIR AHMED Associated Press, SAMY MAGDY Associated Press",
-          "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
-          "outlet": "Abcnews.com",
-          "published": "November 29, 2026",
-          "publishedAt": "2026-11-29T18:52:24Z",
-          "link": "https://abcnews.com/Business/wireStory/pakistan-send-troops-saudi-arabia-strengthen-defenses-after-138517544",
-          "citation": "(U) MUNIR AHMED Associated Press, SAMY MAGDY Associated Press. \"Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks.\" Abcnews.com, November 29, 2026. https://abcnews.com/Business/wireStory/pakistan-send-troops-saudi-arabia-strengthen-defenses-after-138517544. Accessed December 2, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Eric G",
-          "title": "Quantum Systems Breaks World Speed Record with Its Counter-UAS Technology Demonstrator, Reaching 727 km/h",
-          "outlet": "Soldiersystems.net",
-          "published": "November 29, 2026",
-          "publishedAt": "2026-11-29T18:00:00Z",
-          "link": "https://soldiersystems.net/2026/11/29/quantum-systems-breaks-world-speed-record-with-its-counter-uas-technology-demonstrator-reaching-727-km-h/",
-          "citation": "(U) Eric G. \"Quantum Systems Breaks World Speed Record with Its Counter-UAS Technology Demonstrator, Reaching 727 km/h.\" Soldiersystems.net, November 29, 2026. https://soldiersystems.net/2026/11/29/quantum-systems-breaks-world-speed-record-with-its-counter-uas-technology-demonstrator-reaching-727-km-h/. Accessed December 2, 2026.",
-          "ci_match_patterns": [
-            "\\bcounter-?uas\\b",
-            "\\buas\\b"
-          ]
-        },
-        {
-          "author": "Yitz Goldberg",
-          "title": "Saudi Arabia strikes Houthi targets as rebel group threatens Red Sea ports",
-          "outlet": "Israelnationalnews.com",
-          "published": "November 29, 2026",
-          "publishedAt": "2026-11-29T15:33:00Z",
-          "link": "https://www.israelnationalnews.com/news/437382",
-          "citation": "(U) Yitz Goldberg. \"Saudi Arabia strikes Houthi targets as rebel group threatens Red Sea ports.\" Israelnationalnews.com, November 29, 2026. https://www.israelnationalnews.com/news/437382. Accessed December 2, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Cassandra MacDonald",
-          "title": "Elon Musk Was Reportedly Furious After Iran Used Starlink to Help Kill Six US Troops in Kuwait Drone Strike",
-          "outlet": "Thegatewaypundit.com",
-          "published": "November 29, 2026",
-          "publishedAt": "2026-11-29T15:30:52Z",
-          "link": "https://www.thegatewaypundit.com/2026/11/elon-musk-is-reportedly-furious-after-iran-used/",
-          "citation": "(U) Cassandra MacDonald. \"Elon Musk Was Reportedly Furious After Iran Used Starlink to Help Kill Six US Troops in Kuwait Drone Strike.\" Thegatewaypundit.com, November 29, 2026. https://www.thegatewaypundit.com/2026/11/elon-musk-is-reportedly-furious-after-iran-used/. Accessed December 2, 2026.",
-          "ci_match_patterns": [
-            "\\bdrone (attack|strike|incursion|sighting)\\b"
-          ]
         }
       ]
     },
     {
       "query": "(Bombing OR explosion OR IED OR \"improvised explosive device\") AND (plot OR arrested OR detonat OR foiled OR blast OR VBIED)",
-      "count": 10,
+      "count": 11,
       "error": null,
       "articles": [
+        {
+          "author": "RT",
+          "title": "Ukrainian bomb plots thwarted in Russian security operations (FSB VIDEOS)",
+          "outlet": "Rt-english.com",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T12:21:45Z",
+          "link": "https://rt-english.com/russia/649548-ukraine-rail-bombing-plots/",
+          "citation": "(U) RT. \"Ukrainian bomb plots thwarted in Russian security operations (FSB VIDEOS).\" Rt-english.com, December 1, 2026. https://rt-english.com/russia/649548-ukraine-rail-bombing-plots/. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bbombing\\b",
+            "\\bfsb\\b"
+          ]
+        },
         {
           "author": "Christian Spencer",
           "title": "Seth Meyers Slams Trump for 'Bombing Iowa' After GOP Midterm Election Loss: 'I Didn't Know He Was This Mad'",
@@ -563,9 +539,21 @@
     },
     {
       "query": "\"Active shooter\" OR \"mass shooting\" OR \"mass casualty incident\" OR \"armed assault\"",
-      "count": 22,
+      "count": 21,
       "error": null,
       "articles": [
+        {
+          "author": "Megan O’Donnel Clements",
+          "title": "I Survived the US' Deadliest Mass Shooting—the Supreme Court Mustn't Gut Our Right to Safety",
+          "outlet": "Common Dreams",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T12:23:01Z",
+          "link": "https://www.commondreams.org/opinion/supreme-court-assault-weapons",
+          "citation": "(U) Megan O’Donnel Clements. \"I Survived the US' Deadliest Mass Shooting—the Supreme Court Mustn't Gut Our Right to Safety.\" Common Dreams, December 1, 2026. https://www.commondreams.org/opinion/supreme-court-assault-weapons. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bmass (casualty|shooting)\\b"
+          ]
+        },
         {
           "author": "Jim Hᴏft",
           "title": "Convicted Oregon Voter Fraud Felon and Accomplice Spark ‘Active Shooter’ Panic at Packed Black Friday Mall After Bashing Trump Piñata With a Baseball Bat",
@@ -806,30 +794,6 @@
           "ci_match_patterns": [
             "\\bmass (casualty|shooting)\\b"
           ]
-        },
-        {
-          "author": "Rob Quinn",
-          "title": "Illinois Man Pleads Not Guilty to Thwarted Mass Shooting",
-          "outlet": "Newser",
-          "published": "November 19, 2026",
-          "publishedAt": "2026-11-19T21:08:00Z",
-          "link": "https://www.newser.com/story/400335/illinois-man-pleads-not-guilty-to-thwarted-mass-shooting.html",
-          "citation": "(U) Rob Quinn. \"Illinois Man Pleads Not Guilty to Thwarted Mass Shooting.\" Newser, November 19, 2026. https://www.newser.com/story/400335/illinois-man-pleads-not-guilty-to-thwarted-mass-shooting.html. Accessed December 2, 2026.",
-          "ci_match_patterns": [
-            "\\bmass (casualty|shooting)\\b"
-          ]
-        },
-        {
-          "author": "CYBELE MAYES-OSTERMAN /REPORT FOR AMERICA Associated Press",
-          "title": "Illinois man pleads not guilty over thwarted mass shooting at Hindu temple",
-          "outlet": "Abcnews.com",
-          "published": "November 19, 2026",
-          "publishedAt": "2026-11-19T20:03:37Z",
-          "link": "https://abcnews.com/US/wireStory/illinois-man-pleads-guilty-thwarted-mass-shooting-hindu-138298181",
-          "citation": "(U) CYBELE MAYES-OSTERMAN /REPORT FOR AMERICA Associated Press. \"Illinois man pleads not guilty over thwarted mass shooting at Hindu temple.\" Abcnews.com, November 19, 2026. https://abcnews.com/US/wireStory/illinois-man-pleads-guilty-thwarted-mass-shooting-hindu-138298181. Accessed December 2, 2026.",
-          "ci_match_patterns": [
-            "\\bmass (casualty|shooting)\\b"
-          ]
         }
       ]
     },
@@ -962,9 +926,94 @@
     },
     {
       "query": "Arson AND (substation OR \"power plant\" OR mosque OR church OR synagogue OR warehouse OR rail OR electrical)",
-      "count": 26,
+      "count": 31,
       "error": null,
       "articles": [
+        {
+          "author": "Dov Lieber",
+          "title": "U.S. envoy condemns \"Israeli terrorists\" for church arson attacks",
+          "outlet": "CBS News",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T13:05:42Z",
+          "link": "https://www.cbsnews.com/news/west-bank-church-arson-attack-us-huckabee-condemns-israeli-terrorists/",
+          "citation": "(U) Dov Lieber. \"U.S. envoy condemns \"Israeli terrorists\" for church arson attacks.\" CBS News, December 1, 2026. https://www.cbsnews.com/news/west-bank-church-arson-attack-us-huckabee-condemns-israeli-terrorists/. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\barson\\b",
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
+        {
+          "author": "Matt Bradley",
+          "title": "Settlers attack churches in the West Bank as Israeli extremist violence surges",
+          "outlet": "NBC News",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T12:49:01Z",
+          "link": "https://www.nbcnews.com/world/israel/israel-settlers-attack-churches-west-bank-taybeh-monastery-aboud-rcna612145",
+          "citation": "(U) Matt Bradley. \"Settlers attack churches in the West Bank as Israeli extremist violence surges.\" NBC News, December 1, 2026. https://www.nbcnews.com/world/israel/israel-settlers-attack-churches-west-bank-taybeh-monastery-aboud-rcna612145. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bextremist(s| group)?\\b"
+          ]
+        },
+        {
+          "author": "Israelnationalnews.com Staff",
+          "title": "Israel allocates NIS 1 million to restore church damaged in arson attempt",
+          "outlet": "Israelnationalnews.com",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T11:31:34Z",
+          "link": "https://www.israelnationalnews.com/flashes/699085",
+          "citation": "(U) Israelnationalnews.com Staff. \"Israel allocates NIS 1 million to restore church damaged in arson attempt.\" Israelnationalnews.com, December 1, 2026. https://www.israelnationalnews.com/flashes/699085. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\barson\\b"
+          ]
+        },
+        {
+          "author": "Israelnationalnews.com Staff",
+          "title": "Huckabee praises Israeli response to church arson",
+          "outlet": "Israelnationalnews.com",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T11:25:00Z",
+          "link": "https://www.israelnationalnews.com/flashes/699084",
+          "citation": "(U) Israelnationalnews.com Staff. \"Huckabee praises Israeli response to church arson.\" Israelnationalnews.com, December 1, 2026. https://www.israelnationalnews.com/flashes/699084. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\barson\\b"
+          ]
+        },
+        {
+          "author": "Israelnationalnews.com Staff",
+          "title": "Israel's Chief Rabbis condemn church arson: 'Not the way of the Torah'",
+          "outlet": "Israelnationalnews.com",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T11:04:00Z",
+          "link": "https://www.israelnationalnews.com/news/437560",
+          "citation": "(U) Israelnationalnews.com Staff. \"Israel's Chief Rabbis condemn church arson: 'Not the way of the Torah'.\" Israelnationalnews.com, December 1, 2026. https://www.israelnationalnews.com/news/437560. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\barson\\b"
+          ]
+        },
+        {
+          "author": "AFP",
+          "title": "US Ambassador describes those who set fire to Catholic church in the West Bank as ‘terrorists’",
+          "outlet": "TheJournal.ie",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T10:43:25Z",
+          "link": "https://www.thejournal.ie/us-ambassador-describes-those-who-set-fire-catholic-church-in-west-bank-terrorists-7243598-Dec2026/",
+          "citation": "(U) AFP. \"US Ambassador describes those who set fire to Catholic church in the West Bank as ‘terrorists’.\" TheJournal.ie, December 1, 2026. https://www.thejournal.ie/us-ambassador-describes-those-who-set-fire-catholic-church-in-west-bank-terrorists-7243598-Dec2026/. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
+        {
+          "author": "Elizabeth Schumacher",
+          "title": "Israeli settlers who set fire to West Bank churches condemned as 'terrorists'",
+          "outlet": "DW (English)",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T09:54:00Z",
+          "link": "https://www.dw.com/en/israeli-settlers-who-set-fire-to-west-bank-churches-condemned-as-terrorists/a-80103722",
+          "citation": "(U) Elizabeth Schumacher. \"Israeli settlers who set fire to West Bank churches condemned as 'terrorists'.\" DW (English), December 1, 2026. https://www.dw.com/en/israeli-settlers-who-set-fire-to-west-bank-churches-condemned-as-terrorists/a-80103722. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
         {
           "author": "Israelnationalnews.com Staff",
           "title": "Binyamin Governor condemns arson attack on church",
@@ -1254,39 +1303,26 @@
           "ci_match_patterns": [
             "\\barson\\b"
           ]
-        },
-        {
-          "author": "Sarah Burns",
-          "title": "Elliot English ‘should still be here’, mourners hear at funeral of Waterford arson victim",
-          "outlet": "The Irish Times",
-          "published": "November 13, 2026",
-          "publishedAt": "2026-11-13T15:04:53Z",
-          "link": "https://www.irishtimes.com/ireland/2026/11/13/elliot-english-should-still-be-here-mourners-hear-at-funeral-of-waterford-arson-victim/",
-          "citation": "(U) Sarah Burns. \"Elliot English ‘should still be here’, mourners hear at funeral of Waterford arson victim.\" The Irish Times, November 13, 2026. https://www.irishtimes.com/ireland/2026/11/13/elliot-english-should-still-be-here-mourners-hear-at-funeral-of-waterford-arson-victim/. Accessed December 2, 2026.",
-          "ci_match_patterns": [
-            "\\barson\\b"
-          ]
-        },
-        {
-          "author": "PBS News, PBS NewsHour",
-          "title": "Indictment sheds light on alleged Iran-backed plots across U.S. and Europe",
-          "outlet": "PBS",
-          "published": "November 11, 2026",
-          "publishedAt": "2026-11-11T23:55:44Z",
-          "link": "https://www.pbs.org/newshour/show/indictment-sheds-light-on-alleged-iran-backed-plots-across-u-s-and-europe",
-          "citation": "(U) PBS News, PBS NewsHour. \"Indictment sheds light on alleged Iran-backed plots across U.S. and Europe.\" PBS, November 11, 2026. https://www.pbs.org/newshour/show/indictment-sheds-light-on-alleged-iran-backed-plots-across-u-s-and-europe. Accessed December 2, 2026.",
-          "ci_match_patterns": [
-            "\\b(charg(e|es|ed)|indictment|arrest(ed|s)?)\\b.*\\b(russian|china|chinese|iran|iranian)\\b.*\\b(plot|plots|assassination|murder)\\b",
-            "\\b(russian|china|chinese|iran|iranian)\\b.*\\b(charg(e|es|ed)|indictment)\\b.*\\b(plot|plots|assassination|murder)\\b"
-          ]
         }
       ]
     },
     {
       "query": "(CBRN OR chemical OR biological OR radiological OR nuclear) AND (weapon OR plot OR attack OR seized OR ricin OR \"dirty bomb\")",
-      "count": 2,
+      "count": 3,
       "error": null,
       "articles": [
+        {
+          "author": "Melissa Rudy",
+          "title": "Drinking alcohol could quietly sabotage major cancer treatment, study finds",
+          "outlet": "Fox News",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T12:00:59Z",
+          "link": "https://www.foxnews.com/health/drinking-alcohol-quietly-sabotage-major-cancer-treatment-study-finds",
+          "citation": "(U) Melissa Rudy. \"Drinking alcohol could quietly sabotage major cancer treatment, study finds.\" Fox News, December 1, 2026. https://www.foxnews.com/health/drinking-alcohol-quietly-sabotage-major-cancer-treatment-study-finds. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bsabotage\\b"
+          ]
+        },
         {
           "author": "Anniek Bao",
           "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
@@ -1315,9 +1351,93 @@
     },
     {
       "query": "(Cyberattack OR SCADA OR \"Industrial Control Systems\") AND (hack OR ransomware OR breach OR sabotage OR outage OR \"water utility\" OR \"power grid\")",
-      "count": 33,
+      "count": 38,
       "error": null,
       "articles": [
+        {
+          "author": "RT",
+          "title": "AI-powered hackers target Canadian government",
+          "outlet": "Rt-english.com",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T13:06:44Z",
+          "link": "https://rt-english.com/news/649556-canada-ai-cyberattack-government-websites/",
+          "citation": "(U) RT. \"AI-powered hackers target Canadian government.\" Rt-english.com, December 1, 2026. https://rt-english.com/news/649556-canada-ai-cyberattack-government-websites/. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Austin Blake",
+          "title": "Feds Warn of Service Outages After Suspected AI-Assisted Attack",
+          "outlet": "iPhone in Canada",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T12:00:05Z",
+          "link": "https://www.iphoneincanada.ca/2026/12/01/ottawa-suspected-ai-cyberattack-federal-services/",
+          "citation": "(U) Austin Blake. \"Feds Warn of Service Outages After Suspected AI-Assisted Attack.\" iPhone in Canada, December 1, 2026. https://www.iphoneincanada.ca/2026/12/01/ottawa-suspected-ai-cyberattack-federal-services/. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "feedfeeder",
+          "title": "Cyberattack on UK welfare ministry was 'enabled using AI tools', says Burnham - Euronews.com",
+          "outlet": "Slashdot.org",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T11:33:14Z",
+          "link": "https://slashdot.org/firehose.pl?op=view&id=186923835",
+          "citation": "(U) feedfeeder. \"Cyberattack on UK welfare ministry was 'enabled using AI tools', says Burnham - Euronews.com.\" Slashdot.org, December 1, 2026. https://slashdot.org/firehose.pl?op=view&id=186923835. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Associated Press",
+          "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+          "outlet": "Securityweek.com",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T11:11:46Z",
+          "link": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+          "citation": "(U) Associated Press. \"Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline.\" Securityweek.com, December 1, 2026. https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Sinisa Markovic",
+          "title": "Canada warns public websites could go offline after detecting AI-enabled cyberattack",
+          "outlet": "Help Net Security",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T10:29:55Z",
+          "link": "https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/",
+          "citation": "(U) Sinisa Markovic. \"Canada warns public websites could go offline after detecting AI-enabled cyberattack.\" Help Net Security, December 1, 2026. https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "ROB GILLIES Associated Press",
+          "title": "Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline",
+          "outlet": "Abcnews.com",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T09:55:06Z",
+          "link": "https://abcnews.com/Technology/wireStory/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-138552003",
+          "citation": "(U) ROB GILLIES Associated Press. \"Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline.\" Abcnews.com, December 1, 2026. https://abcnews.com/Technology/wireStory/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-138552003. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Daily Hodl Agent",
+          "title": "USDA Cyberattack Disrupts Farmer Payment Systems for More Than Two Weeks: Report",
+          "outlet": "The Daily Hodl",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T08:21:13Z",
+          "link": "https://dailyhodl.com/2026/12/01/usda-cyberattack-disrupts-farmer-payment-systems-for-more-than-two-weeks-report/",
+          "citation": "(U) Daily Hodl Agent. \"USDA Cyberattack Disrupts Farmer Payment Systems for More Than Two Weeks: Report.\" The Daily Hodl, December 1, 2026. https://dailyhodl.com/2026/12/01/usda-cyberattack-disrupts-farmer-payment-systems-for-more-than-two-weeks-report/. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
         {
           "author": "Protothema.gr Staff",
           "title": "Greek Foreign Ministry cyberattack linked to known Chinese hacker group, cybersecurity chief says",
@@ -1689,38 +1809,27 @@
           "ci_match_patterns": [
             "\\bcyber ?attack\\b"
           ]
-        },
-        {
-          "author": "John Chen",
-          "title": "JPCrypto-ISAC partners with SEAL to enhance cyberattack response",
-          "outlet": "Crypto Briefing",
-          "published": "November 27, 2026",
-          "publishedAt": "2026-11-27T05:29:29Z",
-          "link": "https://cryptobriefing.com/jpcrypto-isac-seal-cyberattack-response-partnership/",
-          "citation": "(U) John Chen. \"JPCrypto-ISAC partners with SEAL to enhance cyberattack response.\" Crypto Briefing, November 27, 2026. https://cryptobriefing.com/jpcrypto-isac-seal-cyberattack-response-partnership/. Accessed December 2, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Niall O'Connor",
-          "title": "Bicycle retailer Halfords hit by cyberattack, but states no customer data accessed",
-          "outlet": "TheJournal.ie",
-          "published": "November 26, 2026",
-          "publishedAt": "2026-11-26T15:42:08Z",
-          "link": "https://www.thejournal.ie/halfords-cyber-attack-breach-7238790-Nov2026/",
-          "citation": "(U) Niall O'Connor. \"Bicycle retailer Halfords hit by cyberattack, but states no customer data accessed.\" TheJournal.ie, November 26, 2026. https://www.thejournal.ie/halfords-cyber-attack-breach-7238790-Nov2026/. Accessed December 2, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
         }
       ]
     },
     {
       "query": "(Sabotage OR Vandalism OR Theft) AND (grid OR substation OR pipeline OR rail OR dam OR \"power line\" OR fiber OR copper)",
-      "count": 7,
+      "count": 8,
       "error": null,
       "articles": [
+        {
+          "author": "RT",
+          "title": "Ukrainian bomb plots thwarted in Russian security operations (FSB VIDEOS)",
+          "outlet": "Rt-english.com",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T12:21:45Z",
+          "link": "https://rt-english.com/russia/649548-ukraine-rail-bombing-plots/",
+          "citation": "(U) RT. \"Ukrainian bomb plots thwarted in Russian security operations (FSB VIDEOS).\" Rt-english.com, December 1, 2026. https://rt-english.com/russia/649548-ukraine-rail-bombing-plots/. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bbombing\\b",
+            "\\bfsb\\b"
+          ]
+        },
         {
           "author": "Arshad Ahmed, Arunima Kar",
           "title": "‘Will die fighting’: Tribals in Indian border state protest Modi’s dam plan",
@@ -1867,6 +1976,19 @@
       "count": 26,
       "error": null,
       "articles": [
+        {
+          "author": "RT",
+          "title": "Ukrainian bomb plots thwarted in Russian security operations (FSB VIDEOS)",
+          "outlet": "Rt-english.com",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T12:21:45Z",
+          "link": "https://rt-english.com/russia/649548-ukraine-rail-bombing-plots/",
+          "citation": "(U) RT. \"Ukrainian bomb plots thwarted in Russian security operations (FSB VIDEOS).\" Rt-english.com, December 1, 2026. https://rt-english.com/russia/649548-ukraine-rail-bombing-plots/. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bbombing\\b",
+            "\\bfsb\\b"
+          ]
+        },
         {
           "author": "Hezki Baruch",
           "title": "Unprecedented: Indictment against terrorist allows death penalty",
@@ -2171,18 +2293,6 @@
           "ci_match_patterns": [
             "\\bterroris(m|t|ts)\\b"
           ]
-        },
-        {
-          "author": "Josh Christenson",
-          "title": "Incoming NJ Dem congressman once worked at Al Qaeda front group — now he’s speaking at alleged Hamas-tied confab",
-          "outlet": "New York Post",
-          "published": "November 26, 2026",
-          "publishedAt": "2026-11-26T18:42:05Z",
-          "link": "https://nypost.com/2026/11/26/us-news/rep-elect-adam-hamawy-worked-at-al-qaeda-front-group-now-hes-speaking-at-alleged-hamas-tied-confab/",
-          "citation": "(U) Josh Christenson. \"Incoming NJ Dem congressman once worked at Al Qaeda front group — now he’s speaking at alleged Hamas-tied confab.\" New York Post, November 26, 2026. https://nypost.com/2026/11/26/us-news/rep-elect-adam-hamawy-worked-at-al-qaeda-front-group-now-hes-speaking-at-alleged-hamas-tied-confab/. Accessed December 2, 2026.",
-          "ci_match_patterns": [
-            "\\bal[- ]?qaeda\\b"
-          ]
         }
       ]
     },
@@ -2462,9 +2572,22 @@
     },
     {
       "query": "(pipeline OR refinery OR LNG OR tanker OR \"oil port\") AND (attack OR strike OR sabotage OR drone OR missile)",
-      "count": 14,
+      "count": 15,
       "error": null,
       "articles": [
+        {
+          "author": "RT",
+          "title": "Ukrainian bomb plots thwarted in Russian security operations (FSB VIDEOS)",
+          "outlet": "Rt-english.com",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T12:21:45Z",
+          "link": "https://rt-english.com/russia/649548-ukraine-rail-bombing-plots/",
+          "citation": "(U) RT. \"Ukrainian bomb plots thwarted in Russian security operations (FSB VIDEOS).\" Rt-english.com, December 1, 2026. https://rt-english.com/russia/649548-ukraine-rail-bombing-plots/. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bbombing\\b",
+            "\\bfsb\\b"
+          ]
+        },
         {
           "author": "Associated Press",
           "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
@@ -2640,6 +2763,18 @@
       "count": 35,
       "error": null,
       "articles": [
+        {
+          "author": "Isah Ojo",
+          "title": "Soldiers repel terrorist attack, kill 14 in Borno",
+          "outlet": "The Punch",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T12:07:00Z",
+          "link": "https://punchng.com/soldiers-repel-terrorist-attack-kill-14-in-borno/",
+          "citation": "(U) Isah Ojo. \"Soldiers repel terrorist attack, kill 14 in Borno.\" The Punch, December 1, 2026. https://punchng.com/soldiers-repel-terrorist-attack-kill-14-in-borno/. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
         {
           "author": "Anniek Bao",
           "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
@@ -3048,18 +3183,6 @@
           "ci_match_patterns": [
             "\\bhouthi(s)?\\b"
           ]
-        },
-        {
-          "author": "Antonio Graceffo",
-          "title": "Houthis Threaten Saudi Ports and Power Plants, Warn Airlines Flying in Saudi Airspace",
-          "outlet": "Thegatewaypundit.com",
-          "published": "November 29, 2026",
-          "publishedAt": "2026-11-29T02:00:09Z",
-          "link": "https://www.thegatewaypundit.com/2026/11/houthis-threaten-saudi-ports-power-plants-warn-airlines/",
-          "citation": "(U) Antonio Graceffo. \"Houthis Threaten Saudi Ports and Power Plants, Warn Airlines Flying in Saudi Airspace.\" Thegatewaypundit.com, November 29, 2026. https://www.thegatewaypundit.com/2026/11/houthis-threaten-saudi-ports-power-plants-warn-airlines/. Accessed December 2, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
         }
       ]
     },
@@ -3084,9 +3207,21 @@
     },
     {
       "query": "\"Critical infrastructure\" AND (attack OR sabotage OR incident OR outage OR hack) NOT contract NOT loan",
-      "count": 19,
+      "count": 20,
       "error": null,
       "articles": [
+        {
+          "author": "Sinisa Markovic",
+          "title": "Canada warns public websites could go offline after detecting AI-enabled cyberattack",
+          "outlet": "Help Net Security",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T10:29:55Z",
+          "link": "https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/",
+          "citation": "(U) Sinisa Markovic. \"Canada warns public websites could go offline after detecting AI-enabled cyberattack.\" Help Net Security, December 1, 2026. https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
         {
           "author": "Chris Panella",
           "title": "The US Army has a new playbook for protecting the critical infrastructure it depends on to fight",
@@ -3510,9 +3645,21 @@
     },
     {
       "query": "(Espionage OR \"murder for hire\" OR assassination OR \"finance terrorism\" OR \"material support\") AND (charged OR indictment OR arrested OR plot OR expelled OR diplomat OR \"trade secret\" OR classified)",
-      "count": 11,
+      "count": 12,
       "error": null,
       "articles": [
+        {
+          "author": "Chad de Guzman",
+          "title": "3 Takeaways From the House Panel Report on the JFK Assassination Files",
+          "outlet": "Time",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T11:05:07Z",
+          "link": "https://time.com/article/2026/12/01/cia-house-task-force-report-jfk-assassination-files/",
+          "citation": "(U) Chad de Guzman. \"3 Takeaways From the House Panel Report on the JFK Assassination Files.\" Time, December 1, 2026. https://time.com/article/2026/12/01/cia-house-task-force-report-jfk-assassination-files/. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bassassination\\b"
+          ]
+        },
         {
           "author": "Jim Hᴏft",
           "title": "House JFK Files Task Force Releases Authenticated Jack Ruby Jailhouse Letter Claiming He Was “Framed” and that President Lyndon B. Johnson Knew About JFK’s Assassination BEFORE It Happened",
@@ -3649,9 +3796,22 @@
     },
     {
       "query": "(\"Russian intelligence\" OR GRU OR FSB OR SVR) AND (charged OR plot OR arrest OR sabotage OR surveillance)",
-      "count": 24,
+      "count": 23,
       "error": null,
       "articles": [
+        {
+          "author": "RT",
+          "title": "Ukrainian bomb plots thwarted in Russian security operations (FSB VIDEOS)",
+          "outlet": "Rt-english.com",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T12:21:45Z",
+          "link": "https://rt-english.com/russia/649548-ukraine-rail-bombing-plots/",
+          "citation": "(U) RT. \"Ukrainian bomb plots thwarted in Russian security operations (FSB VIDEOS).\" Rt-english.com, December 1, 2026. https://rt-english.com/russia/649548-ukraine-rail-bombing-plots/. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bbombing\\b",
+            "\\bfsb\\b"
+          ]
+        },
         {
           "author": "Daniel McLaughlin",
           "title": "‘We will not be intimidated’: Estonia closes border with Russia over sabotage attacks",
@@ -3919,30 +4079,6 @@
           "citation": "(U) YLE News Staff. \"Russia acting out of desperation, says Häkkänen on suspected arson attack in Estonia.\" YLE News, November 16, 2026. https://yle.fi/a/74-20257202. Accessed December 2, 2026.",
           "ci_match_patterns": [
             "\\barson\\b"
-          ]
-        },
-        {
-          "author": "Sam Meredith",
-          "title": "NATO member Estonia to close Russia border after attempted 'sabotage' of drone maker",
-          "outlet": "CNBC",
-          "published": "November 16, 2026",
-          "publishedAt": "2026-11-16T09:30:31Z",
-          "link": "https://www.cnbc.com/2026/11/16/nato-estonia-russia-border-ukraine-war.html",
-          "citation": "(U) Sam Meredith. \"NATO member Estonia to close Russia border after attempted 'sabotage' of drone maker.\" CNBC, November 16, 2026. https://www.cnbc.com/2026/11/16/nato-estonia-russia-border-ukraine-war.html. Accessed December 2, 2026.",
-          "ci_match_patterns": [
-            "\\bsabotage\\b"
-          ]
-        },
-        {
-          "author": "Israel National News",
-          "title": "Estonia to close Russian border crossings following suspected sabotage attack",
-          "outlet": "Israelnationalnews.com",
-          "published": "November 16, 2026",
-          "publishedAt": "2026-11-16T09:01:54Z",
-          "link": "https://www.israelnationalnews.com/flashes/697542",
-          "citation": "(U) Israel National News. \"Estonia to close Russian border crossings following suspected sabotage attack.\" Israelnationalnews.com, November 16, 2026. https://www.israelnationalnews.com/flashes/697542. Accessed December 2, 2026.",
-          "ci_match_patterns": [
-            "\\bsabotage\\b"
           ]
         }
       ]
@@ -4277,9 +4413,22 @@
     },
     {
       "query": "(\"intelligence service\" OR \"intelligence services\" OR \"foreign intelligence\" OR \"state intelligence\") AND (charged OR indictment OR plot OR arrest OR sabotage OR assassination OR \"murder for hire\")",
-      "count": 15,
+      "count": 16,
       "error": null,
       "articles": [
+        {
+          "author": "RT",
+          "title": "Ukrainian bomb plots thwarted in Russian security operations (FSB VIDEOS)",
+          "outlet": "Rt-english.com",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T12:21:45Z",
+          "link": "https://rt-english.com/russia/649548-ukraine-rail-bombing-plots/",
+          "citation": "(U) RT. \"Ukrainian bomb plots thwarted in Russian security operations (FSB VIDEOS).\" Rt-english.com, December 1, 2026. https://rt-english.com/russia/649548-ukraine-rail-bombing-plots/. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bbombing\\b",
+            "\\bfsb\\b"
+          ]
+        },
         {
           "author": "Daniel McLaughlin",
           "title": "‘We will not be intimidated’: Estonia closes border with Russia over sabotage attacks",
@@ -4465,9 +4614,21 @@
     },
     {
       "query": "\"Supply chain\" AND (compromise OR breach OR poisoned OR \"software supply\")",
-      "count": 7,
+      "count": 8,
       "error": null,
       "articles": [
+        {
+          "author": "Craig Risi",
+          "title": "Optimizely Supply-Chain Attack Delivers Malware Through Websites of Major Global Brands",
+          "outlet": "InfoQ.com",
+          "published": "December 1, 2026",
+          "publishedAt": "2026-12-01T12:00:00Z",
+          "link": "https://www.infoq.com/news/2026/12/optimizely-malware-attack/",
+          "citation": "(U) Craig Risi. \"Optimizely Supply-Chain Attack Delivers Malware Through Websites of Major Global Brands.\" InfoQ.com, December 1, 2026. https://www.infoq.com/news/2026/12/optimizely-malware-attack/. Accessed December 2, 2026.",
+          "ci_match_patterns": [
+            "\\bsupply[- ]chain (compromise|breach|attack|poison)\\b"
+          ]
+        },
         {
           "author": "Jim Hᴏft",
           "title": "European Software Giant SAP Hit by Reported Cyberattack — 99 of the World’s 100 Largest Companies Are SAP Customers",

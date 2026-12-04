@@ -1,20 +1,56 @@
 {
-  "pulled_at_utc": "2026-12-04T13:20:35Z",
+  "pulled_at_utc": "2026-12-04T18:52:50Z",
   "accessed": "December 4, 2026",
-  "filtered_at_utc": "2026-12-04T13:28:07Z",
+  "filtered_at_utc": "2026-12-04T18:59:27Z",
   "filter": "manual_title_review_terrorism_or_CI",
   "source_file": "newspull_merged.json",
-  "source_article_count": 2233,
-  "article_count": 299,
-  "dropped_count": 1934,
+  "source_article_count": 2235,
+  "article_count": 305,
+  "dropped_count": 1930,
   "term_count": 25,
   "note": "Title-only CI/terrorism screen. Transactional contract/award/market pieces excluded. Biztoc dropped.",
   "results": [
     {
       "query": "(Drone OR UAS OR UAV) AND (\"drone attack\" OR \"drone strike\" OR incursion OR \"hostile drone\" OR \"counter-UAS\" OR airport OR substation OR border OR port)",
-      "count": 7,
+      "count": 10,
       "error": null,
       "articles": [
+        {
+          "author": "United Nations",
+          "title": "Secretary-General Strongly Condemns Suspected Drone Strike Impacting Humanitarian Guesthouse in South Darfur",
+          "outlet": "UN News",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T18:52:19Z",
+          "link": "https://press.un.org/en/2026/sgsm23402.doc.htm",
+          "citation": "(U) United Nations. \"Secretary-General Strongly Condemns Suspected Drone Strike Impacting Humanitarian Guesthouse in South Darfur.\" UN News, December 3, 2026. https://press.un.org/en/2026/sgsm23402.doc.htm. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bdrone (attack|strike|incursion|sighting)\\b"
+          ]
+        },
+        {
+          "author": "Antonio Graceffo",
+          "title": "Nuclear-Armed Pakistan to Send Troops to Saudi Arabia as Houthi Missiles Kill Dozens of Yemeni Soldiers on Saudi Soil",
+          "outlet": "Thegatewaypundit.com",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T16:15:40Z",
+          "link": "https://www.thegatewaypundit.com/2026/12/nuclear-armed-pakistan-send-troops-saudi-arabia-as/",
+          "citation": "(U) Antonio Graceffo. \"Nuclear-Armed Pakistan to Send Troops to Saudi Arabia as Houthi Missiles Kill Dozens of Yemeni Soldiers on Saudi Soil.\" Thegatewaypundit.com, December 3, 2026. https://www.thegatewaypundit.com/2026/12/nuclear-armed-pakistan-send-troops-saudi-arabia-as/. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "feedfeeder",
+          "title": "Russian strike kills four in Kyiv as Ukraine launches massive drone attack - France 24",
+          "outlet": "Slashdot.org",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T13:32:38Z",
+          "link": "https://slashdot.org/firehose.pl?op=view&id=186950491",
+          "citation": "(U) feedfeeder. \"Russian strike kills four in Kyiv as Ukraine launches massive drone attack - France 24.\" Slashdot.org, December 3, 2026. https://slashdot.org/firehose.pl?op=view&id=186950491. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bdrone (attack|strike|incursion|sighting)\\b"
+          ]
+        },
         {
           "author": "Ryan Harkness",
           "title": "No warning: Houthi missile hits building 6 miles from UFC Saudi Arabia venue",
@@ -371,7 +407,7 @@
     },
     {
       "query": "\"Active shooter\" OR \"mass shooting\" OR \"mass casualty incident\" OR \"armed assault\"",
-      "count": 8,
+      "count": 6,
       "error": null,
       "articles": [
         {
@@ -442,30 +478,6 @@
           "publishedAt": "2026-11-28T00:09:19Z",
           "link": "https://nypost.com/2026/11/27/us-news/mass-casualty-declared-in-california-as-multiple-cars-crash-near-cliff/",
           "citation": "(U) Justin Choi. \"Mass casualty declared as multiple cars crash sending one spiraling down cliff in California.\" New York Post, November 28, 2026. https://nypost.com/2026/11/27/us-news/mass-casualty-declared-in-california-as-multiple-cars-crash-near-cliff/. Accessed December 4, 2026.",
-          "ci_match_patterns": [
-            "\\bmass (casualty|shooting)\\b"
-          ]
-        },
-        {
-          "author": "JENNIFER PELTZ Associated Press",
-          "title": "Social media firms not liable for the 2022 Buffalo mass shooting, New York's top court says",
-          "outlet": "Abcnews.com",
-          "published": "November 24, 2026",
-          "publishedAt": "2026-11-24T20:58:08Z",
-          "link": "https://abcnews.com/Technology/wireStory/social-media-firms-liable-2022-buffalo-mass-shooting-138422174",
-          "citation": "(U) JENNIFER PELTZ Associated Press. \"Social media firms not liable for the 2022 Buffalo mass shooting, New York's top court says.\" Abcnews.com, November 24, 2026. https://abcnews.com/Technology/wireStory/social-media-firms-liable-2022-buffalo-mass-shooting-138422174. Accessed December 4, 2026.",
-          "ci_match_patterns": [
-            "\\bmass (casualty|shooting)\\b"
-          ]
-        },
-        {
-          "author": "wgrz via msn",
-          "title": "New York court rules social media firms not liable in Buffalo Tops mass shooting lawsuit",
-          "outlet": "Freerepublic.com",
-          "published": "November 24, 2026",
-          "publishedAt": "2026-11-24T14:15:23Z",
-          "link": "https://freerepublic.com/focus/f-news/4404139/posts",
-          "citation": "(U) wgrz via msn. \"New York court rules social media firms not liable in Buffalo Tops mass shooting lawsuit.\" Freerepublic.com, November 24, 2026. https://freerepublic.com/focus/f-news/4404139/posts. Accessed December 4, 2026.",
           "ci_match_patterns": [
             "\\bmass (casualty|shooting)\\b"
           ]
@@ -565,9 +577,33 @@
     },
     {
       "query": "Arson AND (substation OR \"power plant\" OR mosque OR church OR synagogue OR warehouse OR rail OR electrical)",
-      "count": 33,
+      "count": 34,
       "error": null,
       "articles": [
+        {
+          "author": "Umar Farooq",
+          "title": "FBI investigating suspected arson attacks on two mosques in Texas",
+          "outlet": "Al Jazeera English",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T18:32:21Z",
+          "link": "https://www.aljazeera.com/news/2026/12/3/suspected-arson-attacks-gut-two-mosques-in-texas",
+          "citation": "(U) Umar Farooq. \"FBI investigating suspected arson attacks on two mosques in Texas.\" Al Jazeera English, December 3, 2026. https://www.aljazeera.com/news/2026/12/3/suspected-arson-attacks-gut-two-mosques-in-texas. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\barson\\b"
+          ]
+        },
+        {
+          "author": "RFE/RL's Ukrainian Service",
+          "title": "Over A Quarter Of Russia's Sabotage Recruits In Ukraine Are Minors, Kyiv Says. Here's How It Happens.",
+          "outlet": "Radio Free Europe/ Radio Liberty",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T18:19:41Z",
+          "link": "https://www.rferl.org/a/ukraine-sabotage-russia-intelligence-teenagers-/33912745.html",
+          "citation": "(U) RFE/RL's Ukrainian Service. \"Over A Quarter Of Russia's Sabotage Recruits In Ukraine Are Minors, Kyiv Says. Here's How It Happens..\" Radio Free Europe/ Radio Liberty, December 3, 2026. https://www.rferl.org/a/ukraine-sabotage-russia-intelligence-teenagers-/33912745.html. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bsabotage\\b"
+          ]
+        },
         {
           "author": "Antonio Graceffo",
           "title": "‘Christians, Get Out’: Huckabee Calls Church Arsonists ‘Israeli Terrorists’ After West Bank Churches Torched Before Christmas",
@@ -954,26 +990,26 @@
           "ci_match_patterns": [
             "\\bsabotage\\b"
           ]
-        },
-        {
-          "author": "JILL LAWLESS Associated Press",
-          "title": "British officials warn UK firms aiding Ukraine to brace for Russian sabotage threats",
-          "outlet": "Abcnews.com",
-          "published": "November 24, 2026",
-          "publishedAt": "2026-11-24T12:53:19Z",
-          "link": "https://abcnews.com/International/wireStory/british-officials-warn-uk-firms-aiding-ukraine-brace-138406967",
-          "citation": "(U) JILL LAWLESS Associated Press. \"British officials warn UK firms aiding Ukraine to brace for Russian sabotage threats.\" Abcnews.com, November 24, 2026. https://abcnews.com/International/wireStory/british-officials-warn-uk-firms-aiding-ukraine-brace-138406967. Accessed December 4, 2026.",
-          "ci_match_patterns": [
-            "\\bsabotage\\b"
-          ]
         }
       ]
     },
     {
       "query": "(CBRN OR chemical OR biological OR radiological OR nuclear) AND (weapon OR plot OR attack OR seized OR ricin OR \"dirty bomb\")",
-      "count": 3,
+      "count": 2,
       "error": null,
       "articles": [
+        {
+          "author": "Antonio Graceffo",
+          "title": "Nuclear-Armed Pakistan to Send Troops to Saudi Arabia as Houthi Missiles Kill Dozens of Yemeni Soldiers on Saudi Soil",
+          "outlet": "Thegatewaypundit.com",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T16:15:40Z",
+          "link": "https://www.thegatewaypundit.com/2026/12/nuclear-armed-pakistan-send-troops-saudi-arabia-as/",
+          "citation": "(U) Antonio Graceffo. \"Nuclear-Armed Pakistan to Send Troops to Saudi Arabia as Houthi Missiles Kill Dozens of Yemeni Soldiers on Saudi Soil.\" Thegatewaypundit.com, December 3, 2026. https://www.thegatewaypundit.com/2026/12/nuclear-armed-pakistan-send-troops-saudi-arabia-as/. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
         {
           "author": "Kelsey Davenport, Jay Tilden, Miles Pomper, Gary Ackerman",
           "title": "What Are the Real Risks of a Dirty Bomb Attack?",
@@ -985,38 +1021,38 @@
           "ci_match_patterns": [
             "\\bdirty bomb\\b"
           ]
-        },
-        {
-          "author": "RT",
-          "title": "Ukrainian drone strike on car kills three in Russia – governor",
-          "outlet": "Rt-english.com",
-          "published": "December 2, 2026",
-          "publishedAt": "2026-12-02T09:02:45Z",
-          "link": "https://rt-english.com/russia/649596-deadly-ukrainian-drone-strikes/",
-          "citation": "(U) RT. \"Ukrainian drone strike on car kills three in Russia – governor.\" Rt-english.com, December 2, 2026. https://rt-english.com/russia/649596-deadly-ukrainian-drone-strikes/. Accessed December 4, 2026.",
-          "ci_match_patterns": [
-            "\\bdrone (attack|strike|incursion|sighting)\\b"
-          ]
-        },
-        {
-          "author": "Αλεξία Αμβράζη",
-          "title": "Cyberattack on Greek ministries: What Chinese hackers may have been looking for and how they gained access",
-          "outlet": "Protothema.gr",
-          "published": "December 2, 2026",
-          "publishedAt": "2026-12-02T05:50:59Z",
-          "link": "https://en.protothema.gr/2026/12/02/cyberattack-on-greek-ministries-what-chinese-hackers-may-have-been-looking-for-and-how-they-gained-access/",
-          "citation": "(U) Αλεξία Αμβράζη. \"Cyberattack on Greek ministries: What Chinese hackers may have been looking for and how they gained access.\" Protothema.gr, December 2, 2026. https://en.protothema.gr/2026/12/02/cyberattack-on-greek-ministries-what-chinese-hackers-may-have-been-looking-for-and-how-they-gained-access/. Accessed December 4, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
         }
       ]
     },
     {
       "query": "(Cyberattack OR SCADA OR \"Industrial Control Systems\") AND (hack OR ransomware OR breach OR sabotage OR outage OR \"water utility\" OR \"power grid\")",
-      "count": 36,
+      "count": 34,
       "error": null,
       "articles": [
+        {
+          "author": "Connor Jones",
+          "title": "UK tells public services to stop paying the ransomware racket",
+          "outlet": "Theregister.com",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T14:44:00Z",
+          "link": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
+          "citation": "(U) Connor Jones. \"UK tells public services to stop paying the ransomware racket.\" Theregister.com, December 3, 2026. https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bransomware\\b"
+          ]
+        },
+        {
+          "author": "Carly Page",
+          "title": "Foxconn confirms cyberattack as extortion crew demands $15M",
+          "outlet": "Theregister.com",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T14:01:00Z",
+          "link": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
+          "citation": "(U) Carly Page. \"Foxconn confirms cyberattack as extortion crew demands $15M.\" Theregister.com, December 3, 2026. https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
         {
           "author": "CNA Staff",
           "title": "UK to ban schools, hospitals from paying ransomware demands",
@@ -1400,54 +1436,6 @@
           "ci_match_patterns": [
             "\\bransomware\\b"
           ]
-        },
-        {
-          "author": "Associated Press",
-          "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-          "outlet": "Securityweek.com",
-          "published": "November 30, 2026",
-          "publishedAt": "2026-11-30T08:22:53Z",
-          "link": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-          "citation": "(U) Associated Press. \"UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack.\" Securityweek.com, November 30, 2026. https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/. Accessed December 4, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Cassie B.",
-          "title": "College Board hit by suspected AI cyberattack as financial aid deadlines loom",
-          "outlet": "Naturalnews.com",
-          "published": "November 30, 2026",
-          "publishedAt": "2026-11-30T06:00:00Z",
-          "link": "https://www.naturalnews.com/2026-11-30-college-board-ai-cyberattack-financial-aid.html",
-          "citation": "(U) Cassie B.. \"College Board hit by suspected AI cyberattack as financial aid deadlines loom.\" Naturalnews.com, November 30, 2026. https://www.naturalnews.com/2026-11-30-college-board-ai-cyberattack-financial-aid.html. Accessed December 4, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "TOI Tech Desk",
-          "title": "Cyberattack exposes personal data of 190,000 crypto exchange users in 3 countries",
-          "outlet": "The Times of India",
-          "published": "November 30, 2026",
-          "publishedAt": "2026-11-30T04:11:23Z",
-          "link": "https://timesofindia.indiatimes.com/technology/tech-news/cyberattack-exposes-personal-data-of-190000-crypto-exchange-users-in-3-countries/articleshow/136281269.cms",
-          "citation": "(U) TOI Tech Desk. \"Cyberattack exposes personal data of 190,000 crypto exchange users in 3 countries.\" The Times of India, November 30, 2026. https://timesofindia.indiatimes.com/technology/tech-news/cyberattack-exposes-personal-data-of-190000-crypto-exchange-users-in-3-countries/articleshow/136281269.cms. Accessed December 4, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "John Chen",
-          "title": "Buda suffers cyberattack, exposing data of 190K users across Latin America",
-          "outlet": "Crypto Briefing",
-          "published": "November 30, 2026",
-          "publishedAt": "2026-11-30T03:50:36Z",
-          "link": "https://cryptobriefing.com/buda-cyberattack-exposes-190k-users-data/",
-          "citation": "(U) John Chen. \"Buda suffers cyberattack, exposing data of 190K users across Latin America.\" Crypto Briefing, November 30, 2026. https://cryptobriefing.com/buda-cyberattack-exposes-190k-users-data/. Accessed December 4, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
         }
       ]
     },
@@ -1588,9 +1576,33 @@
     },
     {
       "query": "(Terrorism OR terrorist OR \"extremist group\") AND (plot OR arrested OR charged OR foiled OR bombing) NOT memorial NOT anniversary",
-      "count": 16,
+      "count": 13,
       "error": null,
       "articles": [
+        {
+          "author": "RFE/RL's Ukrainian Service",
+          "title": "Over A Quarter Of Russia's Sabotage Recruits In Ukraine Are Minors, Kyiv Says. Here's How It Happens.",
+          "outlet": "Radio Free Europe/ Radio Liberty",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T18:19:41Z",
+          "link": "https://www.rferl.org/a/ukraine-sabotage-russia-intelligence-teenagers-/33912745.html",
+          "citation": "(U) RFE/RL's Ukrainian Service. \"Over A Quarter Of Russia's Sabotage Recruits In Ukraine Are Minors, Kyiv Says. Here's How It Happens..\" Radio Free Europe/ Radio Liberty, December 3, 2026. https://www.rferl.org/a/ukraine-sabotage-russia-intelligence-teenagers-/33912745.html. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bsabotage\\b"
+          ]
+        },
+        {
+          "author": "Al Jazeera Staff",
+          "title": "Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board",
+          "outlet": "Al Jazeera English",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T15:35:08Z",
+          "link": "https://www.aljazeera.com/news/2026/12/3/flydubai-resumes-flights-to-israel-after-terrorist-axe-attack-on-board",
+          "citation": "(U) Al Jazeera Staff. \"Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board.\" Al Jazeera English, December 3, 2026. https://www.aljazeera.com/news/2026/12/3/flydubai-resumes-flights-to-israel-after-terrorist-axe-attack-on-board. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
         {
           "author": "Eliana Silver",
           "title": "Notorious British female jihadist whose four-year-old son executed prisoners in an ISIS video is arrested in Syria",
@@ -1722,67 +1734,6 @@
           "citation": "(U) Frances Martel. \"Pakistan Honors Defense Pact with Saudi Arabia, Deploying Troops amid Houthi Attacks.\" Breitbart News, November 30, 2026. https://www.breitbart.com/middle-east/2026/11/30/pakistan-honors-defense-pact-with-saudi-arabia-deploying-troops-amid-houthi-attacks/. Accessed December 4, 2026.",
           "ci_match_patterns": [
             "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Jon Austin",
-          "title": "'ISIS terrorist' from Kuwait who raped woman just months after arriving in UK on small boat is jailed for six years",
-          "outlet": "Dailymail.com",
-          "published": "November 30, 2026",
-          "publishedAt": "2026-11-30T10:36:56Z",
-          "link": "https://www.dailymail.com/news/article-16332303/ISIS-terrorist-Kuwait-raped-woman-just-months-arriving-UK-small-boat-jailed-six-years.html",
-          "citation": "(U) Jon Austin. \"'ISIS terrorist' from Kuwait who raped woman just months after arriving in UK on small boat is jailed for six years.\" Dailymail.com, November 30, 2026. https://www.dailymail.com/news/article-16332303/ISIS-terrorist-Kuwait-raped-woman-just-months-arriving-UK-small-boat-jailed-six-years.html. Accessed December 4, 2026.",
-          "ci_match_patterns": [
-            "\\bterroris(m|t|ts)\\b",
-            "\\bisis\\b"
-          ]
-        },
-        {
-          "author": "RT",
-          "title": "Kiev incited teens to carry out massacres in Russia – FSB (VIDEO)",
-          "outlet": "Rt-english.com",
-          "published": "November 30, 2026",
-          "publishedAt": "2026-11-30T09:53:20Z",
-          "link": "https://rt-english.com/russia/649489-ukraine-teens-massacre-fsb/",
-          "citation": "(U) RT. \"Kiev incited teens to carry out massacres in Russia – FSB (VIDEO).\" Rt-english.com, November 30, 2026. https://rt-english.com/russia/649489-ukraine-teens-massacre-fsb/. Accessed December 4, 2026.",
-          "ci_match_patterns": [
-            "\\bfsb\\b"
-          ]
-        },
-        {
-          "author": "Stepheny Price",
-          "title": "Toronto police make arrests, shut down conference allegedly organized by designated terrorist group",
-          "outlet": "Fox News",
-          "published": "November 30, 2026",
-          "publishedAt": "2026-11-30T03:29:24Z",
-          "link": "https://www.foxnews.com/world/toronto-police-make-arrests-shut-down-conference-allegedly-organized-designated-terrorist-group",
-          "citation": "(U) Stepheny Price. \"Toronto police make arrests, shut down conference allegedly organized by designated terrorist group.\" Fox News, November 30, 2026. https://www.foxnews.com/world/toronto-police-make-arrests-shut-down-conference-allegedly-organized-designated-terrorist-group. Accessed December 4, 2026.",
-          "ci_match_patterns": [
-            "\\bterroris(m|t|ts)\\b"
-          ]
-        },
-        {
-          "author": "Isaac Crowson, Aidan Radnedge",
-          "title": "Sudanese pharmacist who helped ISIS fanatic she met on SingleMuslim.com plot 'Mother of Satan' Christmas bomb attack in Britain makes fresh bid for freedom",
-          "outlet": "Dailymail.com",
-          "published": "November 30, 2026",
-          "publishedAt": "2026-11-30T01:21:18Z",
-          "link": "https://www.dailymail.com/news/article-16326183/Sudanese-pharmacist-ISIS-fanatic-Christmas-bomb-attack-plot.html",
-          "citation": "(U) Isaac Crowson, Aidan Radnedge. \"Sudanese pharmacist who helped ISIS fanatic she met on SingleMuslim.com plot 'Mother of Satan' Christmas bomb attack in Britain makes fresh bid for freedom.\" Dailymail.com, November 30, 2026. https://www.dailymail.com/news/article-16326183/Sudanese-pharmacist-ISIS-fanatic-Christmas-bomb-attack-plot.html. Accessed December 4, 2026.",
-          "ci_match_patterns": [
-            "\\bisis\\b"
-          ]
-        },
-        {
-          "author": "Last Updated: 7 minutes ago",
-          "title": "Toronto police and security units shut down event allegedly run by terrorist group",
-          "outlet": "CBC News",
-          "published": "November 29, 2026",
-          "publishedAt": "2026-11-29T22:38:59Z",
-          "link": "https://www.cbc.ca/news/canada/toronto/toronto-police-terrorism-masar-badil-9.7441226",
-          "citation": "(U) Last Updated: 7 minutes ago. \"Toronto police and security units shut down event allegedly run by terrorist group.\" CBC News, November 29, 2026. https://www.cbc.ca/news/canada/toronto/toronto-police-terrorism-masar-badil-9.7441226. Accessed December 4, 2026.",
-          "ci_match_patterns": [
-            "\\bterroris(m|t|ts)\\b"
           ]
         }
       ]
@@ -2108,9 +2059,57 @@
     },
     {
       "query": "(ISIS OR \"Islamic State\" OR \"al-Qaeda\" OR \"al-Shabaab\" OR Houthi OR Houthis) AND (attack OR plot OR claimed OR drone OR missile)",
-      "count": 21,
+      "count": 24,
       "error": null,
       "articles": [
+        {
+          "author": "Antonio Graceffo",
+          "title": "Nuclear-Armed Pakistan to Send Troops to Saudi Arabia as Houthi Missiles Kill Dozens of Yemeni Soldiers on Saudi Soil",
+          "outlet": "Thegatewaypundit.com",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T16:15:40Z",
+          "link": "https://www.thegatewaypundit.com/2026/12/nuclear-armed-pakistan-send-troops-saudi-arabia-as/",
+          "citation": "(U) Antonio Graceffo. \"Nuclear-Armed Pakistan to Send Troops to Saudi Arabia as Houthi Missiles Kill Dozens of Yemeni Soldiers on Saudi Soil.\" Thegatewaypundit.com, December 3, 2026. https://www.thegatewaypundit.com/2026/12/nuclear-armed-pakistan-send-troops-saudi-arabia-as/. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Al Jazeera English Staff",
+          "title": "Four injured in Riyadh after Houthi missile intercepted",
+          "outlet": "Al Jazeera English",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T15:03:59Z",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/four-injured-in-riyadh-after-houthi-missile-intercepted",
+          "citation": "(U) Al Jazeera English Staff. \"Four injured in Riyadh after Houthi missile intercepted.\" Al Jazeera English, December 3, 2026. https://www.aljazeera.com/video/newsfeed/2026/12/3/four-injured-in-riyadh-after-houthi-missile-intercepted. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "feedfeeder",
+          "title": "At least 4 Syrian military personnel killed in Houthi attack in Saudi Arabia, officials say - AP News",
+          "outlet": "Slashdot.org",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T14:33:20Z",
+          "link": "https://slashdot.org/firehose.pl?op=view&id=186950833",
+          "citation": "(U) feedfeeder. \"At least 4 Syrian military personnel killed in Houthi attack in Saudi Arabia, officials say - AP News.\" Slashdot.org, December 3, 2026. https://slashdot.org/firehose.pl?op=view&id=186950833. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "GHAITH ALSAYED Associated Press, SAMY MAGDY Associated Press",
+          "title": "At least 4 Syrian military personnel killed in Houthi attack in Saudi Arabia, officials say",
+          "outlet": "Abcnews.com",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T13:44:34Z",
+          "link": "https://abcnews.com/International/wireStory/4-syrian-military-personnel-killed-houthi-attack-saudi-138627769",
+          "citation": "(U) GHAITH ALSAYED Associated Press, SAMY MAGDY Associated Press. \"At least 4 Syrian military personnel killed in Houthi attack in Saudi Arabia, officials say.\" Abcnews.com, December 3, 2026. https://abcnews.com/International/wireStory/4-syrian-military-personnel-killed-houthi-attack-saudi-138627769. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
         {
           "author": "Ryan Harkness",
           "title": "No warning: Houthi missile hits building 6 miles from UFC Saudi Arabia venue",
@@ -2351,18 +2350,6 @@
           "ci_match_patterns": [
             "\\bhouthi(s)?\\b"
           ]
-        },
-        {
-          "author": "Frances Martel",
-          "title": "Pakistan Honors Defense Pact with Saudi Arabia, Deploying Troops amid Houthi Attacks",
-          "outlet": "Breitbart News",
-          "published": "November 30, 2026",
-          "publishedAt": "2026-11-30T13:59:08Z",
-          "link": "https://www.breitbart.com/middle-east/2026/11/30/pakistan-honors-defense-pact-with-saudi-arabia-deploying-troops-amid-houthi-attacks/",
-          "citation": "(U) Frances Martel. \"Pakistan Honors Defense Pact with Saudi Arabia, Deploying Troops amid Houthi Attacks.\" Breitbart News, November 30, 2026. https://www.breitbart.com/middle-east/2026/11/30/pakistan-honors-defense-pact-with-saudi-arabia-deploying-troops-amid-houthi-attacks/. Accessed December 4, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
         }
       ]
     },
@@ -2399,9 +2386,33 @@
     },
     {
       "query": "\"Critical infrastructure\" AND (attack OR sabotage OR incident OR outage OR hack) NOT contract NOT loan",
-      "count": 15,
+      "count": 16,
       "error": null,
       "articles": [
+        {
+          "author": "feedfeeder",
+          "title": "UK tells public services to stop paying the ransomware racket",
+          "outlet": "Slashdot.org",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T14:54:04Z",
+          "link": "https://slashdot.org/firehose.pl?op=view&id=186950983",
+          "citation": "(U) feedfeeder. \"UK tells public services to stop paying the ransomware racket.\" Slashdot.org, December 3, 2026. https://slashdot.org/firehose.pl?op=view&id=186950983. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bransomware\\b"
+          ]
+        },
+        {
+          "author": "Connor Jones",
+          "title": "UK tells public services to stop paying the ransomware racket",
+          "outlet": "Theregister.com",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T14:44:00Z",
+          "link": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
+          "citation": "(U) Connor Jones. \"UK tells public services to stop paying the ransomware racket.\" Theregister.com, December 3, 2026. https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bransomware\\b"
+          ]
+        },
         {
           "author": "Zeljka Zorz",
           "title": "UK to ban ransomware payments for public sector, critical infrastructure orgs",
@@ -2570,18 +2581,6 @@
           "ci_match_patterns": [
             "\\bcyber ?attack\\b"
           ]
-        },
-        {
-          "author": "PAN PYLAS Associated Press",
-          "title": "UK's biggest-spending government department hit by a cyberattack",
-          "outlet": "Abcnews.com",
-          "published": "November 28, 2026",
-          "publishedAt": "2026-11-28T17:42:54Z",
-          "link": "https://abcnews.com/Business/wireStory/uks-biggest-spending-government-department-confirms-hit-cyberattack-138501313",
-          "citation": "(U) PAN PYLAS Associated Press. \"UK's biggest-spending government department hit by a cyberattack.\" Abcnews.com, November 28, 2026. https://abcnews.com/Business/wireStory/uks-biggest-spending-government-department-confirms-hit-cyberattack-138501313. Accessed December 4, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
         }
       ]
     },
@@ -2741,9 +2740,33 @@
     },
     {
       "query": "(Espionage OR \"murder for hire\" OR assassination OR \"finance terrorism\" OR \"material support\") AND (charged OR indictment OR arrested OR plot OR expelled OR diplomat OR \"trade secret\" OR classified)",
-      "count": 14,
+      "count": 16,
       "error": null,
       "articles": [
+        {
+          "author": "Ethan Manera",
+          "title": "Fake NZSIS website believed to be linked to Russia aligned espionage campaign",
+          "outlet": "New Zealand Herald",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T16:00:00Z",
+          "link": "https://www.nzherald.co.nz/nz/politics/fake-nzsis-website-believed-to-be-linked-to-russia-aligned-espionage-campaign/premium/EADLKXY4WJF2XBUUQIQKGCHLTU/",
+          "citation": "(U) Ethan Manera. \"Fake NZSIS website believed to be linked to Russia aligned espionage campaign.\" New Zealand Herald, December 3, 2026. https://www.nzherald.co.nz/nz/politics/fake-nzsis-website-believed-to-be-linked-to-russia-aligned-espionage-campaign/premium/EADLKXY4WJF2XBUUQIQKGCHLTU/. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bespionage\\b"
+          ]
+        },
+        {
+          "author": "Randall King",
+          "title": "Violent Santa to Kennedy assassination: 2 new movies showcase Winnipeg's versatility as filming location",
+          "outlet": "CBC News",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T15:39:53Z",
+          "link": "https://www.cbc.ca/news/canada/manitoba/winnipeg-movies-violent-night-2-1963-9.7445240",
+          "citation": "(U) Randall King. \"Violent Santa to Kennedy assassination: 2 new movies showcase Winnipeg's versatility as filming location.\" CBC News, December 3, 2026. https://www.cbc.ca/news/canada/manitoba/winnipeg-movies-violent-night-2-1963-9.7445240. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bassassination\\b"
+          ]
+        },
         {
           "author": "Kevin Maimann",
           "title": "How the Jensen Huang Nvidia scandal revives an outdated spy trope",
@@ -2916,9 +2939,33 @@
     },
     {
       "query": "(\"Russian intelligence\" OR GRU OR FSB OR SVR) AND (charged OR plot OR arrest OR sabotage OR surveillance)",
-      "count": 22,
+      "count": 24,
       "error": null,
       "articles": [
+        {
+          "author": "RFE/RL's Ukrainian Service",
+          "title": "Over A Quarter Of Russia's Sabotage Recruits In Ukraine Are Minors, Kyiv Says. Here's How It Happens.",
+          "outlet": "Radio Free Europe/ Radio Liberty",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T18:19:41Z",
+          "link": "https://www.rferl.org/a/ukraine-sabotage-russia-intelligence-teenagers-/33912745.html",
+          "citation": "(U) RFE/RL's Ukrainian Service. \"Over A Quarter Of Russia's Sabotage Recruits In Ukraine Are Minors, Kyiv Says. Here's How It Happens..\" Radio Free Europe/ Radio Liberty, December 3, 2026. https://www.rferl.org/a/ukraine-sabotage-russia-intelligence-teenagers-/33912745.html. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bsabotage\\b"
+          ]
+        },
+        {
+          "author": "Ethan Manera",
+          "title": "Fake NZSIS website believed to be linked to Russia aligned espionage campaign",
+          "outlet": "New Zealand Herald",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T16:00:00Z",
+          "link": "https://www.nzherald.co.nz/nz/politics/fake-nzsis-website-believed-to-be-linked-to-russia-aligned-espionage-campaign/premium/EADLKXY4WJF2XBUUQIQKGCHLTU/",
+          "citation": "(U) Ethan Manera. \"Fake NZSIS website believed to be linked to Russia aligned espionage campaign.\" New Zealand Herald, December 3, 2026. https://www.nzherald.co.nz/nz/politics/fake-nzsis-website-believed-to-be-linked-to-russia-aligned-espionage-campaign/premium/EADLKXY4WJF2XBUUQIQKGCHLTU/. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bespionage\\b"
+          ]
+        },
         {
           "author": "Thibault Krause",
           "title": "Germany charges 2 over alleged Russian plot to kill drone supplier to Ukraine",
@@ -3194,9 +3241,21 @@
     },
     {
       "query": "(\"Chinese intelligence\" OR MSS OR \"Ministry of State Security\" OR Guoanbu OR MSSA OR \"United Front\" OR \"PLA intelligence\") AND (charged OR plot OR arrest OR sabotage OR surveillance OR espionage)",
-      "count": 4,
+      "count": 5,
       "error": null,
       "articles": [
+        {
+          "author": "ashilov@gmail.com (Anton Shilov) , Anton Shilov",
+          "title": "Nvidia made a secret agreement with the Chinese Communist Party, House Select claims",
+          "outlet": "Tom's Hardware UK",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T14:30:00Z",
+          "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
+          "citation": "(U) ashilov@gmail.com (Anton Shilov) , Anton Shilov. \"Nvidia made a secret agreement with the Chinese Communist Party, House Select claims.\" Tom's Hardware UK, December 3, 2026. https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bespionage\\b"
+          ]
+        },
         {
           "author": "Αλεξία Αμβράζη",
           "title": "Cyberattack on Greek ministries: What Chinese hackers may have been looking for and how they gained access",
@@ -3249,7 +3308,7 @@
     },
     {
       "query": "(\"Iranian intelligence\" OR MOIS OR VEVAK OR \"IRGC\" OR \"Quds Force\" OR Quds) AND (charged OR plot OR arrest OR sabotage OR surveillance OR assassination)",
-      "count": 18,
+      "count": 17,
       "error": null,
       "articles": [
         {
@@ -3458,27 +3517,38 @@
             "\\birgc\\b",
             "\\bdrone (attack|strike|incursion|sighting)\\b"
           ]
-        },
-        {
-          "author": "100% Fed Up",
-          "title": "JUST IN: U.S. Responds After IRGC Drone Attack Targets American Base",
-          "outlet": "Freerepublic.com",
-          "published": "November 18, 2026",
-          "publishedAt": "2026-11-18T02:08:29Z",
-          "link": "https://freerepublic.com/focus/f-news/4403433/posts",
-          "citation": "(U) 100% Fed Up. \"JUST IN: U.S. Responds After IRGC Drone Attack Targets American Base.\" Freerepublic.com, November 18, 2026. https://freerepublic.com/focus/f-news/4403433/posts. Accessed December 4, 2026.",
-          "ci_match_patterns": [
-            "\\birgc\\b",
-            "\\bdrone (attack|strike|incursion|sighting)\\b"
-          ]
         }
       ]
     },
     {
       "query": "(\"intelligence service\" OR \"intelligence services\" OR \"foreign intelligence\" OR \"state intelligence\") AND (charged OR indictment OR plot OR arrest OR sabotage OR assassination OR \"murder for hire\")",
-      "count": 21,
+      "count": 23,
       "error": null,
       "articles": [
+        {
+          "author": "RFE/RL's Ukrainian Service",
+          "title": "Over A Quarter Of Russia's Sabotage Recruits In Ukraine Are Minors, Kyiv Says. Here's How It Happens.",
+          "outlet": "Radio Free Europe/ Radio Liberty",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T18:19:41Z",
+          "link": "https://www.rferl.org/a/ukraine-sabotage-russia-intelligence-teenagers-/33912745.html",
+          "citation": "(U) RFE/RL's Ukrainian Service. \"Over A Quarter Of Russia's Sabotage Recruits In Ukraine Are Minors, Kyiv Says. Here's How It Happens..\" Radio Free Europe/ Radio Liberty, December 3, 2026. https://www.rferl.org/a/ukraine-sabotage-russia-intelligence-teenagers-/33912745.html. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bsabotage\\b"
+          ]
+        },
+        {
+          "author": "Ethan Manera",
+          "title": "Fake NZSIS website believed to be linked to Russia aligned espionage campaign",
+          "outlet": "New Zealand Herald",
+          "published": "December 3, 2026",
+          "publishedAt": "2026-12-03T16:00:00Z",
+          "link": "https://www.nzherald.co.nz/nz/politics/fake-nzsis-website-believed-to-be-linked-to-russia-aligned-espionage-campaign/premium/EADLKXY4WJF2XBUUQIQKGCHLTU/",
+          "citation": "(U) Ethan Manera. \"Fake NZSIS website believed to be linked to Russia aligned espionage campaign.\" New Zealand Herald, December 3, 2026. https://www.nzherald.co.nz/nz/politics/fake-nzsis-website-believed-to-be-linked-to-russia-aligned-espionage-campaign/premium/EADLKXY4WJF2XBUUQIQKGCHLTU/. Accessed December 4, 2026.",
+          "ci_match_patterns": [
+            "\\bespionage\\b"
+          ]
+        },
         {
           "author": "CNA Staff",
           "title": "UK to ban schools, hospitals from paying ransomware demands",

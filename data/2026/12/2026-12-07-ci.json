@@ -1,20 +1,93 @@
 {
-  "pulled_at_utc": "2026-12-07T15:38:37Z",
+  "pulled_at_utc": "2026-12-07T23:42:44Z",
   "accessed": "December 7, 2026",
-  "filtered_at_utc": "2026-12-07T15:42:32Z",
+  "filtered_at_utc": "2026-12-07T23:47:05Z",
   "filter": "manual_title_review_terrorism_or_CI",
   "source_file": "newspull_merged.json",
-  "source_article_count": 2241,
-  "article_count": 295,
-  "dropped_count": 1946,
+  "source_article_count": 2244,
+  "article_count": 300,
+  "dropped_count": 1944,
   "term_count": 25,
   "note": "Title-only CI/terrorism screen. Transactional contract/award/market pieces excluded. Biztoc dropped.",
   "results": [
     {
       "query": "(Drone OR UAS OR UAV) AND (\"drone attack\" OR \"drone strike\" OR incursion OR \"hostile drone\" OR \"counter-UAS\" OR airport OR substation OR border OR port)",
-      "count": 18,
+      "count": 20,
       "error": null,
       "articles": [
+        {
+          "author": "feedfeeder",
+          "title": "Houthi drone strikes iconic Riyadh tower - Al Jazeera",
+          "outlet": "Slashdot.org",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T21:53:56Z",
+          "link": "https://slashdot.org/firehose.pl?op=view&id=186985803",
+          "citation": "(U) feedfeeder. \"Houthi drone strikes iconic Riyadh tower - Al Jazeera.\" Slashdot.org, December 6, 2026. https://slashdot.org/firehose.pl?op=view&id=186985803. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "RT",
+          "title": "Houthi drone hits landmark Saudi skyscraper (VIDEO)",
+          "outlet": "Rt-english.com",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T19:57:55Z",
+          "link": "https://rt-english.com/news/649755-houthi-drone-hits-saudi-skyscraper/",
+          "citation": "(U) RT. \"Houthi drone hits landmark Saudi skyscraper (VIDEO).\" Rt-english.com, December 6, 2026. https://rt-english.com/news/649755-houthi-drone-hits-saudi-skyscraper/. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Israelnationalnews.com Staff",
+          "title": "Houthis claim attack on landmark Saudi skyscraper amid escalating hostilities",
+          "outlet": "Israelnationalnews.com",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T17:26:01Z",
+          "link": "https://www.israelnationalnews.com/news/437989",
+          "citation": "(U) Israelnationalnews.com Staff. \"Houthis claim attack on landmark Saudi skyscraper amid escalating hostilities.\" Israelnationalnews.com, December 6, 2026. https://www.israelnationalnews.com/news/437989. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Ronny Reyes",
+          "title": "Saudi Arabia’s landmark Faisaliah tower struck in drone attack by Iran-backed Houthis",
+          "outlet": "New York Post",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T17:11:19Z",
+          "link": "https://nypost.com/2026/12/06/world-news/saudi-arabias-faisaliah-tower-struck-in-drone-attack-by-iran-allied-houthi-rebels/",
+          "citation": "(U) Ronny Reyes. \"Saudi Arabia’s landmark Faisaliah tower struck in drone attack by Iran-backed Houthis.\" New York Post, December 6, 2026. https://nypost.com/2026/12/06/world-news/saudi-arabias-faisaliah-tower-struck-in-drone-attack-by-iran-allied-houthi-rebels/. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b",
+            "\\bdrone (attack|strike|incursion|sighting)\\b"
+          ]
+        },
+        {
+          "author": "ET Online",
+          "title": "Saudi Arabia's skyscraper Al Faisaliah Tower hit by Yemen's Houthi rebels",
+          "outlet": "Economictimes.com",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T16:16:40Z",
+          "link": "https://m.economictimes.com/news/international/world-news/saudi-arabia-skyscraper-al-faisaliah-tower-hit-by-yemens-houthi-rebels-riyadh-attack-iran-war-live/articleshow/136504320.cms",
+          "citation": "(U) ET Online. \"Saudi Arabia's skyscraper Al Faisaliah Tower hit by Yemen's Houthi rebels.\" Economictimes.com, December 6, 2026. https://m.economictimes.com/news/international/world-news/saudi-arabia-skyscraper-al-faisaliah-tower-hit-by-yemens-houthi-rebels-riyadh-attack-iran-war-live/articleshow/136504320.cms. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "AP",
+          "title": "A Skyscraper In Saudi Arabia’s Capital Hit By Yemen's Houthi Rebels",
+          "outlet": "HuffPost",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T15:54:52Z",
+          "link": "https://www.huffpost.com/entry/ap-ml-saudi-arabia-attack-houthi-rebels-skyscraper_n_6b158461e4b0a71739b248ed",
+          "citation": "(U) AP. \"A Skyscraper In Saudi Arabia’s Capital Hit By Yemen's Houthi Rebels.\" HuffPost, December 6, 2026. https://www.huffpost.com/entry/ap-ml-saudi-arabia-attack-houthi-rebels-skyscraper_n_6b158461e4b0a71739b248ed. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
         {
           "author": "Eric G",
           "title": "Army and Six Federal Agencies Release Defense Critical Infrastructure Guide at JBLM Summit",
@@ -184,54 +257,6 @@
           "ci_match_patterns": [
             "\\bnuclear (plant|facility|site|power|safety)\\b"
           ]
-        },
-        {
-          "author": "feedfeeder",
-          "title": "German minister warns Putin after drone strike near Kyiv embassy - Euronews.com",
-          "outlet": "Slashdot.org",
-          "published": "December 4, 2026",
-          "publishedAt": "2026-12-04T17:53:38Z",
-          "link": "https://slashdot.org/firehose.pl?op=view&id=186962901",
-          "citation": "(U) feedfeeder. \"German minister warns Putin after drone strike near Kyiv embassy - Euronews.com.\" Slashdot.org, December 4, 2026. https://slashdot.org/firehose.pl?op=view&id=186962901. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\bdrone (attack|strike|incursion|sighting)\\b"
-          ]
-        },
-        {
-          "author": "Editorial Dept",
-          "title": "Saudi Arabia’s Oil Infrastructure Faces a Growing Houthi Threat",
-          "outlet": "OilPrice.com",
-          "published": "December 4, 2026",
-          "publishedAt": "2026-12-04T12:30:00Z",
-          "link": "https://oilprice.com/Energy/Energy-General/Saudi-Arabias-Oil-Infrastructure-Faces-a-Growing-Houthi-Threat.html",
-          "citation": "(U) Editorial Dept. \"Saudi Arabia’s Oil Infrastructure Faces a Growing Houthi Threat.\" OilPrice.com, December 4, 2026. https://oilprice.com/Energy/Energy-General/Saudi-Arabias-Oil-Infrastructure-Faces-a-Growing-Houthi-Threat.html. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "RT",
-          "title": "Ukrainian drone strike on hotel kills four in Russia – governor",
-          "outlet": "Rt-english.com",
-          "published": "December 4, 2026",
-          "publishedAt": "2026-12-04T08:39:52Z",
-          "link": "https://rt-english.com/russia/649682-kherson-region-drone-attack/",
-          "citation": "(U) RT. \"Ukrainian drone strike on hotel kills four in Russia – governor.\" Rt-english.com, December 4, 2026. https://rt-english.com/russia/649682-kherson-region-drone-attack/. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\bdrone (attack|strike|incursion|sighting)\\b"
-          ]
-        },
-        {
-          "author": "Anniek Bao",
-          "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
-          "outlet": "CNBC",
-          "published": "December 4, 2026",
-          "publishedAt": "2026-12-04T06:57:20Z",
-          "link": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
-          "citation": "(U) Anniek Bao. \"U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait.\" CNBC, December 4, 2026. https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\bdrone (attack|strike|incursion|sighting)\\b"
-          ]
         }
       ]
     },
@@ -384,9 +409,21 @@
     },
     {
       "query": "\"Active shooter\" OR \"mass shooting\" OR \"mass casualty incident\" OR \"armed assault\"",
-      "count": 14,
+      "count": 16,
       "error": null,
       "articles": [
+        {
+          "author": "AFP",
+          "title": "Crowds gather on Bondi Beach to mark one-year anniversary of mass shooting",
+          "outlet": "TheJournal.ie",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T16:02:27Z",
+          "link": "https://www.thejournal.ie/thousands-gather-bondi-beach-anniversary-mass-shooting-7249801-Dec2026/",
+          "citation": "(U) AFP. \"Crowds gather on Bondi Beach to mark one-year anniversary of mass shooting.\" TheJournal.ie, December 6, 2026. https://www.thejournal.ie/thousands-gather-bondi-beach-anniversary-mass-shooting-7249801-Dec2026/. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bmass (casualty|shooting)\\b"
+          ]
+        },
         {
           "author": "Al Jazeera English Staff",
           "title": "Australians honour Bondi victims one year since mass shooting",
@@ -409,6 +446,18 @@
           "citation": "(U) Last Updated: 21 minutes ago. \"Armed assault in Longueuil sends 3 young adults to hospital with serious injuries.\" CBC News, December 6, 2026. https://www.cbc.ca/news/canada/montreal/armed-assault-longueuil-9.7450020. Accessed December 7, 2026.",
           "ci_match_patterns": [
             "\\barmed (assault|hostile)\\b"
+          ]
+        },
+        {
+          "author": "Google News Staff",
+          "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting - BBC",
+          "outlet": "Google News",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T10:51:18Z",
+          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnX2E0ekliNEtHY1ZXVW5XZWZBLU1lSUpCMTIzTGVsMFJNQnVWSjBveERrWlozbHg5NlF5OGJOME9LWkhSOXRQZzVET3g2U01PNVFNSXRmTzZFZzQ?oc%3D5%26hl%3Den-CA%26gl%3DCA%26ceid%3DCA:en&gl=FR&hl=en-CA&cm=2&pc=n&src=1&escs=AdYY5jBX1CTSFQ4H3vyoKN_837CleBLM3tQskrYRAsT0uv_40qU7eoOdmjFnltyLLarKIR0aw2wdzipeVgQMBnqGbsFvwVHNX03o",
+          "citation": "(U) Google News Staff. \"Crowds gather on Bondi Beach to mark anniversary of mass shooting - BBC.\" Google News, December 6, 2026. https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnX2E0ekliNEtHY1ZXVW5XZWZBLU1lSUpCMTIzTGVsMFJNQnVWSjBveERrWlozbHg5NlF5OGJOME9LWkhSOXRQZzVET3g2U01PNVFNSXRmTzZFZzQ?oc%3D5%26hl%3Den-CA%26gl%3DCA%26ceid%3DCA:en&gl=FR&hl=en-CA&cm=2&pc=n&src=1&escs=AdYY5jBX1CTSFQ4H3vyoKN_837CleBLM3tQskrYRAsT0uv_40qU7eoOdmjFnltyLLarKIR0aw2wdzipeVgQMBnqGbsFvwVHNX03o. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bmass (casualty|shooting)\\b"
           ]
         },
         {
@@ -559,9 +608,21 @@
     },
     {
       "query": "\"Vehicle ramming\" OR \"vehicle as a weapon\" OR \"drove into a crowd\" OR \"mowed down\"",
-      "count": 7,
+      "count": 8,
       "error": null,
       "articles": [
+        {
+          "author": "times news network",
+          "title": "​Unidentified man mowed down by speeding Audi near Bhadkal Gate",
+          "outlet": "The Times of India",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T17:24:57Z",
+          "link": "https://timesofindia.indiatimes.com/city/aurangabad/unidentified-man-mowed-down-by-speeding-audi-near-bhadkal-gate/articleshow/136506102.cms",
+          "citation": "(U) times news network. \"​Unidentified man mowed down by speeding Audi near Bhadkal Gate.\" The Times of India, December 6, 2026. https://timesofindia.indiatimes.com/city/aurangabad/unidentified-man-mowed-down-by-speeding-audi-near-bhadkal-gate/articleshow/136506102.cms. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bmowed down\\b"
+          ]
+        },
         {
           "author": "Geoff Earle",
           "title": "Inside the Pentagon’s specially built death chamber where Fort Hood terrorist Nidal Hasan will be executed",
@@ -1019,7 +1080,7 @@
     },
     {
       "query": "(CBRN OR chemical OR biological OR radiological OR nuclear) AND (weapon OR plot OR attack OR seized OR ricin OR \"dirty bomb\")",
-      "count": 4,
+      "count": 2,
       "error": null,
       "articles": [
         {
@@ -1045,30 +1106,6 @@
           "ci_match_patterns": [
             "\\bchargesheet\\b"
           ]
-        },
-        {
-          "author": "Agency Report",
-          "title": "Five killed in Russian nuclear facility blast",
-          "outlet": "The Punch",
-          "published": "December 5, 2026",
-          "publishedAt": "2026-12-05T00:24:39Z",
-          "link": "https://punchng.com/five-killed-in-russian-nuclear-facility-blast/",
-          "citation": "(U) Agency Report. \"Five killed in Russian nuclear facility blast.\" The Punch, December 5, 2026. https://punchng.com/five-killed-in-russian-nuclear-facility-blast/. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\bnuclear (plant|facility|site|power|safety)\\b"
-          ]
-        },
-        {
-          "author": "Joshua Klein",
-          "title": "U.S. Forces Destroy Second IRGC Sea Drone Attempting to Lay Mines in Strait of Hormuz",
-          "outlet": "Breitbart News",
-          "published": "December 4, 2026",
-          "publishedAt": "2026-12-04T21:29:13Z",
-          "link": "https://www.breitbart.com/politics/2026/12/04/u-s-forces-destroy-second-irgc-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz/",
-          "citation": "(U) Joshua Klein. \"U.S. Forces Destroy Second IRGC Sea Drone Attempting to Lay Mines in Strait of Hormuz.\" Breitbart News, December 4, 2026. https://www.breitbart.com/politics/2026/12/04/u-s-forces-destroy-second-irgc-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz/. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\birgc\\b"
-          ]
         }
       ]
     },
@@ -1077,6 +1114,18 @@
       "count": 25,
       "error": null,
       "articles": [
+        {
+          "author": "Lawrence Abrams",
+          "title": "Principal Financial Group cyberattack forces systems offline",
+          "outlet": "BleepingComputer",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T18:36:49Z",
+          "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+          "citation": "(U) Lawrence Abrams. \"Principal Financial Group cyberattack forces systems offline.\" BleepingComputer, December 6, 2026. https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
         {
           "author": "Gilbert Ekugbe",
           "title": "Greece shuts tax portal after cyberattack",
@@ -1364,24 +1413,12 @@
           "ci_match_patterns": [
             "\\bcyber ?attack\\b"
           ]
-        },
-        {
-          "author": "Protothema.gr Staff",
-          "title": "Chinese hacking group Vapor Panda behind cyberattack on Greek Foreign Ministry, report reveals",
-          "outlet": "Protothema.gr",
-          "published": "December 1, 2026",
-          "publishedAt": "2026-12-01T17:26:21Z",
-          "link": "https://en.protothema.gr/2026/12/01/chinese-hacking-group-vapor-panda-behind-cyberattack-on-greek-foreign-ministry-report-reveals/",
-          "citation": "(U) Protothema.gr Staff. \"Chinese hacking group Vapor Panda behind cyberattack on Greek Foreign Ministry, report reveals.\" Protothema.gr, December 1, 2026. https://en.protothema.gr/2026/12/01/chinese-hacking-group-vapor-panda-behind-cyberattack-on-greek-foreign-ministry-report-reveals/. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
         }
       ]
     },
     {
       "query": "(Sabotage OR Vandalism OR Theft) AND (grid OR substation OR pipeline OR rail OR dam OR \"power line\" OR fiber OR copper)",
-      "count": 9,
+      "count": 8,
       "error": null,
       "articles": [
         {
@@ -1480,18 +1517,6 @@
           "citation": "(U) Nissan Tzur. \"Report warns Russian sabotage in Europe could cause mass casualties.\" Israelnationalnews.com, November 28, 2026. https://www.israelnationalnews.com/news/437286. Accessed December 7, 2026.",
           "ci_match_patterns": [
             "\\bsabotage\\b"
-          ]
-        },
-        {
-          "author": "Órla Ryan",
-          "title": "Some artists will wait until 2027 for basic income funding as appeals clog up pipeline",
-          "outlet": "The Irish Times",
-          "published": "November 28, 2026",
-          "publishedAt": "2026-11-28T12:00:00Z",
-          "link": "https://www.irishtimes.com/culture/art/2026/11/28/some-artists-will-wait-until-2027-for-basic-income-funding-as-appeals-clog-up-pipeline/",
-          "citation": "(U) Órla Ryan. \"Some artists will wait until 2027 for basic income funding as appeals clog up pipeline.\" The Irish Times, November 28, 2026. https://www.irishtimes.com/culture/art/2026/11/28/some-artists-will-wait-until-2027-for-basic-income-funding-as-appeals-clog-up-pipeline/. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\bpipeline\\b"
           ]
         }
       ]
@@ -1903,7 +1928,7 @@
     },
     {
       "query": "\"Emerging threats\" AND (infrastructure OR drone OR cyber OR terrorism OR \"data center\")",
-      "count": 9,
+      "count": 8,
       "error": null,
       "articles": [
         {
@@ -2002,18 +2027,6 @@
           "ci_match_patterns": [
             "\\bcyber ?attack\\b"
           ]
-        },
-        {
-          "author": "Jenna McLaughlin",
-          "title": "Health intel-sharing group warns industry in wake of cyberattack on French blood bank",
-          "outlet": "NPR",
-          "published": "November 6, 2026",
-          "publishedAt": "2026-11-06T19:00:21Z",
-          "link": "https://www.npr.org/2026/11/06/nx-s1-6032602/cyberattack-blood-bank-healthcare",
-          "citation": "(U) Jenna McLaughlin. \"Health intel-sharing group warns industry in wake of cyberattack on French blood bank.\" NPR, November 6, 2026. https://www.npr.org/2026/11/06/nx-s1-6032602/cyberattack-blood-bank-healthcare. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
         }
       ]
     },
@@ -2038,9 +2051,21 @@
     },
     {
       "query": "(pipeline OR refinery OR LNG OR tanker OR \"oil port\") AND (attack OR strike OR sabotage OR drone OR missile)",
-      "count": 7,
+      "count": 6,
       "error": null,
       "articles": [
+        {
+          "author": "Yashasvi Vasistha",
+          "title": "Watch: US military disables tanker near Iran, kills two 'narco-terrorists' in separate Caribbean operation",
+          "outlet": "The Times of India",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T20:57:12Z",
+          "link": "https://timesofindia.indiatimes.com/world/us/watch-us-military-disables-tanker-near-iran-kills-two-narco-terrorists-in-separate-caribbean-operation/articleshow/136509155.cms",
+          "citation": "(U) Yashasvi Vasistha. \"Watch: US military disables tanker near Iran, kills two 'narco-terrorists' in separate Caribbean operation.\" The Times of India, December 6, 2026. https://timesofindia.indiatimes.com/world/us/watch-us-military-disables-tanker-near-iran-kills-two-narco-terrorists-in-separate-caribbean-operation/articleshow/136509155.cms. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
         {
           "author": "Al Jazeera Staff",
           "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
@@ -2101,38 +2126,195 @@
           "ci_match_patterns": [
             "\\bhouthi(s)?\\b"
           ]
-        },
-        {
-          "author": "Dennis Naku",
-          "title": "PINL plans stronger pipeline surveillance to support Nigeria’s 2030 oil production target",
-          "outlet": "The Punch",
-          "published": "December 3, 2026",
-          "publishedAt": "2026-12-03T20:52:10Z",
-          "link": "https://punchng.com/pinl-plans-stronger-pipeline-surveillance-to-support-nigerias-2030-oil-production-target/",
-          "citation": "(U) Dennis Naku. \"PINL plans stronger pipeline surveillance to support Nigeria’s 2030 oil production target.\" The Punch, December 3, 2026. https://punchng.com/pinl-plans-stronger-pipeline-surveillance-to-support-nigerias-2030-oil-production-target/. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\bpipeline\\b"
-          ]
-        },
-        {
-          "author": "David Gritten",
-          "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-          "outlet": "BBC News",
-          "published": "December 3, 2026",
-          "publishedAt": "2026-12-03T19:10:57Z",
-          "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o",
-          "citation": "(U) David Gritten. \"Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack.\" BBC News, December 3, 2026. https://www.bbc.co.uk/news/articles/cmwy8161dg59o. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
         }
       ]
     },
     {
       "query": "(ISIS OR \"Islamic State\" OR \"al-Qaeda\" OR \"al-Shabaab\" OR Houthi OR Houthis) AND (attack OR plot OR claimed OR drone OR missile)",
-      "count": 27,
+      "count": 32,
       "error": null,
       "articles": [
+        {
+          "author": "feedfeeder",
+          "title": "Houthi drone strikes iconic Riyadh tower - Al Jazeera",
+          "outlet": "Slashdot.org",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T21:53:56Z",
+          "link": "https://slashdot.org/firehose.pl?op=view&id=186985803",
+          "citation": "(U) feedfeeder. \"Houthi drone strikes iconic Riyadh tower - Al Jazeera.\" Slashdot.org, December 6, 2026. https://slashdot.org/firehose.pl?op=view&id=186985803. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Al Jazeera Staff",
+          "title": "Houthi drone strikes iconic Riyadh tower",
+          "outlet": "Al Jazeera English",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T20:24:16Z",
+          "link": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
+          "citation": "(U) Al Jazeera Staff. \"Houthi drone strikes iconic Riyadh tower.\" Al Jazeera English, December 6, 2026. https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "RT",
+          "title": "Houthi drone hits landmark Saudi skyscraper (VIDEO)",
+          "outlet": "Rt-english.com",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T19:57:55Z",
+          "link": "https://rt-english.com/news/649755-houthi-drone-hits-saudi-skyscraper/",
+          "citation": "(U) RT. \"Houthi drone hits landmark Saudi skyscraper (VIDEO).\" Rt-english.com, December 6, 2026. https://rt-english.com/news/649755-houthi-drone-hits-saudi-skyscraper/. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Elizabeth Weibel",
+          "title": "Trump Remembers Navy Servicemembers Killed in 2019 Pensacola Naval Air Station Shooting: 'American Spirit Does Not Bend to Terrorist Thugs'",
+          "outlet": "Breitbart News",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T19:38:37Z",
+          "link": "https://www.breitbart.com/politics/2026/12/06/trump-remembers-navy-servicemembers-killed-in-2019-pensacola-naval-air-station-shooting-american-spirit-does-not-bend-to-terrorist-thugs/",
+          "citation": "(U) Elizabeth Weibel. \"Trump Remembers Navy Servicemembers Killed in 2019 Pensacola Naval Air Station Shooting: 'American Spirit Does Not Bend to Terrorist Thugs'.\" Breitbart News, December 6, 2026. https://www.breitbart.com/politics/2026/12/06/trump-remembers-navy-servicemembers-killed-in-2019-pensacola-naval-air-station-shooting-american-spirit-does-not-bend-to-terrorist-thugs/. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
+        {
+          "author": "CNA Staff",
+          "title": "Houthis strike skyscraper in centre of Saudi capital",
+          "outlet": "CNA",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T18:19:27Z",
+          "link": "https://www.channelnewsasia.com/world/saudi-arabia-houthi-strike-skyscraper-riyadh-6608086",
+          "citation": "(U) CNA Staff. \"Houthis strike skyscraper in centre of Saudi capital.\" CNA, December 6, 2026. https://www.channelnewsasia.com/world/saudi-arabia-houthi-strike-skyscraper-riyadh-6608086. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "The Associated Press",
+          "title": "A skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels",
+          "outlet": "Haaretz",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T17:47:51Z",
+          "link": "https://www.haaretz.com/middle-east-news/2026-12-06/ty-article/houthis-hit-riyadh-skyscraper-a-day-after-threatening-to-strike-it/000001a2-4c17-dee8-a5be-ecbf33430000",
+          "citation": "(U) The Associated Press. \"A skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels.\" Haaretz, December 6, 2026. https://www.haaretz.com/middle-east-news/2026-12-06/ty-article/houthis-hit-riyadh-skyscraper-a-day-after-threatening-to-strike-it/000001a2-4c17-dee8-a5be-ecbf33430000. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "The Associated Press",
+          "title": "A skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels",
+          "outlet": "Haaretz",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T17:47:51Z",
+          "link": "https://www.haaretz.com/middle-east-news/2026-12-06/ty-article/houthis-hit-skyscraper-in-saudi-capital-a-day-after-threatening-to-strike-it/000001a2-4c17-dee8-a5be-ecbf33430000",
+          "citation": "(U) The Associated Press. \"A skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels.\" Haaretz, December 6, 2026. https://www.haaretz.com/middle-east-news/2026-12-06/ty-article/houthis-hit-skyscraper-in-saudi-capital-a-day-after-threatening-to-strike-it/000001a2-4c17-dee8-a5be-ecbf33430000. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Israelnationalnews.com Staff",
+          "title": "Houthis claim attack on landmark Saudi skyscraper amid escalating hostilities",
+          "outlet": "Israelnationalnews.com",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T17:26:01Z",
+          "link": "https://www.israelnationalnews.com/news/437989",
+          "citation": "(U) Israelnationalnews.com Staff. \"Houthis claim attack on landmark Saudi skyscraper amid escalating hostilities.\" Israelnationalnews.com, December 6, 2026. https://www.israelnationalnews.com/news/437989. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Google News Staff",
+          "title": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis - NBC News",
+          "outlet": "Google News",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T17:20:08Z",
+          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlNqYldVSFFPdFJIX3J1WlhuRnNHcVVjUjBTMkc4ZEZya1dnTWFFQXd1Nk9KbHRENUdFV2tlellYaWNObzN0bGdqeDNCeWJwNDc3S2h3ZVUzcjdxQ2d4Nk1SRWJSWHhVZHRUcXdfSW5qeEdYd3I4Z25LZFg4cTlldWFNaDFXQkdTN3c?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBGkf4i057UtIPKxEaNVfQLJUDE1-qkmQr0sGPmK1qlgG5AZ4MziVcKJ2sFDSeHXxdr3QS81p144MDQLTQr7avC7583gc14",
+          "citation": "(U) Google News Staff. \"A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis - NBC News.\" Google News, December 6, 2026. https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlNqYldVSFFPdFJIX3J1WlhuRnNHcVVjUjBTMkc4ZEZya1dnTWFFQXd1Nk9KbHRENUdFV2tlellYaWNObzN0bGdqeDNCeWJwNDc3S2h3ZVUzcjdxQ2d4Nk1SRWJSWHhVZHRUcXdfSW5qeEdYd3I4Z25LZFg4cTlldWFNaDFXQkdTN3c?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBGkf4i057UtIPKxEaNVfQLJUDE1-qkmQr0sGPmK1qlgG5AZ4MziVcKJ2sFDSeHXxdr3QS81p144MDQLTQr7avC7583gc14. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "The Associated Press",
+          "title": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
+          "outlet": "NBC News",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T17:20:08Z",
+          "link": "https://www.nbcnews.com/world/iran/skyscraper-saudi-arabias-capital-hit-rcna613098",
+          "citation": "(U) The Associated Press. \"A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis.\" NBC News, December 6, 2026. https://www.nbcnews.com/world/iran/skyscraper-saudi-arabias-capital-hit-rcna613098. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Ronny Reyes",
+          "title": "Saudi Arabia’s landmark Faisaliah tower struck in drone attack by Iran-backed Houthis",
+          "outlet": "New York Post",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T17:11:19Z",
+          "link": "https://nypost.com/2026/12/06/world-news/saudi-arabias-faisaliah-tower-struck-in-drone-attack-by-iran-allied-houthi-rebels/",
+          "citation": "(U) Ronny Reyes. \"Saudi Arabia’s landmark Faisaliah tower struck in drone attack by Iran-backed Houthis.\" New York Post, December 6, 2026. https://nypost.com/2026/12/06/world-news/saudi-arabias-faisaliah-tower-struck-in-drone-attack-by-iran-allied-houthi-rebels/. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b",
+            "\\bdrone (attack|strike|incursion|sighting)\\b"
+          ]
+        },
+        {
+          "author": "SAMY MAGDY Associated Press",
+          "title": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
+          "outlet": "Abcnews.com",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T17:09:46Z",
+          "link": "https://abcnews.com/International/wireStory/skyscraper-saudi-arabias-capital-hit-attack-claimed-iran-138703931",
+          "citation": "(U) SAMY MAGDY Associated Press. \"A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis.\" Abcnews.com, December 6, 2026. https://abcnews.com/International/wireStory/skyscraper-saudi-arabias-capital-hit-attack-claimed-iran-138703931. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Agency Report",
+          "title": "Projectile hits Saudi Arabia skyscraper after Houthi threat",
+          "outlet": "The Punch",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T16:54:11Z",
+          "link": "https://punchng.com/projectile-hits-saudi-arabia-skyscraper-after-houthi-threat/",
+          "citation": "(U) Agency Report. \"Projectile hits Saudi Arabia skyscraper after Houthi threat.\" The Punch, December 6, 2026. https://punchng.com/projectile-hits-saudi-arabia-skyscraper-after-houthi-threat/. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "ET Online",
+          "title": "Saudi Arabia's skyscraper Al Faisaliah Tower hit by Yemen's Houthi rebels",
+          "outlet": "Economictimes.com",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T16:16:40Z",
+          "link": "https://m.economictimes.com/news/international/world-news/saudi-arabia-skyscraper-al-faisaliah-tower-hit-by-yemens-houthi-rebels-riyadh-attack-iran-war-live/articleshow/136504320.cms",
+          "citation": "(U) ET Online. \"Saudi Arabia's skyscraper Al Faisaliah Tower hit by Yemen's Houthi rebels.\" Economictimes.com, December 6, 2026. https://m.economictimes.com/news/international/world-news/saudi-arabia-skyscraper-al-faisaliah-tower-hit-by-yemens-houthi-rebels-riyadh-attack-iran-war-live/articleshow/136504320.cms. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "AP",
+          "title": "A Skyscraper In Saudi Arabia’s Capital Hit By Yemen's Houthi Rebels",
+          "outlet": "HuffPost",
+          "published": "December 6, 2026",
+          "publishedAt": "2026-12-06T15:54:52Z",
+          "link": "https://www.huffpost.com/entry/ap-ml-saudi-arabia-attack-houthi-rebels-skyscraper_n_6b158461e4b0a71739b248ed",
+          "citation": "(U) AP. \"A Skyscraper In Saudi Arabia’s Capital Hit By Yemen's Houthi Rebels.\" HuffPost, December 6, 2026. https://www.huffpost.com/entry/ap-ml-saudi-arabia-attack-houthi-rebels-skyscraper_n_6b158461e4b0a71739b248ed. Accessed December 7, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
         {
           "author": "Abhishek Mishra",
           "title": "Saudi Arabia's iconic Al Faisaliah Tower in Riyadh struck by drone after Houthi threat",
@@ -2336,126 +2518,6 @@
           "citation": "(U) Antonio Graceffo. \"Trump Clears Military Aid for Syria’s Ex-Al-Qaeda Leader After U.S. Drops Its Kurdish Allies.\" Thegatewaypundit.com, December 5, 2026. https://www.thegatewaypundit.com/2026/12/trump-clears-military-aid-syrias-ex-al-qaeda/. Accessed December 7, 2026.",
           "ci_match_patterns": [
             "\\bal[- ]?qaeda\\b"
-          ]
-        },
-        {
-          "author": "Editorial Dept",
-          "title": "Saudi Arabia’s Oil Infrastructure Faces a Growing Houthi Threat",
-          "outlet": "OilPrice.com",
-          "published": "December 4, 2026",
-          "publishedAt": "2026-12-04T12:30:00Z",
-          "link": "https://oilprice.com/Energy/Energy-General/Saudi-Arabias-Oil-Infrastructure-Faces-a-Growing-Houthi-Threat.html",
-          "citation": "(U) Editorial Dept. \"Saudi Arabia’s Oil Infrastructure Faces a Growing Houthi Threat.\" OilPrice.com, December 4, 2026. https://oilprice.com/Energy/Energy-General/Saudi-Arabias-Oil-Infrastructure-Faces-a-Growing-Houthi-Threat.html. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Eliana Silver",
-          "title": "Call to bring ISIS brides BACK to UK - after notorious British jihadist who let her four-year-old appear in execution videos is arrested in Syria",
-          "outlet": "Dailymail.com",
-          "published": "December 4, 2026",
-          "publishedAt": "2026-12-04T09:03:31Z",
-          "link": "https://www.dailymail.com/news/article-16344431/Call-bring-ISIS-brides-UK-notorious-British-jihadist-let-four-year-old-appear-execution-videos-arrested-Syria.html",
-          "citation": "(U) Eliana Silver. \"Call to bring ISIS brides BACK to UK - after notorious British jihadist who let her four-year-old appear in execution videos is arrested in Syria.\" Dailymail.com, December 4, 2026. https://www.dailymail.com/news/article-16344431/Call-bring-ISIS-brides-UK-notorious-British-jihadist-let-four-year-old-appear-execution-videos-arrested-Syria.html. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\bisis\\b"
-          ]
-        },
-        {
-          "author": "Hurriyet Daily News Staff",
-          "title": "Saudi coalition intercepts Houthi missile over Riyadh, vows response",
-          "outlet": "Hurriyet Daily News",
-          "published": "December 4, 2026",
-          "publishedAt": "2026-12-04T06:48:39Z",
-          "link": "https://www.hurriyetdailynews.com/saudi-coalition-intercepts-houthi-missile-over-riyadh-vows-response-230143",
-          "citation": "(U) Hurriyet Daily News Staff. \"Saudi coalition intercepts Houthi missile over Riyadh, vows response.\" Hurriyet Daily News, December 4, 2026. https://www.hurriyetdailynews.com/saudi-coalition-intercepts-houthi-missile-over-riyadh-vows-response-230143. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Ayush Pandey",
-          "title": "At least 4 Syrian military personnel killed in suspected Houthi attack on Saudi base",
-          "outlet": "The Times of India",
-          "published": "December 4, 2026",
-          "publishedAt": "2026-12-04T00:33:38Z",
-          "link": "https://timesofindia.indiatimes.com/world/middle-east/at-least-4-syrian-military-personnel-killed-in-suspected-houthi-attack-on-saudi-base/articleshow/136437015.cms",
-          "citation": "(U) Ayush Pandey. \"At least 4 Syrian military personnel killed in suspected Houthi attack on Saudi base.\" The Times of India, December 4, 2026. https://timesofindia.indiatimes.com/world/middle-east/at-least-4-syrian-military-personnel-killed-in-suspected-houthi-attack-on-saudi-base/articleshow/136437015.cms. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "James Cohen",
-          "title": "UFC stars narrowly avoid disaster as Houthi missile is intercepted just miles from Riyadh hotel in scary near-miss ahead of fight night",
-          "outlet": "Dailymail.com",
-          "published": "December 3, 2026",
-          "publishedAt": "2026-12-03T21:58:26Z",
-          "link": "https://www.dailymail.com/sport/mma/article-16343611/UFC-stars-narrowly-avoid-disaster-Houthis-missile-intercepted-just-miles-Riyadh-hotel-scary-near-miss-ahead-fight-night.html",
-          "citation": "(U) James Cohen. \"UFC stars narrowly avoid disaster as Houthi missile is intercepted just miles from Riyadh hotel in scary near-miss ahead of fight night.\" Dailymail.com, December 3, 2026. https://www.dailymail.com/sport/mma/article-16343611/UFC-stars-narrowly-avoid-disaster-Houthis-missile-intercepted-just-miles-Riyadh-hotel-scary-near-miss-ahead-fight-night.html. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "AP",
-          "title": "Navy Commander Among 4 Syrian Officers Killed In Houthi Attack In Saudi Arabia, Officials Say",
-          "outlet": "HuffPost",
-          "published": "December 3, 2026",
-          "publishedAt": "2026-12-03T21:33:56Z",
-          "link": "https://www.huffpost.com/entry/syria-saudi-arabia-houthis_n_6b11df73e4b0aec87aceb759",
-          "citation": "(U) AP. \"Navy Commander Among 4 Syrian Officers Killed In Houthi Attack In Saudi Arabia, Officials Say.\" HuffPost, December 3, 2026. https://www.huffpost.com/entry/syria-saudi-arabia-houthis_n_6b11df73e4b0aec87aceb759. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "CNA Staff",
-          "title": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say",
-          "outlet": "CNA",
-          "published": "December 3, 2026",
-          "publishedAt": "2026-12-03T21:12:31Z",
-          "link": "https://www.channelnewsasia.com/world/saudi-arabia-yemen-houthis-strike-navy-commander-6603426",
-          "citation": "(U) CNA Staff. \"Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say.\" CNA, December 3, 2026. https://www.channelnewsasia.com/world/saudi-arabia-yemen-houthis-strike-navy-commander-6603426. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Frances Martel",
-          "title": "Syria Says 'Accident' Killed Senior Military Officers in Saudi Arabia, But Reports Blame Houthis",
-          "outlet": "Breitbart News",
-          "published": "December 3, 2026",
-          "publishedAt": "2026-12-03T21:08:53Z",
-          "link": "https://www.breitbart.com/middle-east/2026/12/03/syria-says-accident-killed-senior-military-officers-in-saudi-arabia-but-reports-blame-houthis/",
-          "citation": "(U) Frances Martel. \"Syria Says 'Accident' Killed Senior Military Officers in Saudi Arabia, But Reports Blame Houthis.\" Breitbart News, December 3, 2026. https://www.breitbart.com/middle-east/2026/12/03/syria-says-accident-killed-senior-military-officers-in-saudi-arabia-but-reports-blame-houthis/. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "The Associated Press",
-          "title": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say",
-          "outlet": "NBC News",
-          "published": "December 3, 2026",
-          "publishedAt": "2026-12-03T20:44:38Z",
-          "link": "https://www.nbcnews.com/world/saudi-arabia/navy-commander-4-syrian-officers-killed-houthi-attack-saudi-arabia-off-rcna612676",
-          "citation": "(U) The Associated Press. \"Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say.\" NBC News, December 3, 2026. https://www.nbcnews.com/world/saudi-arabia/navy-commander-4-syrian-officers-killed-houthi-attack-saudi-arabia-off-rcna612676. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "David Gritten",
-          "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-          "outlet": "BBC News",
-          "published": "December 3, 2026",
-          "publishedAt": "2026-12-03T19:10:57Z",
-          "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o",
-          "citation": "(U) David Gritten. \"Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack.\" BBC News, December 3, 2026. https://www.bbc.co.uk/news/articles/cmwy8161dg59o. Accessed December 7, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
           ]
         }
       ]

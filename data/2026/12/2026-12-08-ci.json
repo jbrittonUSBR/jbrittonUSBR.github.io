@@ -1,20 +1,56 @@
 {
-  "pulled_at_utc": "2026-12-08T15:52:56Z",
+  "pulled_at_utc": "2026-12-08T21:51:05Z",
   "accessed": "December 8, 2026",
-  "filtered_at_utc": "2026-12-08T15:57:58Z",
+  "filtered_at_utc": "2026-12-08T21:56:41Z",
   "filter": "manual_title_review_terrorism_or_CI",
   "source_file": "newspull_merged.json",
-  "source_article_count": 2242,
-  "article_count": 295,
-  "dropped_count": 1947,
+  "source_article_count": 2246,
+  "article_count": 293,
+  "dropped_count": 1953,
   "term_count": 25,
   "note": "Title-only CI/terrorism screen. Transactional contract/award/market pieces excluded. Biztoc dropped.",
   "results": [
     {
       "query": "(Drone OR UAS OR UAV) AND (\"drone attack\" OR \"drone strike\" OR incursion OR \"hostile drone\" OR \"counter-UAS\" OR airport OR substation OR border OR port)",
-      "count": 22,
+      "count": 21,
       "error": null,
       "articles": [
+        {
+          "author": "Oliver JJ Lane",
+          "title": "Royal Air Force Shot Down 'Houthi Attack Drone' Heading for Flagship Aircraft Carrier",
+          "outlet": "Breitbart News",
+          "published": "December 7, 2026",
+          "publishedAt": "2026-12-07T18:28:31Z",
+          "link": "https://www.breitbart.com/europe/2026/12/07/uk-shot-down-houthi-attack-drone-heading-for-flagship-aircraft-carrier/",
+          "citation": "(U) Oliver JJ Lane. \"Royal Air Force Shot Down 'Houthi Attack Drone' Heading for Flagship Aircraft Carrier.\" Breitbart News, December 7, 2026. https://www.breitbart.com/europe/2026/12/07/uk-shot-down-houthi-attack-drone-heading-for-flagship-aircraft-carrier/. Accessed December 8, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "John Johnson",
+          "title": "Houthis Attack Famed Saudi Skyscraper",
+          "outlet": "Newser",
+          "published": "December 7, 2026",
+          "publishedAt": "2026-12-07T18:19:00Z",
+          "link": "https://www.newser.com/story/401230/houthis-attack-famed-saudi-skyscraper.html",
+          "citation": "(U) John Johnson. \"Houthis Attack Famed Saudi Skyscraper.\" Newser, December 7, 2026. https://www.newser.com/story/401230/houthis-attack-famed-saudi-skyscraper.html. Accessed December 8, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Charles Kennedy",
+          "title": "Russia Bans Power Grid Data as Ukrainian Drones Close In",
+          "outlet": "OilPrice.com",
+          "published": "December 7, 2026",
+          "publishedAt": "2026-12-07T17:30:00Z",
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-Power-Grid-Data-as-Ukrainian-Drones-Close-In.html",
+          "citation": "(U) Charles Kennedy. \"Russia Bans Power Grid Data as Ukrainian Drones Close In.\" OilPrice.com, December 7, 2026. https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-Power-Grid-Data-as-Ukrainian-Drones-Close-In.html. Accessed December 8, 2026.",
+          "ci_match_patterns": [
+            "\\bpower grid\\b"
+          ]
+        },
         {
           "author": "Conor Gallagher",
           "title": "Atlanticist Political Establishment Dreams of Mass Casualty Events in Europe, Project Estonia, and Wider War",
@@ -232,63 +268,26 @@
           "ci_match_patterns": [
             "\\bhouthi(s)?\\b"
           ]
-        },
-        {
-          "author": "SALLY ABOU ALJOUD Associated Press, ABSEWELL Associated Press",
-          "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
-          "outlet": "Abcnews.com",
-          "published": "December 5, 2026",
-          "publishedAt": "2026-12-05T12:25:57Z",
-          "link": "https://abcnews.com/International/wireStory/saudi-arabia-accuses-houthis-port-attack-mideast-news-138686983",
-          "citation": "(U) SALLY ABOU ALJOUD Associated Press, ABSEWELL Associated Press. \"Saudi Arabia accuses Houthis of port attack, and other Mideast news.\" Abcnews.com, December 5, 2026. https://abcnews.com/International/wireStory/saudi-arabia-accuses-houthis-port-attack-mideast-news-138686983. Accessed December 8, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Dhruv Yadav",
-          "title": "Radar, proximity ammunition and interceptor drones: A new layered counter-UAS system",
-          "outlet": "The Times of India",
-          "published": "December 5, 2026",
-          "publishedAt": "2026-12-05T05:54:09Z",
-          "link": "https://timesofindia.indiatimes.com/defence/news/radar-proximity-ammunition-and-interceptor-drones-a-new-layered-counter-uas-system/articleshow/136454891.cms",
-          "citation": "(U) Dhruv Yadav. \"Radar, proximity ammunition and interceptor drones: A new layered counter-UAS system.\" The Times of India, December 5, 2026. https://timesofindia.indiatimes.com/defence/news/radar-proximity-ammunition-and-interceptor-drones-a-new-layered-counter-uas-system/articleshow/136454891.cms. Accessed December 8, 2026.",
-          "ci_match_patterns": [
-            "\\bcounter-?uas\\b",
-            "\\buas\\b"
-          ]
-        },
-        {
-          "author": "Douglas McLennan",
-          "title": "Drone Strike Kills Kyiv Opera Bassist After Rehearsal",
-          "outlet": "Artsjournal.com",
-          "published": "December 5, 2026",
-          "publishedAt": "2026-12-05T03:06:05Z",
-          "link": "https://www.artsjournal.com/2026/12/drone-strike-kills-kyiv-opera-bassist-after-rehearsal.html",
-          "citation": "(U) Douglas McLennan. \"Drone Strike Kills Kyiv Opera Bassist After Rehearsal.\" Artsjournal.com, December 5, 2026. https://www.artsjournal.com/2026/12/drone-strike-kills-kyiv-opera-bassist-after-rehearsal.html. Accessed December 8, 2026.",
-          "ci_match_patterns": [
-            "\\bdrone (attack|strike|incursion|sighting)\\b"
-          ]
-        },
-        {
-          "author": "Agency Report",
-          "title": "Five killed in Russian nuclear facility blast",
-          "outlet": "The Punch",
-          "published": "December 5, 2026",
-          "publishedAt": "2026-12-05T00:24:39Z",
-          "link": "https://punchng.com/five-killed-in-russian-nuclear-facility-blast/",
-          "citation": "(U) Agency Report. \"Five killed in Russian nuclear facility blast.\" The Punch, December 5, 2026. https://punchng.com/five-killed-in-russian-nuclear-facility-blast/. Accessed December 8, 2026.",
-          "ci_match_patterns": [
-            "\\bnuclear (plant|facility|site|power|safety)\\b"
-          ]
         }
       ]
     },
     {
       "query": "(Bombing OR explosion OR IED OR \"improvised explosive device\") AND (plot OR arrested OR detonat OR foiled OR blast OR VBIED)",
-      "count": 7,
+      "count": 3,
       "error": null,
       "articles": [
+        {
+          "author": "Hugh Dooley",
+          "title": "Woman (20s) is ninth person arrested over fatal arson attack on Waterford home of English family",
+          "outlet": "The Irish Times",
+          "published": "December 7, 2026",
+          "publishedAt": "2026-12-07T16:00:17Z",
+          "link": "https://www.irishtimes.com/ireland/2026/12/07/woman-20s-is-ninth-person-arrested-over-fatal-arson-attack-on-waterford-home-of-english-family/",
+          "citation": "(U) Hugh Dooley. \"Woman (20s) is ninth person arrested over fatal arson attack on Waterford home of English family.\" The Irish Times, December 7, 2026. https://www.irishtimes.com/ireland/2026/12/07/woman-20s-is-ninth-person-arrested-over-fatal-arson-attack-on-waterford-home-of-english-family/. Accessed December 8, 2026.",
+          "ci_match_patterns": [
+            "\\barson\\b"
+          ]
+        },
         {
           "author": "James Bovard",
           "title": "The Absurd U.S. Definition of Terrorism",
@@ -312,66 +311,6 @@
           "ci_match_patterns": [
             "\\bnuclear (plant|facility|site|power|safety)\\b"
           ]
-        },
-        {
-          "author": "Al Jazeera Staff",
-          "title": "Colombia arrests three linked to bombing attacks on media outlets",
-          "outlet": "Al Jazeera English",
-          "published": "December 4, 2026",
-          "publishedAt": "2026-12-04T21:12:19Z",
-          "link": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets",
-          "citation": "(U) Al Jazeera Staff. \"Colombia arrests three linked to bombing attacks on media outlets.\" Al Jazeera English, December 4, 2026. https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets. Accessed December 8, 2026.",
-          "ci_match_patterns": [
-            "\\bbombing\\b"
-          ]
-        },
-        {
-          "author": "Rashmi Drolia",
-          "title": "NIA arrests two more Maoists in 2023 Dantewada IED blast case",
-          "outlet": "The Times of India",
-          "published": "December 4, 2026",
-          "publishedAt": "2026-12-04T17:03:56Z",
-          "link": "https://timesofindia.indiatimes.com/city/raipur/nia-arrests-two-more-maoists-in-2023-dantewada-ied-blast-case/articleshow/136461000.cms",
-          "citation": "(U) Rashmi Drolia. \"NIA arrests two more Maoists in 2023 Dantewada IED blast case.\" The Times of India, December 4, 2026. https://timesofindia.indiatimes.com/city/raipur/nia-arrests-two-more-maoists-in-2023-dantewada-ied-blast-case/articleshow/136461000.cms. Accessed December 8, 2026.",
-          "ci_match_patterns": [
-            "\\bied\\b"
-          ]
-        },
-        {
-          "author": "Hurriyet Daily News Staff",
-          "title": "Saudi coalition says intercepted Houthi missile fired towards Riyadh",
-          "outlet": "Hurriyet Daily News",
-          "published": "December 3, 2026",
-          "publishedAt": "2026-12-03T06:14:47Z",
-          "link": "https://www.hurriyetdailynews.com/saudi-coalition-says-intercepted-houthi-missile-fired-towards-riyadh-230101",
-          "citation": "(U) Hurriyet Daily News Staff. \"Saudi coalition says intercepted Houthi missile fired towards Riyadh.\" Hurriyet Daily News, December 3, 2026. https://www.hurriyetdailynews.com/saudi-coalition-says-intercepted-houthi-missile-fired-towards-riyadh-230101. Accessed December 8, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Al Jazeera Staff",
-          "title": "At least three children among four killed by roadside bomb in Pakistan",
-          "outlet": "Al Jazeera English",
-          "published": "December 2, 2026",
-          "publishedAt": "2026-12-02T15:49:40Z",
-          "link": "https://www.aljazeera.com/news/2026/12/2/roadside-bombing-kills-schoolchildren-in-northwest-pakistan",
-          "citation": "(U) Al Jazeera Staff. \"At least three children among four killed by roadside bomb in Pakistan.\" Al Jazeera English, December 2, 2026. https://www.aljazeera.com/news/2026/12/2/roadside-bombing-kills-schoolchildren-in-northwest-pakistan. Accessed December 8, 2026.",
-          "ci_match_patterns": [
-            "\\bbombing\\b"
-          ]
-        },
-        {
-          "author": "FABIOLA SÁNCHEZ Associated Press",
-          "title": "Car bomb shakes town in north-central Mexico, with no injuries reported",
-          "outlet": "Abcnews.com",
-          "published": "December 1, 2026",
-          "publishedAt": "2026-12-01T19:26:10Z",
-          "link": "https://abcnews.com/International/wireStory/car-bomb-shakes-town-north-central-mexico-injuries-138576271",
-          "citation": "(U) FABIOLA SÁNCHEZ Associated Press. \"Car bomb shakes town in north-central Mexico, with no injuries reported.\" Abcnews.com, December 1, 2026. https://abcnews.com/International/wireStory/car-bomb-shakes-town-north-central-mexico-injuries-138576271. Accessed December 8, 2026.",
-          "ci_match_patterns": [
-            "\\bcar bomb\\b"
-          ]
         }
       ]
     },
@@ -380,6 +319,18 @@
       "count": 3,
       "error": null,
       "articles": [
+        {
+          "author": "Charles Kennedy",
+          "title": "Russia Bans Power Grid Data as Ukrainian Drones Close In",
+          "outlet": "OilPrice.com",
+          "published": "December 7, 2026",
+          "publishedAt": "2026-12-07T17:30:00Z",
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-Power-Grid-Data-as-Ukrainian-Drones-Close-In.html",
+          "citation": "(U) Charles Kennedy. \"Russia Bans Power Grid Data as Ukrainian Drones Close In.\" OilPrice.com, December 7, 2026. https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-Power-Grid-Data-as-Ukrainian-Drones-Close-In.html. Accessed December 8, 2026.",
+          "ci_match_patterns": [
+            "\\bpower grid\\b"
+          ]
+        },
         {
           "author": "Tapan Susheel",
           "title": "30yo man electrocuted while climbing transformer near Roorkee railway stn",
@@ -403,24 +354,12 @@
           "ci_match_patterns": [
             "\\bterroris(m|t|ts)\\b"
           ]
-        },
-        {
-          "author": "Umar Sani",
-          "title": "Power minister warns against vandalism of electricity towers",
-          "outlet": "The Punch",
-          "published": "November 20, 2026",
-          "publishedAt": "2026-11-20T13:52:00Z",
-          "link": "https://punchng.com/power-minister-warns-against-vandalism-of-electricity-towers/",
-          "citation": "(U) Umar Sani. \"Power minister warns against vandalism of electricity towers.\" The Punch, November 20, 2026. https://punchng.com/power-minister-warns-against-vandalism-of-electricity-towers/. Accessed December 8, 2026.",
-          "ci_match_patterns": [
-            "\\bvandalism\\b"
-          ]
         }
       ]
     },
     {
       "query": "\"Active shooter\" OR \"mass shooting\" OR \"mass casualty incident\" OR \"armed assault\"",
-      "count": 17,
+      "count": 16,
       "error": null,
       "articles": [
         {
@@ -469,18 +408,6 @@
           "citation": "(U) Last Updated: 21 minutes ago. \"Armed assault in Longueuil sends 3 young adults to hospital with serious injuries.\" CBC News, December 6, 2026. https://www.cbc.ca/news/canada/montreal/armed-assault-longueuil-9.7450020. Accessed December 8, 2026.",
           "ci_match_patterns": [
             "\\barmed (assault|hostile)\\b"
-          ]
-        },
-        {
-          "author": "Google News Staff",
-          "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting - BBC",
-          "outlet": "Google News",
-          "published": "December 6, 2026",
-          "publishedAt": "2026-12-06T10:51:18Z",
-          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnX2E0ekliNEtHY1ZXVW5XZWZBLU1lSUpCMTIzTGVsMFJNQnVWSjBveERrWlozbHg5NlF5OGJOME9LWkhSOXRQZzVET3g2U01PNVFNSXRmTzZFZzQ?oc%3D5%26hl%3Den-CA%26gl%3DCA%26ceid%3DCA:en&gl=FR&hl=en-CA&cm=2&pc=n&src=1&escs=AdYY5jBX1CTSFQ4H3vyoKN_837CleBLM3tQskrYRAsT0uv_40qU7eoOdmjFnltyLLarKIR0aw2wdzipeVgQMBnqGbsFvwVHNX03o",
-          "citation": "(U) Google News Staff. \"Crowds gather on Bondi Beach to mark anniversary of mass shooting - BBC.\" Google News, December 6, 2026. https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnX2E0ekliNEtHY1ZXVW5XZWZBLU1lSUpCMTIzTGVsMFJNQnVWSjBveERrWlozbHg5NlF5OGJOME9LWkhSOXRQZzVET3g2U01PNVFNSXRmTzZFZzQ?oc%3D5%26hl%3Den-CA%26gl%3DCA%26ceid%3DCA:en&gl=FR&hl=en-CA&cm=2&pc=n&src=1&escs=AdYY5jBX1CTSFQ4H3vyoKN_837CleBLM3tQskrYRAsT0uv_40qU7eoOdmjFnltyLLarKIR0aw2wdzipeVgQMBnqGbsFvwVHNX03o. Accessed December 8, 2026.",
-          "ci_match_patterns": [
-            "\\bmass (casualty|shooting)\\b"
           ]
         },
         {
@@ -1134,9 +1061,45 @@
     },
     {
       "query": "(Cyberattack OR SCADA OR \"Industrial Control Systems\") AND (hack OR ransomware OR breach OR sabotage OR outage OR \"water utility\" OR \"power grid\")",
-      "count": 34,
+      "count": 33,
       "error": null,
       "articles": [
+        {
+          "author": "ZeroHedge",
+          "title": "Cyberattack Shuts Down LG Energy’s Entire Global Battery Production Network",
+          "outlet": "OilPrice.com",
+          "published": "December 7, 2026",
+          "publishedAt": "2026-12-07T21:00:00Z",
+          "link": "https://oilprice.com/Energy/Energy-General/Cyberattack-Shuts-Down-LG-Energys-Entire-Global-Battery-Production-Network.html",
+          "citation": "(U) ZeroHedge. \"Cyberattack Shuts Down LG Energy’s Entire Global Battery Production Network.\" OilPrice.com, December 7, 2026. https://oilprice.com/Energy/Energy-General/Cyberattack-Shuts-Down-LG-Energys-Entire-Global-Battery-Production-Network.html. Accessed December 8, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Bill Toulas",
+          "title": "LG Energy Solution cyberattack disrupts global production",
+          "outlet": "BleepingComputer",
+          "published": "December 7, 2026",
+          "publishedAt": "2026-12-07T20:30:40Z",
+          "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+          "citation": "(U) Bill Toulas. \"LG Energy Solution cyberattack disrupts global production.\" BleepingComputer, December 7, 2026. https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/. Accessed December 8, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "MICHELLE GUMEDE Associated Press",
+          "title": "South Africa's ports operator races to restore container terminal operations after cyberattack",
+          "outlet": "Abcnews.com",
+          "published": "December 7, 2026",
+          "publishedAt": "2026-12-07T17:30:46Z",
+          "link": "https://abcnews.com/Technology/wireStory/south-africas-ports-operator-races-restore-container-terminal-138727471",
+          "citation": "(U) MICHELLE GUMEDE Associated Press. \"South Africa's ports operator races to restore container terminal operations after cyberattack.\" Abcnews.com, December 7, 2026. https://abcnews.com/Technology/wireStory/south-africas-ports-operator-races-restore-container-terminal-138727471. Accessed December 8, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
         {
           "author": "EditorDavid",
           "title": "Project Gutenberg Suffers Two-Week Outage After Cyberattack Vandalized Book Pages with Porn Links",
@@ -1497,62 +1460,38 @@
           "ci_match_patterns": [
             "\\bransomware\\b"
           ]
-        },
-        {
-          "author": "Carly Page",
-          "title": "UK social security system restores Universal Credit, but cyberattack recovery drags on",
-          "outlet": "Theregister.com",
-          "published": "December 3, 2026",
-          "publishedAt": "2026-12-03T11:46:00Z",
-          "link": "https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203",
-          "citation": "(U) Carly Page. \"UK social security system restores Universal Credit, but cyberattack recovery drags on.\" Theregister.com, December 3, 2026. https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203. Accessed December 8, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Αλεξία Αμβράζη",
-          "title": "European Commission systems go down weeks after major cyberattack, cause unclear",
-          "outlet": "Protothema.gr",
-          "published": "December 3, 2026",
-          "publishedAt": "2026-12-03T11:22:39Z",
-          "link": "https://en.protothema.gr/2026/12/03/european-commission-systems-go-down-weeks-after-major-cyberattack-cause-unclear/",
-          "citation": "(U) Αλεξία Αμβράζη. \"European Commission systems go down weeks after major cyberattack, cause unclear.\" Protothema.gr, December 3, 2026. https://en.protothema.gr/2026/12/03/european-commission-systems-go-down-weeks-after-major-cyberattack-cause-unclear/. Accessed December 8, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "CNA Staff",
-          "title": "Britain to ban ransom payments, tighten cyberattack reporting rules",
-          "outlet": "CNA",
-          "published": "December 3, 2026",
-          "publishedAt": "2026-12-03T11:03:18Z",
-          "link": "https://www.channelnewsasia.com/business/britain-ban-ransom-payments-tighten-cyberattack-reporting-rules-6602231",
-          "citation": "(U) CNA Staff. \"Britain to ban ransom payments, tighten cyberattack reporting rules.\" CNA, December 3, 2026. https://www.channelnewsasia.com/business/britain-ban-ransom-payments-tighten-cyberattack-reporting-rules-6602231. Accessed December 8, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Sergiu Gatlan",
-          "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-          "outlet": "BleepingComputer",
-          "published": "December 3, 2026",
-          "publishedAt": "2026-12-03T09:08:34Z",
-          "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-          "citation": "(U) Sergiu Gatlan. \"Port of Rotterdam Authority discloses data breach after cyberattack.\" BleepingComputer, December 3, 2026. https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/. Accessed December 8, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
         }
       ]
     },
     {
       "query": "(Sabotage OR Vandalism OR Theft) AND (grid OR substation OR pipeline OR rail OR dam OR \"power line\" OR fiber OR copper)",
-      "count": 7,
+      "count": 9,
       "error": null,
       "articles": [
+        {
+          "author": "Charles Kennedy",
+          "title": "Russia Bans Power Grid Data as Ukrainian Drones Close In",
+          "outlet": "OilPrice.com",
+          "published": "December 7, 2026",
+          "publishedAt": "2026-12-07T17:30:00Z",
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-Power-Grid-Data-as-Ukrainian-Drones-Close-In.html",
+          "citation": "(U) Charles Kennedy. \"Russia Bans Power Grid Data as Ukrainian Drones Close In.\" OilPrice.com, December 7, 2026. https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-Power-Grid-Data-as-Ukrainian-Drones-Close-In.html. Accessed December 8, 2026.",
+          "ci_match_patterns": [
+            "\\bpower grid\\b"
+          ]
+        },
+        {
+          "author": "Arthur Zaczkiewicz",
+          "title": "Nvidia Espionage Scandal Could Prompt Apparel Industry to Reconsider AI Investments",
+          "outlet": "WWD",
+          "published": "December 7, 2026",
+          "publishedAt": "2026-12-07T17:19:25Z",
+          "link": "https://wwd.com/sourcing-journal/industry-news/could-nvidia-prompt-industry-to-rethink-ai-investments-1239483573/",
+          "citation": "(U) Arthur Zaczkiewicz. \"Nvidia Espionage Scandal Could Prompt Apparel Industry to Reconsider AI Investments.\" WWD, December 7, 2026. https://wwd.com/sourcing-journal/industry-news/could-nvidia-prompt-industry-to-rethink-ai-investments-1239483573/. Accessed December 8, 2026.",
+          "ci_match_patterns": [
+            "\\bespionage\\b"
+          ]
+        },
         {
           "author": "LInus Effiong",
           "title": "PINL reports fresh pipeline sabotage in Bayelsa communities",
@@ -1674,7 +1613,7 @@
     },
     {
       "query": "(Terrorism OR terrorist OR \"extremist group\") AND (plot OR arrested OR charged OR foiled OR bombing) NOT memorial NOT anniversary",
-      "count": 20,
+      "count": 18,
       "error": null,
       "articles": [
         {
@@ -1891,30 +1830,6 @@
           "citation": "(U) Frances Martel. \"Syria Says 'Accident' Killed Senior Military Officers in Saudi Arabia, But Reports Blame Houthis.\" Breitbart News, December 3, 2026. https://www.breitbart.com/middle-east/2026/12/03/syria-says-accident-killed-senior-military-officers-in-saudi-arabia-but-reports-blame-houthis/. Accessed December 8, 2026.",
           "ci_match_patterns": [
             "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "RFE/RL's Ukrainian Service",
-          "title": "Over A Quarter Of Russia's Sabotage Recruits In Ukraine Are Minors, Kyiv Says. Here's How It Happens.",
-          "outlet": "Radio Free Europe/ Radio Liberty",
-          "published": "December 3, 2026",
-          "publishedAt": "2026-12-03T18:19:41Z",
-          "link": "https://www.rferl.org/a/ukraine-sabotage-russia-intelligence-teenagers-/33912745.html",
-          "citation": "(U) RFE/RL's Ukrainian Service. \"Over A Quarter Of Russia's Sabotage Recruits In Ukraine Are Minors, Kyiv Says. Here's How It Happens..\" Radio Free Europe/ Radio Liberty, December 3, 2026. https://www.rferl.org/a/ukraine-sabotage-russia-intelligence-teenagers-/33912745.html. Accessed December 8, 2026.",
-          "ci_match_patterns": [
-            "\\bsabotage\\b"
-          ]
-        },
-        {
-          "author": "Al Jazeera Staff",
-          "title": "Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board",
-          "outlet": "Al Jazeera English",
-          "published": "December 3, 2026",
-          "publishedAt": "2026-12-03T15:35:08Z",
-          "link": "https://www.aljazeera.com/news/2026/12/3/flydubai-resumes-flights-to-israel-after-terrorist-axe-attack-on-board",
-          "citation": "(U) Al Jazeera Staff. \"Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board.\" Al Jazeera English, December 3, 2026. https://www.aljazeera.com/news/2026/12/3/flydubai-resumes-flights-to-israel-after-terrorist-axe-attack-on-board. Accessed December 8, 2026.",
-          "ci_match_patterns": [
-            "\\bterroris(m|t|ts)\\b"
           ]
         }
       ]
@@ -2171,9 +2086,33 @@
     },
     {
       "query": "(pipeline OR refinery OR LNG OR tanker OR \"oil port\") AND (attack OR strike OR sabotage OR drone OR missile)",
-      "count": 5,
+      "count": 7,
       "error": null,
       "articles": [
+        {
+          "author": "Oliver JJ Lane",
+          "title": "Royal Air Force Shot Down 'Houthi Attack Drone' Heading for Flagship Aircraft Carrier",
+          "outlet": "Breitbart News",
+          "published": "December 7, 2026",
+          "publishedAt": "2026-12-07T18:28:31Z",
+          "link": "https://www.breitbart.com/europe/2026/12/07/uk-shot-down-houthi-attack-drone-heading-for-flagship-aircraft-carrier/",
+          "citation": "(U) Oliver JJ Lane. \"Royal Air Force Shot Down 'Houthi Attack Drone' Heading for Flagship Aircraft Carrier.\" Breitbart News, December 7, 2026. https://www.breitbart.com/europe/2026/12/07/uk-shot-down-houthi-attack-drone-heading-for-flagship-aircraft-carrier/. Accessed December 8, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Charles Kennedy",
+          "title": "Russia Bans Power Grid Data as Ukrainian Drones Close In",
+          "outlet": "OilPrice.com",
+          "published": "December 7, 2026",
+          "publishedAt": "2026-12-07T17:30:00Z",
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-Power-Grid-Data-as-Ukrainian-Drones-Close-In.html",
+          "citation": "(U) Charles Kennedy. \"Russia Bans Power Grid Data as Ukrainian Drones Close In.\" OilPrice.com, December 7, 2026. https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-Power-Grid-Data-as-Ukrainian-Drones-Close-In.html. Accessed December 8, 2026.",
+          "ci_match_patterns": [
+            "\\bpower grid\\b"
+          ]
+        },
         {
           "author": "Yashasvi Vasistha",
           "title": "Watch: US military disables tanker near Iran, kills two 'narco-terrorists' in separate Caribbean operation",
@@ -2239,9 +2178,33 @@
     },
     {
       "query": "(ISIS OR \"Islamic State\" OR \"al-Qaeda\" OR \"al-Shabaab\" OR Houthi OR Houthis) AND (attack OR plot OR claimed OR drone OR missile)",
-      "count": 19,
+      "count": 21,
       "error": null,
       "articles": [
+        {
+          "author": "Oliver JJ Lane",
+          "title": "Royal Air Force Shot Down 'Houthi Attack Drone' Heading for Flagship Aircraft Carrier",
+          "outlet": "Breitbart News",
+          "published": "December 7, 2026",
+          "publishedAt": "2026-12-07T18:28:31Z",
+          "link": "https://www.breitbart.com/europe/2026/12/07/uk-shot-down-houthi-attack-drone-heading-for-flagship-aircraft-carrier/",
+          "citation": "(U) Oliver JJ Lane. \"Royal Air Force Shot Down 'Houthi Attack Drone' Heading for Flagship Aircraft Carrier.\" Breitbart News, December 7, 2026. https://www.breitbart.com/europe/2026/12/07/uk-shot-down-houthi-attack-drone-heading-for-flagship-aircraft-carrier/. Accessed December 8, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "John Johnson",
+          "title": "Houthis Attack Famed Saudi Skyscraper",
+          "outlet": "Newser",
+          "published": "December 7, 2026",
+          "publishedAt": "2026-12-07T18:19:00Z",
+          "link": "https://www.newser.com/story/401230/houthis-attack-famed-saudi-skyscraper.html",
+          "citation": "(U) John Johnson. \"Houthis Attack Famed Saudi Skyscraper.\" Newser, December 7, 2026. https://www.newser.com/story/401230/houthis-attack-famed-saudi-skyscraper.html. Accessed December 8, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
         {
           "author": "feedfeeder",
           "title": "Houthis strike skyscraper in central Riyadh with drone after threatening attack - The Times of Israel",
@@ -2763,9 +2726,21 @@
     },
     {
       "query": "(Espionage OR \"murder for hire\" OR assassination OR \"finance terrorism\" OR \"material support\") AND (charged OR indictment OR arrested OR plot OR expelled OR diplomat OR \"trade secret\" OR classified)",
-      "count": 11,
+      "count": 12,
       "error": null,
       "articles": [
+        {
+          "author": "Arthur Zaczkiewicz",
+          "title": "Nvidia Espionage Scandal Could Prompt Apparel Industry to Reconsider AI Investments",
+          "outlet": "WWD",
+          "published": "December 7, 2026",
+          "publishedAt": "2026-12-07T17:19:25Z",
+          "link": "https://wwd.com/sourcing-journal/industry-news/could-nvidia-prompt-industry-to-rethink-ai-investments-1239483573/",
+          "citation": "(U) Arthur Zaczkiewicz. \"Nvidia Espionage Scandal Could Prompt Apparel Industry to Reconsider AI Investments.\" WWD, December 7, 2026. https://wwd.com/sourcing-journal/industry-news/could-nvidia-prompt-industry-to-rethink-ai-investments-1239483573/. Accessed December 8, 2026.",
+          "ci_match_patterns": [
+            "\\bespionage\\b"
+          ]
+        },
         {
           "author": "Fox News Staff",
           "title": "Espionage, Tradecraft & Navigating Grief | Dan Hoffman on Life After the CIA",
@@ -3192,7 +3167,7 @@
     },
     {
       "query": "(\"Chinese intelligence\" OR MSS OR \"Ministry of State Security\" OR Guoanbu OR MSSA OR \"United Front\" OR \"PLA intelligence\") AND (charged OR plot OR arrest OR sabotage OR surveillance OR espionage)",
-      "count": 3,
+      "count": 2,
       "error": null,
       "articles": [
         {
@@ -3217,18 +3192,6 @@
           "citation": "(U) ashilov@gmail.com (Anton Shilov) , Anton Shilov. \"Nvidia made a secret agreement with the Chinese Communist Party, House Select claims.\" Tom's Hardware UK, December 3, 2026. https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more. Accessed December 8, 2026.",
           "ci_match_patterns": [
             "\\bespionage\\b"
-          ]
-        },
-        {
-          "author": "Αλεξία Αμβράζη",
-          "title": "Cyberattack on Greek ministries: What Chinese hackers may have been looking for and how they gained access",
-          "outlet": "Protothema.gr",
-          "published": "December 2, 2026",
-          "publishedAt": "2026-12-02T05:50:59Z",
-          "link": "https://en.protothema.gr/2026/12/02/cyberattack-on-greek-ministries-what-chinese-hackers-may-have-been-looking-for-and-how-they-gained-access/",
-          "citation": "(U) Αλεξία Αμβράζη. \"Cyberattack on Greek ministries: What Chinese hackers may have been looking for and how they gained access.\" Protothema.gr, December 2, 2026. https://en.protothema.gr/2026/12/02/cyberattack-on-greek-ministries-what-chinese-hackers-may-have-been-looking-for-and-how-they-gained-access/. Accessed December 8, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
           ]
         }
       ]
@@ -3697,9 +3660,21 @@
     },
     {
       "query": "\"Supply chain\" AND (compromise OR breach OR poisoned OR \"software supply\")",
-      "count": 4,
+      "count": 5,
       "error": null,
       "articles": [
+        {
+          "author": "ZeroHedge",
+          "title": "Cyberattack Shuts Down LG Energy’s Entire Global Battery Production Network",
+          "outlet": "OilPrice.com",
+          "published": "December 7, 2026",
+          "publishedAt": "2026-12-07T21:00:00Z",
+          "link": "https://oilprice.com/Energy/Energy-General/Cyberattack-Shuts-Down-LG-Energys-Entire-Global-Battery-Production-Network.html",
+          "citation": "(U) ZeroHedge. \"Cyberattack Shuts Down LG Energy’s Entire Global Battery Production Network.\" OilPrice.com, December 7, 2026. https://oilprice.com/Energy/Energy-General/Cyberattack-Shuts-Down-LG-Energys-Entire-Global-Battery-Production-Network.html. Accessed December 8, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
         {
           "author": "Duncan Riley",
           "title": "AWS Continuum expands to cover software supply chains, live attacks and AI agents",

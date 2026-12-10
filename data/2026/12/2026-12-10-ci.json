@@ -1,20 +1,177 @@
 {
-  "pulled_at_utc": "2026-12-10T00:43:37Z",
+  "pulled_at_utc": "2026-12-10T15:32:36Z",
   "accessed": "December 10, 2026",
-  "filtered_at_utc": "2026-12-10T00:51:01Z",
+  "filtered_at_utc": "2026-12-10T15:38:35Z",
   "filter": "manual_title_review_terrorism_or_CI",
   "source_file": "newspull_merged.json",
-  "source_article_count": 2257,
-  "article_count": 284,
-  "dropped_count": 1973,
+  "source_article_count": 2259,
+  "article_count": 323,
+  "dropped_count": 1936,
   "term_count": 25,
   "note": "Title-only CI/terrorism screen. Transactional contract/award/market pieces excluded. Biztoc dropped.",
   "results": [
     {
       "query": "(Drone OR UAS OR UAV) AND (\"drone attack\" OR \"drone strike\" OR incursion OR \"hostile drone\" OR \"counter-UAS\" OR airport OR substation OR border OR port)",
-      "count": 12,
+      "count": 17,
       "error": null,
       "articles": [
+        {
+          "author": "Christian K. Caruzo",
+          "title": "Iran-Backed Houthi Terrorists Hit Saudi Arabia's Kingdom Tower in Riyadh, Injuring 13",
+          "outlet": "Breitbart News",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T10:15:28Z",
+          "link": "https://www.breitbart.com/europe/2026/12/09/houthis-hit-saudi-arabias-kingdom-tower-in-riyadh-injuring-13/",
+          "citation": "(U) Christian K. Caruzo. \"Iran-Backed Houthi Terrorists Hit Saudi Arabia's Kingdom Tower in Riyadh, Injuring 13.\" Breitbart News, December 9, 2026. https://www.breitbart.com/europe/2026/12/09/houthis-hit-saudi-arabias-kingdom-tower-in-riyadh-injuring-13/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b",
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Will Hallowell",
+          "title": "Iran-backed Houthis strike landmark Saudi Arabian skyscraper with drone, with multiple injured including six foreign nationals",
+          "outlet": "Dailymail.com",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T09:48:13Z",
+          "link": "https://www.dailymail.com/news/article-16356095/Houthis-strike-Saudi-Arabian-skyscraper-drone.html",
+          "citation": "(U) Will Hallowell. \"Iran-backed Houthis strike landmark Saudi Arabian skyscraper with drone, with multiple injured including six foreign nationals.\" Dailymail.com, December 9, 2026. https://www.dailymail.com/news/article-16356095/Houthis-strike-Saudi-Arabian-skyscraper-drone.html. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "AP",
+          "title": "Iran-Backed Houthi Rebels Strike Skyscraper In Saudi Capital, Second Hit In Less Than A Week",
+          "outlet": "HuffPost",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T09:44:38Z",
+          "link": "https://www.huffpost.com/entry/houthis-strike-skyscraper-riyadh_n_6b19200ce4b0d91340aebf58",
+          "citation": "(U) AP. \"Iran-Backed Houthi Rebels Strike Skyscraper In Saudi Capital, Second Hit In Less Than A Week.\" HuffPost, December 9, 2026. https://www.huffpost.com/entry/houthis-strike-skyscraper-riyadh_n_6b19200ce4b0d91340aebf58. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "CBC News Staff",
+          "title": "Iran-backed Houthi rebels strike landmark skyscraper in Saudi capital, injuring 13",
+          "outlet": "CBC News",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T09:36:59Z",
+          "link": "https://www.cbc.ca/news/world/houthi-attack-kingdom-tower-saudi-ariabia-9.7453773",
+          "citation": "(U) CBC News Staff. \"Iran-backed Houthi rebels strike landmark skyscraper in Saudi capital, injuring 13.\" CBC News, December 9, 2026. https://www.cbc.ca/news/world/houthi-attack-kingdom-tower-saudi-ariabia-9.7453773. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "AFP",
+          "title": "Houthis strike landmark Kingdom Tower in Saudi Arabia, injuring 13 people",
+          "outlet": "TheJournal.ie",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T07:25:15Z",
+          "link": "https://www.thejournal.ie/houthis-strike-landmark-kingdom-tower-in-saudi-arabia-riyadh-7252552-Dec2026/",
+          "citation": "(U) AFP. \"Houthis strike landmark Kingdom Tower in Saudi Arabia, injuring 13 people.\" TheJournal.ie, December 9, 2026. https://www.thejournal.ie/houthis-strike-landmark-kingdom-tower-in-saudi-arabia-riyadh-7252552-Dec2026/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Timour Azhari",
+          "title": "Thirteen injured in Houthi attack on Saudi Kingdom Tower in Riyadh",
+          "outlet": "The Irish Times",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T06:47:23Z",
+          "link": "https://www.irishtimes.com/world/middle-east/2026/12/09/thirteen-injured-in-houthi-attack-on-saudi-kingdom-tower-in-riyadh/",
+          "citation": "(U) Timour Azhari. \"Thirteen injured in Houthi attack on Saudi Kingdom Tower in Riyadh.\" The Irish Times, December 9, 2026. https://www.irishtimes.com/world/middle-east/2026/12/09/thirteen-injured-in-houthi-attack-on-saudi-kingdom-tower-in-riyadh/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Reuters",
+          "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on Riyadh landmark",
+          "outlet": "New York Post",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T06:42:27Z",
+          "link": "https://nypost.com/2026/12/09/world-news/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark/",
+          "citation": "(U) Reuters. \"Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on Riyadh landmark.\" New York Post, December 9, 2026. https://nypost.com/2026/12/09/world-news/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Reuters",
+          "title": "Houthi attack targets Riyadh’s Kingdom Tower, 13 injured",
+          "outlet": "Free Malaysia Today",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T02:58:00Z",
+          "link": "https://www.freemalaysiatoday.com/category/world/2026/12/09/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark",
+          "citation": "(U) Reuters. \"Houthi attack targets Riyadh’s Kingdom Tower, 13 injured.\" Free Malaysia Today, December 9, 2026. https://www.freemalaysiatoday.com/category/world/2026/12/09/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Helen Davidson",
+          "title": "Houthi strike on Riyadh skyscraper injures at least 13, Saudi officials say",
+          "outlet": "BBC News",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T02:56:05Z",
+          "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
+          "citation": "(U) Helen Davidson. \"Houthi strike on Riyadh skyscraper injures at least 13, Saudi officials say.\" BBC News, December 9, 2026. https://www.bbc.co.uk/news/articles/cr782q4gv2glo. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "CNA Staff",
+          "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
+          "outlet": "CNA",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T02:52:19Z",
+          "link": "https://www.channelnewsasia.com/world/saudi-kingdom-tower-houthi-attack-riyadh-6642056",
+          "citation": "(U) CNA Staff. \"Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark.\" CNA, December 9, 2026. https://www.channelnewsasia.com/world/saudi-kingdom-tower-houthi-attack-riyadh-6642056. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "AFP",
+          "title": "Houthi attack on landmark Saudi skyscraper leaves 13 people injured",
+          "outlet": "Yahoo Entertainment",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T02:24:49Z",
+          "link": "https://www.yahoo.com/news/world/articles/houthis-hit-saudi-landmark-warning-014651416.html",
+          "citation": "(U) AFP. \"Houthi attack on landmark Saudi skyscraper leaves 13 people injured.\" Yahoo Entertainment, December 9, 2026. https://www.yahoo.com/news/world/articles/houthis-hit-saudi-landmark-warning-014651416.html. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Emma Bussey",
+          "title": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
+          "outlet": "Fox News",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T02:22:21Z",
+          "link": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation",
+          "citation": "(U) Emma Bussey. \"Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation.\" Fox News, December 9, 2026. https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "AFP",
+          "title": "Houthis hit Saudi landmark after warning",
+          "outlet": "Economictimes.com",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T01:50:51Z",
+          "link": "https://m.economictimes.com/news/defence/houthis-hit-saudi-landmark-after-warning/articleshow/136577398.cms",
+          "citation": "(U) AFP. \"Houthis hit Saudi landmark after warning.\" Economictimes.com, December 9, 2026. https://m.economictimes.com/news/defence/houthis-hit-saudi-landmark-after-warning/articleshow/136577398.cms. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
         {
           "author": "Subhadra Srivastava",
           "title": "Riyadh’s iconic Kingdom Tower hit hours after Houthi threat; Indian embassy sounds alert",
@@ -62,111 +219,38 @@
           "ci_match_patterns": [
             "\\bhouthi(s)?\\b"
           ]
-        },
-        {
-          "author": "John Johnson",
-          "title": "Houthis Attack Famed Saudi Skyscraper",
-          "outlet": "Newser",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T18:19:00Z",
-          "link": "https://www.newser.com/story/401230/houthis-attack-famed-saudi-skyscraper.html",
-          "citation": "(U) John Johnson. \"Houthis Attack Famed Saudi Skyscraper.\" Newser, December 7, 2026. https://www.newser.com/story/401230/houthis-attack-famed-saudi-skyscraper.html. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Charles Kennedy",
-          "title": "Russia Bans Power Grid Data as Ukrainian Drones Close In",
-          "outlet": "OilPrice.com",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T17:30:00Z",
-          "link": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-Power-Grid-Data-as-Ukrainian-Drones-Close-In.html",
-          "citation": "(U) Charles Kennedy. \"Russia Bans Power Grid Data as Ukrainian Drones Close In.\" OilPrice.com, December 7, 2026. https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-Power-Grid-Data-as-Ukrainian-Drones-Close-In.html. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bpower grid\\b"
-          ]
-        },
-        {
-          "author": "Conor Gallagher",
-          "title": "Atlanticist Political Establishment Dreams of Mass Casualty Events in Europe, Project Estonia, and Wider War",
-          "outlet": "Nakedcapitalism.com",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T11:00:56Z",
-          "link": "https://www.nakedcapitalism.com/2026/12/atlanticist-political-establishment-dreams-of-mass-casualty-events-in-europe-project-estonia-and-wider-war.html",
-          "citation": "(U) Conor Gallagher. \"Atlanticist Political Establishment Dreams of Mass Casualty Events in Europe, Project Estonia, and Wider War.\" Nakedcapitalism.com, December 7, 2026. https://www.nakedcapitalism.com/2026/12/atlanticist-political-establishment-dreams-of-mass-casualty-events-in-europe-project-estonia-and-wider-war.html. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bmass (casualty|shooting)\\b"
-          ]
-        },
-        {
-          "author": "The Irish Times Staff",
-          "title": "Houthis strike landmark skyscraper in Saudi Arabia’s capital",
-          "outlet": "The Irish Times",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T07:40:40Z",
-          "link": "https://www.irishtimes.com/world/middle-east/2026/12/07/houthis-strike-landmark-skyscraper-in-saudi-arabias-capital/",
-          "citation": "(U) The Irish Times Staff. \"Houthis strike landmark skyscraper in Saudi Arabia’s capital.\" The Irish Times, December 7, 2026. https://www.irishtimes.com/world/middle-east/2026/12/07/houthis-strike-landmark-skyscraper-in-saudi-arabias-capital/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "feedfeeder",
-          "title": "Houthi drone strikes iconic Riyadh tower - Al Jazeera",
-          "outlet": "Slashdot.org",
-          "published": "December 6, 2026",
-          "publishedAt": "2026-12-06T21:53:56Z",
-          "link": "https://slashdot.org/firehose.pl?op=view&id=186985803",
-          "citation": "(U) feedfeeder. \"Houthi drone strikes iconic Riyadh tower - Al Jazeera.\" Slashdot.org, December 6, 2026. https://slashdot.org/firehose.pl?op=view&id=186985803. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "RT",
-          "title": "Houthi drone hits landmark Saudi skyscraper (VIDEO)",
-          "outlet": "Rt-english.com",
-          "published": "December 6, 2026",
-          "publishedAt": "2026-12-06T19:57:55Z",
-          "link": "https://rt-english.com/news/649755-houthi-drone-hits-saudi-skyscraper/",
-          "citation": "(U) RT. \"Houthi drone hits landmark Saudi skyscraper (VIDEO).\" Rt-english.com, December 6, 2026. https://rt-english.com/news/649755-houthi-drone-hits-saudi-skyscraper/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Israelnationalnews.com Staff",
-          "title": "Houthis claim attack on landmark Saudi skyscraper amid escalating hostilities",
-          "outlet": "Israelnationalnews.com",
-          "published": "December 6, 2026",
-          "publishedAt": "2026-12-06T17:26:01Z",
-          "link": "https://www.israelnationalnews.com/news/437989",
-          "citation": "(U) Israelnationalnews.com Staff. \"Houthis claim attack on landmark Saudi skyscraper amid escalating hostilities.\" Israelnationalnews.com, December 6, 2026. https://www.israelnationalnews.com/news/437989. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Ronny Reyes",
-          "title": "Saudi Arabia’s landmark Faisaliah tower struck in drone attack by Iran-backed Houthis",
-          "outlet": "New York Post",
-          "published": "December 6, 2026",
-          "publishedAt": "2026-12-06T17:11:19Z",
-          "link": "https://nypost.com/2026/12/06/world-news/saudi-arabias-faisaliah-tower-struck-in-drone-attack-by-iran-allied-houthi-rebels/",
-          "citation": "(U) Ronny Reyes. \"Saudi Arabia’s landmark Faisaliah tower struck in drone attack by Iran-backed Houthis.\" New York Post, December 6, 2026. https://nypost.com/2026/12/06/world-news/saudi-arabias-faisaliah-tower-struck-in-drone-attack-by-iran-allied-houthi-rebels/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b",
-            "\\bdrone (attack|strike|incursion|sighting)\\b"
-          ]
         }
       ]
     },
     {
       "query": "(Bombing OR explosion OR IED OR \"improvised explosive device\") AND (plot OR arrested OR detonat OR foiled OR blast OR VBIED)",
-      "count": 3,
+      "count": 5,
       "error": null,
       "articles": [
+        {
+          "author": "Jennifer Swann",
+          "title": "Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard of",
+          "outlet": "Wired",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T11:00:00Z",
+          "link": "https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/",
+          "citation": "(U) Jennifer Swann. \"Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard of.\" Wired, December 9, 2026. https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
+        {
+          "author": "Will Hallowell",
+          "title": "Iran-backed Houthis strike landmark Saudi Arabian skyscraper with drone, with multiple injured including six foreign nationals",
+          "outlet": "Dailymail.com",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T09:48:13Z",
+          "link": "https://www.dailymail.com/news/article-16356095/Houthis-strike-Saudi-Arabian-skyscraper-drone.html",
+          "citation": "(U) Will Hallowell. \"Iran-backed Houthis strike landmark Saudi Arabian skyscraper with drone, with multiple injured including six foreign nationals.\" Dailymail.com, December 9, 2026. https://www.dailymail.com/news/article-16356095/Houthis-strike-Saudi-Arabian-skyscraper-drone.html. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
         {
           "author": "Will Selber",
           "title": "100 Islamic State suspects arrested across 6 countries since November",
@@ -207,9 +291,33 @@
     },
     {
       "query": "\"Ballistic attack\" OR ((shooting OR sabotage OR attack) AND (transformer OR substation OR \"power line\" OR \"high voltage\"))",
-      "count": 3,
+      "count": 5,
       "error": null,
       "articles": [
+        {
+          "author": "ET Online",
+          "title": "Iran-backed Houthis strike Saudi skyscraper; 13 injured",
+          "outlet": "Economictimes.com",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T15:23:29Z",
+          "link": "https://m.economictimes.com/news/international/world-news/iran-backed-houthis-strike-saudi-skyscraper-13-injured/articleshow/136597771.cms",
+          "citation": "(U) ET Online. \"Iran-backed Houthis strike Saudi skyscraper; 13 injured.\" Economictimes.com, December 9, 2026. https://m.economictimes.com/news/international/world-news/iran-backed-houthis-strike-saudi-skyscraper-13-injured/articleshow/136597771.cms. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "AP",
+          "title": "Iran-Backed Houthi Rebels Strike Skyscraper In Saudi Capital, Second Hit In Less Than A Week",
+          "outlet": "HuffPost",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T09:44:38Z",
+          "link": "https://www.huffpost.com/entry/houthis-strike-skyscraper-riyadh_n_6b19200ce4b0d91340aebf58",
+          "citation": "(U) AP. \"Iran-Backed Houthi Rebels Strike Skyscraper In Saudi Capital, Second Hit In Less Than A Week.\" HuffPost, December 9, 2026. https://www.huffpost.com/entry/houthis-strike-skyscraper-riyadh_n_6b19200ce4b0d91340aebf58. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
         {
           "author": "Charles Kennedy",
           "title": "Russia Bans Power Grid Data as Ukrainian Drones Close In",
@@ -250,9 +358,69 @@
     },
     {
       "query": "\"Active shooter\" OR \"mass shooting\" OR \"mass casualty incident\" OR \"armed assault\"",
-      "count": 16,
+      "count": 19,
       "error": null,
       "articles": [
+        {
+          "author": "TODAY",
+          "title": "Lawsuit Alleges ChatGPT Helped Teen Plan Mass Shooting",
+          "outlet": "TODAY",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T13:10:11Z",
+          "link": "https://www.today.com/video/lawsuit-alleges-openai-s-chatgpt-helped-teen-plan-shooting-274935877819",
+          "citation": "(U) TODAY. \"Lawsuit Alleges ChatGPT Helped Teen Plan Mass Shooting.\" TODAY, December 9, 2026. https://www.today.com/video/lawsuit-alleges-openai-s-chatgpt-helped-teen-plan-shooting-274935877819. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bmass (casualty|shooting)\\b"
+          ]
+        },
+        {
+          "author": "The Submitter",
+          "title": "Active shooter alert downgraded to gender reveal party [Murica]",
+          "outlet": "Fark.com",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T07:35:00Z",
+          "link": "https://www.fark.com/comments/14286700/Active-shooter-alert-downgraded-to-gender-reveal-party",
+          "citation": "(U) The Submitter. \"Active shooter alert downgraded to gender reveal party [Murica].\" Fark.com, December 9, 2026. https://www.fark.com/comments/14286700/Active-shooter-alert-downgraded-to-gender-reveal-party. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bactive shooter\\b"
+          ]
+        },
+        {
+          "author": "ANI",
+          "title": "Trump declares Nidal Hasan's Fort Hood attack an 'Act of Terrorism', revises death toll to 14, including unborn child of victim",
+          "outlet": "Economictimes.com",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T02:44:45Z",
+          "link": "https://m.economictimes.com/news/international/world-news/trump-declares-nidal-hasans-fort-hood-attack-an-act-of-terrorism-revises-death-toll-to-14-including-unborn-child-of-victim/articleshow/136578298.cms",
+          "citation": "(U) ANI. \"Trump declares Nidal Hasan's Fort Hood attack an 'Act of Terrorism', revises death toll to 14, including unborn child of victim.\" Economictimes.com, December 9, 2026. https://m.economictimes.com/news/international/world-news/trump-declares-nidal-hasans-fort-hood-attack-an-act-of-terrorism-revises-death-toll-to-14-including-unborn-child-of-victim/articleshow/136578298.cms. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
+        {
+          "author": "AFP",
+          "title": "Canada mass shooting complaint says ChatGPT’s safeguards failed within seconds",
+          "outlet": "Free Malaysia Today",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T01:36:50Z",
+          "link": "https://www.freemalaysiatoday.com/category/world/2026/12/09/canada-mass-shooting-complaint-says-chatgpt-s-safeguards-failed-within-seconds",
+          "citation": "(U) AFP. \"Canada mass shooting complaint says ChatGPT’s safeguards failed within seconds.\" Free Malaysia Today, December 9, 2026. https://www.freemalaysiatoday.com/category/world/2026/12/09/canada-mass-shooting-complaint-says-chatgpt-s-safeguards-failed-within-seconds. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bmass (casualty|shooting)\\b"
+          ]
+        },
+        {
+          "author": "Subhadra Srivastava",
+          "title": "ChatGPT safeguards bypassed in seconds: Canada mass shooting lawsuit reveals chilling exchanges",
+          "outlet": "The Times of India",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T01:16:13Z",
+          "link": "https://timesofindia.indiatimes.com/world/rest-of-world/chatgpt-safeguards-bypassed-in-seconds-canada-mass-shooting-lawsuit-reveals-chilling-exchanges/articleshow/136577067.cms",
+          "citation": "(U) Subhadra Srivastava. \"ChatGPT safeguards bypassed in seconds: Canada mass shooting lawsuit reveals chilling exchanges.\" The Times of India, December 9, 2026. https://timesofindia.indiatimes.com/world/rest-of-world/chatgpt-safeguards-bypassed-in-seconds-canada-mass-shooting-lawsuit-reveals-chilling-exchanges/articleshow/136577067.cms. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bmass (casualty|shooting)\\b"
+          ]
+        },
         {
           "author": "Brittany Miller",
           "title": "Trump declares 2009 Fort Hood shooting an 'Act of Terrorism,' updates death toll to 14",
@@ -420,30 +588,6 @@
           "ci_match_patterns": [
             "\\bmass (casualty|shooting)\\b"
           ]
-        },
-        {
-          "author": "Christian Spencer",
-          "title": "3 Illinois Teens Charged With Murder After Cheerleader, 19, Is Gunned Down During Halloween Party — as Mass Shooting Leaves 8 Others Injured",
-          "outlet": "Radaronline.com",
-          "published": "December 3, 2026",
-          "publishedAt": "2026-12-03T20:00:00Z",
-          "link": "https://radaronline.com/p/illinois-teens-charged-murder-cheerleader-giana-dettloff-killed-halloween-party/",
-          "citation": "(U) Christian Spencer. \"3 Illinois Teens Charged With Murder After Cheerleader, 19, Is Gunned Down During Halloween Party — as Mass Shooting Leaves 8 Others Injured.\" Radaronline.com, December 3, 2026. https://radaronline.com/p/illinois-teens-charged-murder-cheerleader-giana-dettloff-killed-halloween-party/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bmass (casualty|shooting)\\b"
-          ]
-        },
-        {
-          "author": "Cristina Laila",
-          "title": "JUST IN: Three ‘Teens’ Arrested in Halloween Mass Shooting That Killed 19-Year-Old Illinois Cheerleader ‘Riddled with Bullets’",
-          "outlet": "Thegatewaypundit.com",
-          "published": "December 3, 2026",
-          "publishedAt": "2026-12-03T19:20:51Z",
-          "link": "https://www.thegatewaypundit.com/2026/12/three-suspects-arrested-fatal-shooting-19-year-old/",
-          "citation": "(U) Cristina Laila. \"JUST IN: Three ‘Teens’ Arrested in Halloween Mass Shooting That Killed 19-Year-Old Illinois Cheerleader ‘Riddled with Bullets’.\" Thegatewaypundit.com, December 3, 2026. https://www.thegatewaypundit.com/2026/12/three-suspects-arrested-fatal-shooting-19-year-old/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bmass (casualty|shooting)\\b"
-          ]
         }
       ]
     },
@@ -564,7 +708,7 @@
     },
     {
       "query": "Arson AND (substation OR \"power plant\" OR mosque OR church OR synagogue OR warehouse OR rail OR electrical)",
-      "count": 32,
+      "count": 31,
       "error": null,
       "articles": [
         {
@@ -939,18 +1083,6 @@
           "ci_match_patterns": [
             "\\barson\\b"
           ]
-        },
-        {
-          "author": "Olivia Caisley",
-          "title": "Two men sanctioned over Iran-backed antisemitic arson attacks",
-          "outlet": "ABC News (AU)",
-          "published": "November 27, 2026",
-          "publishedAt": "2026-11-27T06:22:00Z",
-          "link": "https://www.abc.net.au/news/2026-11-27/two-men-sanctioned-over-iran-backed-antisemitic-arson-attacks/107435226",
-          "citation": "(U) Olivia Caisley. \"Two men sanctioned over Iran-backed antisemitic arson attacks.\" ABC News (AU), November 27, 2026. https://www.abc.net.au/news/2026-11-27/two-men-sanctioned-over-iran-backed-antisemitic-arson-attacks/107435226. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\barson\\b"
-          ]
         }
       ]
     },
@@ -959,6 +1091,42 @@
       "count": 5,
       "error": null,
       "articles": [
+        {
+          "author": "Aidan Radnedge",
+          "title": "Minister reveals Iranian cyber attack disrupted major firm - as hackers to be handed 'cyber Asbos' and threatened with 'digital prison'",
+          "outlet": "Dailymail.com",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T09:38:12Z",
+          "link": "https://www.dailymail.com/news/article-16356131/Hackers-handed-cyber-Asbos-threatened-digital-prison.html",
+          "citation": "(U) Aidan Radnedge. \"Minister reveals Iranian cyber attack disrupted major firm - as hackers to be handed 'cyber Asbos' and threatened with 'digital prison'.\" Dailymail.com, December 9, 2026. https://www.dailymail.com/news/article-16356131/Hackers-handed-cyber-Asbos-threatened-digital-prison.html. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Ashley Burke",
+          "title": "Security officials simulated a catastrophic cyberattack in a bunker. What can Canadians do to prepare?",
+          "outlet": "CBC News",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T09:00:00Z",
+          "link": "https://www.cbc.ca/news/politics/cyber-attack-simulation-diefenbunker-advice-canadian-response-9.7453224",
+          "citation": "(U) Ashley Burke. \"Security officials simulated a catastrophic cyberattack in a bunker. What can Canadians do to prepare?.\" CBC News, December 9, 2026. https://www.cbc.ca/news/politics/cyber-attack-simulation-diefenbunker-advice-canadian-response-9.7453224. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "ANI",
+          "title": "Trump declares Nidal Hasan's Fort Hood attack an 'Act of Terrorism', revises death toll to 14, including unborn child of victim",
+          "outlet": "Economictimes.com",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T02:44:45Z",
+          "link": "https://m.economictimes.com/news/international/world-news/trump-declares-nidal-hasans-fort-hood-attack-an-act-of-terrorism-revises-death-toll-to-14-including-unborn-child-of-victim/articleshow/136578298.cms",
+          "citation": "(U) ANI. \"Trump declares Nidal Hasan's Fort Hood attack an 'Act of Terrorism', revises death toll to 14, including unborn child of victim.\" Economictimes.com, December 9, 2026. https://m.economictimes.com/news/international/world-news/trump-declares-nidal-hasans-fort-hood-attack-an-act-of-terrorism-revises-death-toll-to-14-including-unborn-child-of-victim/articleshow/136578298.cms. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
         {
           "author": "Brittany Miller",
           "title": "US disrupts lethal narco-terror pipeline from China to violent Mexican cartels in historic meth chemical bust",
@@ -982,50 +1150,170 @@
           "ci_match_patterns": [
             "\\birgc\\b"
           ]
-        },
-        {
-          "author": "Efrat Lachter",
-          "title": "British spy chief under scrutiny over report she fears far-right more than Islamist terrorism",
-          "outlet": "Fox News",
-          "published": "December 8, 2026",
-          "publishedAt": "2026-12-08T11:00:42Z",
-          "link": "https://www.foxnews.com/world/british-spy-chief-under-scrutiny-over-report-she-fears-far-right-more-than-islamist-terrorism",
-          "citation": "(U) Efrat Lachter. \"British spy chief under scrutiny over report she fears far-right more than Islamist terrorism.\" Fox News, December 8, 2026. https://www.foxnews.com/world/british-spy-chief-under-scrutiny-over-report-she-fears-far-right-more-than-islamist-terrorism. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bterroris(m|t|ts)\\b"
-          ]
-        },
-        {
-          "author": "George Anton",
-          "title": "Bill Gates Says Slowing AI Might Be Wise, Warns of Cyberattacks at a Level Never Seen in History as Risks Grow",
-          "outlet": "Ibtimes.com.au",
-          "published": "December 8, 2026",
-          "publishedAt": "2026-12-08T09:32:34Z",
-          "link": "https://www.ibtimes.com.au/bill-gates-ai-slowdown-cyberattack-risks-1880069",
-          "citation": "(U) George Anton. \"Bill Gates Says Slowing AI Might Be Wise, Warns of Cyberattacks at a Level Never Seen in History as Risks Grow.\" Ibtimes.com.au, December 8, 2026. https://www.ibtimes.com.au/bill-gates-ai-slowdown-cyberattack-risks-1880069. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Subhadra Srivastava",
-          "title": "‘No nuclear fatwa’: Araghchi says Khamenei’s assassination left Iran without nuke ban",
-          "outlet": "The Times of India",
-          "published": "December 8, 2026",
-          "publishedAt": "2026-12-08T05:25:11Z",
-          "link": "https://timesofindia.indiatimes.com/world/middle-east/no-nuclear-fatwa-araghchi-says-khameneis-assassination-left-tehran-without-nuke-ban/articleshow/136548882.cms",
-          "citation": "(U) Subhadra Srivastava. \"‘No nuclear fatwa’: Araghchi says Khamenei’s assassination left Iran without nuke ban.\" The Times of India, December 8, 2026. https://timesofindia.indiatimes.com/world/middle-east/no-nuclear-fatwa-araghchi-says-khameneis-assassination-left-tehran-without-nuke-ban/articleshow/136548882.cms. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bassassination\\b"
-          ]
         }
       ]
     },
     {
       "query": "(Cyberattack OR SCADA OR \"Industrial Control Systems\") AND (hack OR ransomware OR breach OR sabotage OR outage OR \"water utility\" OR \"power grid\")",
-      "count": 40,
+      "count": 41,
       "error": null,
       "articles": [
+        {
+          "author": "Sinisa Markovic",
+          "title": "Woolworths halts online shopping after second cyberattack, customer data offered on dark web",
+          "outlet": "Help Net Security",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T14:42:03Z",
+          "link": "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/",
+          "citation": "(U) Sinisa Markovic. \"Woolworths halts online shopping after second cyberattack, customer data offered on dark web.\" Help Net Security, December 9, 2026. https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "CNA Staff",
+          "title": "Australian bank confirms cyberattack, as supermarkets also fight hack",
+          "outlet": "CNA",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T13:28:38Z",
+          "link": "https://www.channelnewsasia.com/asia/australia-bank-cyberattack-supermarkets-woolworths-6656521",
+          "citation": "(U) CNA Staff. \"Australian bank confirms cyberattack, as supermarkets also fight hack.\" CNA, December 9, 2026. https://www.channelnewsasia.com/asia/australia-bank-cyberattack-supermarkets-woolworths-6656521. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "CNA Staff",
+          "title": "Australian bank confirms cyberattack, as supermarkets also fight hack",
+          "outlet": "CNA",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T13:28:00Z",
+          "link": "https://www.channelnewsasia.com/world/australia-bank-cyberattack-supermarkets-woolworths-6656521",
+          "citation": "(U) CNA Staff. \"Australian bank confirms cyberattack, as supermarkets also fight hack.\" CNA, December 9, 2026. https://www.channelnewsasia.com/world/australia-bank-cyberattack-supermarkets-woolworths-6656521. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "JILL LAWLESS Associated Press",
+          "title": "UK says Iranian state actors likely carried out July cyberattack",
+          "outlet": "Abcnews.com",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T13:04:56Z",
+          "link": "https://abcnews.com/Technology/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138781175",
+          "citation": "(U) JILL LAWLESS Associated Press. \"UK says Iranian state actors likely carried out July cyberattack.\" Abcnews.com, December 9, 2026. https://abcnews.com/Technology/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138781175. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "CBC News Staff",
+          "title": "U.K. blames Iran for July cyberattack, charges dual national with spying from inside Foreign Office",
+          "outlet": "CBC News",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T12:45:19Z",
+          "link": "https://www.cbc.ca/news/world/uk-iran-cyberattack-foreign-office-surveillance-9.7453788",
+          "citation": "(U) CBC News Staff. \"U.K. blames Iran for July cyberattack, charges dual national with spying from inside Foreign Office.\" CBC News, December 9, 2026. https://www.cbc.ca/news/world/uk-iran-cyberattack-foreign-office-surveillance-9.7453788. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "JILL LAWLESS Associated Press",
+          "title": "UK says Iranian state actors likely carried out July cyberattack",
+          "outlet": "Abcnews.com",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T11:30:21Z",
+          "link": "https://abcnews.com/International/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138779010",
+          "citation": "(U) JILL LAWLESS Associated Press. \"UK says Iranian state actors likely carried out July cyberattack.\" Abcnews.com, December 9, 2026. https://abcnews.com/International/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138779010. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "AFP",
+          "title": "Australian govt meets with supermarkets after cyberattack",
+          "outlet": "Free Malaysia Today",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T10:52:00Z",
+          "link": "https://www.freemalaysiatoday.com/category/business/2026/12/09/australian-govt-meets-with-supermarkets-after-cyberattack",
+          "citation": "(U) AFP. \"Australian govt meets with supermarkets after cyberattack.\" Free Malaysia Today, December 9, 2026. https://www.freemalaysiatoday.com/category/business/2026/12/09/australian-govt-meets-with-supermarkets-after-cyberattack. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Sinisa Markovic",
+          "title": "Two hacking groups claim to have breached Nestlé, one demands $80 million",
+          "outlet": "Help Net Security",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T10:08:39Z",
+          "link": "https://www.helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims/",
+          "citation": "(U) Sinisa Markovic. \"Two hacking groups claim to have breached Nestlé, one demands $80 million.\" Help Net Security, December 9, 2026. https://www.helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Tom Ayers",
+          "title": "CBRM hit by ransomware attack without insurance: confidential report",
+          "outlet": "CBC News",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T10:00:00Z",
+          "link": "https://www.cbc.ca/news/canada/nova-scotia/cbrm-ransomware-attack-without-insurance-confidential-report-9.7453318",
+          "citation": "(U) Tom Ayers. \"CBRM hit by ransomware attack without insurance: confidential report.\" CBC News, December 9, 2026. https://www.cbc.ca/news/canada/nova-scotia/cbrm-ransomware-attack-without-insurance-confidential-report-9.7453318. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bransomware\\b"
+          ]
+        },
+        {
+          "author": "Ashley Burke",
+          "title": "Security officials simulated a catastrophic cyberattack in a bunker. What can Canadians do to prepare?",
+          "outlet": "CBC News",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T09:00:00Z",
+          "link": "https://www.cbc.ca/news/politics/cyber-attack-simulation-diefenbunker-advice-canadian-response-9.7453224",
+          "citation": "(U) Ashley Burke. \"Security officials simulated a catastrophic cyberattack in a bunker. What can Canadians do to prepare?.\" CBC News, December 9, 2026. https://www.cbc.ca/news/politics/cyber-attack-simulation-diefenbunker-advice-canadian-response-9.7453224. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Tony Jackson",
+          "title": "Megaport Shares Soar Nearly 13% as Company Says Cyber Breach at Latitude.sh Unit Won't Hit Its Operations",
+          "outlet": "Ibtimes.com.au",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T08:02:18Z",
+          "link": "https://www.ibtimes.com.au/megaport-shares-rebound-latitude-sh-cyberattack-1880123",
+          "citation": "(U) Tony Jackson. \"Megaport Shares Soar Nearly 13% as Company Says Cyber Breach at Latitude.sh Unit Won't Hit Its Operations.\" Ibtimes.com.au, December 9, 2026. https://www.ibtimes.com.au/megaport-shares-rebound-latitude-sh-cyberattack-1880123. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "AFP",
+          "title": "Australia’s biggest grocer closes online shopping for a second day due to cyberattack",
+          "outlet": "TheJournal.ie",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T07:39:48Z",
+          "link": "https://www.thejournal.ie/australias-biggest-grocer-closes-online-shopping-for-a-second-day-due-to-cyberattack-7252575-Dec2026/",
+          "citation": "(U) AFP. \"Australia’s biggest grocer closes online shopping for a second day due to cyberattack.\" TheJournal.ie, December 9, 2026. https://www.thejournal.ie/australias-biggest-grocer-closes-online-shopping-for-a-second-day-due-to-cyberattack-7252575-Dec2026/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Burney Wong",
+          "title": "Australians warned to withdraw at least two weeks' worth of cash over fears cyberattacks could cripple payment systems nationwide",
+          "outlet": "Dailymail.com",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T01:09:54Z",
+          "link": "https://www.dailymail.com/news/article-16352345/australia-woolworths-cyberattack-outage-cash-bank.html",
+          "citation": "(U) Burney Wong. \"Australians warned to withdraw at least two weeks' worth of cash over fears cyberattacks could cripple payment systems nationwide.\" Dailymail.com, December 9, 2026. https://www.dailymail.com/news/article-16352345/australia-woolworths-cyberattack-outage-cash-bank.html. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
         {
           "author": "Taylor Rice",
           "title": "Woolworths stores go into meltdown - and prices are suddenly slashed - as cyberattack hits 10million customers: Amid warning food could stop hitting supermarket shelves",
@@ -1362,150 +1650,6 @@
           "ci_match_patterns": [
             "\\bcyber ?attack\\b"
           ]
-        },
-        {
-          "author": "ANI",
-          "title": "LG Energy Solution shuts down global IT systems following suspected cyberattack",
-          "outlet": "BusinessLine",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T10:20:01Z",
-          "link": "https://www.thehindubusinessline.com/info-tech/lg-energy-solution-shuts-down-global-it-systems-following-suspected-cyberattack/article71786511.ece",
-          "citation": "(U) ANI. \"LG Energy Solution shuts down global IT systems following suspected cyberattack.\" BusinessLine, December 7, 2026. https://www.thehindubusinessline.com/info-tech/lg-energy-solution-shuts-down-global-it-systems-following-suspected-cyberattack/article71786511.ece. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "John Power",
-          "title": "Japan’s biggest IPO of 2026 suspended after cyberattack",
-          "outlet": "Al Jazeera English",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T09:36:45Z",
-          "link": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack",
-          "citation": "(U) John Power. \"Japan’s biggest IPO of 2026 suspended after cyberattack.\" Al Jazeera English, December 7, 2026. https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Al Jazeera Staff",
-          "title": "South Korea’s LG battery plants hit by cyberattack: What we know",
-          "outlet": "Al Jazeera English",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T09:27:39Z",
-          "link": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know",
-          "citation": "(U) Al Jazeera Staff. \"South Korea’s LG battery plants hit by cyberattack: What we know.\" Al Jazeera English, December 7, 2026. https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "RTÉ News",
-          "title": "South Korea battery giant halts work after cyber attack",
-          "outlet": "RTE",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T05:06:31Z",
-          "link": "https://www.rte.ie/news/world/2026/1207/1601908-korea-cyber-attack/",
-          "citation": "(U) RTÉ News. \"South Korea battery giant halts work after cyber attack.\" RTE, December 7, 2026. https://www.rte.ie/news/world/2026/1207/1601908-korea-cyber-attack/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "TOI Tech Desk",
-          "title": "LG Energy Solution, EV battery supplier to Tesla, GM and Hyundai Motor; shuts down operations at all factories across the world after cyberattack; read the company's statement",
-          "outlet": "The Times of India",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T03:32:56Z",
-          "link": "https://timesofindia.indiatimes.com/technology/tech-news/lg-energy-solution-ev-battery-supplier-to-tesla-gm-and-hyundai-motor-shuts-down-operations-at-all-factories-across-the-world-after-cyberattack-read-the-companys-statement/articleshow/136513751.cms",
-          "citation": "(U) TOI Tech Desk. \"LG Energy Solution, EV battery supplier to Tesla, GM and Hyundai Motor; shuts down operations at all factories across the world after cyberattack; read the company's statement.\" The Times of India, December 7, 2026. https://timesofindia.indiatimes.com/technology/tech-news/lg-energy-solution-ev-battery-supplier-to-tesla-gm-and-hyundai-motor-shuts-down-operations-at-all-factories-across-the-world-after-cyberattack-read-the-companys-statement/articleshow/136513751.cms. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Swati Gandhi",
-          "title": "Bain-backed WHI Holdings likely to delay final IPO pricing announcement amid cyberattack | What we know",
-          "outlet": "Livemint",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T03:22:15Z",
-          "link": "https://www.livemint.com/companies/news/bainbacked-whi-holdings-likely-to-delay-final-ipo-pricing-announcement-amid-cyberattack-what-we-know-11796612797919.html",
-          "citation": "(U) Swati Gandhi. \"Bain-backed WHI Holdings likely to delay final IPO pricing announcement amid cyberattack | What we know.\" Livemint, December 7, 2026. https://www.livemint.com/companies/news/bainbacked-whi-holdings-likely-to-delay-final-ipo-pricing-announcement-amid-cyberattack-what-we-know-11796612797919.html. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "AFP",
-          "title": "South Korean battery giant halts production after cyberattack",
-          "outlet": "Free Malaysia Today",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T02:37:26Z",
-          "link": "https://www.freemalaysiatoday.com/category/business/2026/12/07/south-korean-battery-giant-halts-production-after-cyberattack",
-          "citation": "(U) AFP. \"South Korean battery giant halts production after cyberattack.\" Free Malaysia Today, December 7, 2026. https://www.freemalaysiatoday.com/category/business/2026/12/07/south-korean-battery-giant-halts-production-after-cyberattack. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Reuters",
-          "title": "Cyberattack disrupts Bain-backed software firm WHI's IPO plan: Sources",
-          "outlet": "Economictimes.com",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T02:10:22Z",
-          "link": "https://m.economictimes.com/markets/us-stocks/news/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources/articleshow/136512464.cms",
-          "citation": "(U) Reuters. \"Cyberattack disrupts Bain-backed software firm WHI's IPO plan: Sources.\" Economictimes.com, December 7, 2026. https://m.economictimes.com/markets/us-stocks/news/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources/articleshow/136512464.cms. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Reuters",
-          "title": "Cyberattack disrupts Bain-backed software firm WHI's IPO plan, sources say",
-          "outlet": "CNBC",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T01:09:58Z",
-          "link": "https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html",
-          "citation": "(U) Reuters. \"Cyberattack disrupts Bain-backed software firm WHI's IPO plan, sources say.\" CNBC, December 7, 2026. https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Lawrence Abrams",
-          "title": "Principal Financial Group cyberattack forces systems offline",
-          "outlet": "BleepingComputer",
-          "published": "December 6, 2026",
-          "publishedAt": "2026-12-06T18:36:49Z",
-          "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-          "citation": "(U) Lawrence Abrams. \"Principal Financial Group cyberattack forces systems offline.\" BleepingComputer, December 6, 2026. https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Gilbert Ekugbe",
-          "title": "Greece shuts tax portal after cyberattack",
-          "outlet": "The Punch",
-          "published": "December 6, 2026",
-          "publishedAt": "2026-12-06T06:23:54Z",
-          "link": "https://punchng.com/greece-shuts-tax-portal-after-cyberattack/",
-          "citation": "(U) Gilbert Ekugbe. \"Greece shuts tax portal after cyberattack.\" The Punch, December 6, 2026. https://punchng.com/greece-shuts-tax-portal-after-cyberattack/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Pierluigi Paganini",
-          "title": "Greece takes tax portal offline after cyberattack on government systems",
-          "outlet": "Securityaffairs.com",
-          "published": "December 6, 2026",
-          "publishedAt": "2026-12-06T05:49:22Z",
-          "link": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html",
-          "citation": "(U) Pierluigi Paganini. \"Greece takes tax portal offline after cyberattack on government systems.\" Securityaffairs.com, December 6, 2026. https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
         }
       ]
     },
@@ -1663,6 +1807,54 @@
       "error": null,
       "articles": [
         {
+          "author": "Ildefonso Ortiz, Brandon Darby",
+          "title": "GRAPHIC: Sinaloa Cartel Terrorists Leave Dismembered Bodies With Threats in Western Mexico",
+          "outlet": "Breitbart News",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T14:44:06Z",
+          "link": "https://www.breitbart.com/border/2026/12/09/graphic-sinaloa-cartel-terrorists-leave-dismembered-bodies-with-threats-in-western-mexico/",
+          "citation": "(U) Ildefonso Ortiz, Brandon Darby. \"GRAPHIC: Sinaloa Cartel Terrorists Leave Dismembered Bodies With Threats in Western Mexico.\" Breitbart News, December 9, 2026. https://www.breitbart.com/border/2026/12/09/graphic-sinaloa-cartel-terrorists-leave-dismembered-bodies-with-threats-in-western-mexico/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
+        {
+          "author": "Jennifer Swann",
+          "title": "Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard of",
+          "outlet": "Wired",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T11:00:00Z",
+          "link": "https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/",
+          "citation": "(U) Jennifer Swann. \"Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard of.\" Wired, December 9, 2026. https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
+        {
+          "author": "RT",
+          "title": "Russia foils Ukrainian helicopter hijack plot (VIDEOS)",
+          "outlet": "Rt-english.com",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T08:23:09Z",
+          "link": "https://rt-english.com/news/649849-fsb-foils-ukraine-helicopter-hijack-plot/",
+          "citation": "(U) RT. \"Russia foils Ukrainian helicopter hijack plot (VIDEOS).\" Rt-english.com, December 9, 2026. https://rt-english.com/news/649849-fsb-foils-ukraine-helicopter-hijack-plot/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bfsb\\b"
+          ]
+        },
+        {
+          "author": "Gilbert Ekugbe",
+          "title": "Army kills terrorist kingpin in Niger",
+          "outlet": "The Punch",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T07:23:31Z",
+          "link": "https://punchng.com/army-kills-terrorist-kingpin-in-niger/",
+          "citation": "(U) Gilbert Ekugbe. \"Army kills terrorist kingpin in Niger.\" The Punch, December 9, 2026. https://punchng.com/army-kills-terrorist-kingpin-in-niger/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
+        {
           "author": "Brittany Miller",
           "title": "US disrupts lethal narco-terror pipeline from China to violent Mexican cartels in historic meth chemical bust",
           "outlet": "Fox News",
@@ -1720,54 +1912,6 @@
           "citation": "(U) Last Updated: 17 minutes ago. \"Father of Vancouver teen who died by suicide speaks out following arrest of alleged online extremist in U.S..\" CBC News, December 7, 2026. https://www.cbc.ca/news/canada/british-columbia/father-of-penelope-sokolowski-vancouver-on-culprit-s-arrest-9.7450540. Accessed December 10, 2026.",
           "ci_match_patterns": [
             "\\bextremist(s| group)?\\b"
-          ]
-        },
-        {
-          "author": "RealClearWire",
-          "title": "Iran’s dirty bomb plot in D.C.: Alarm in Washington",
-          "outlet": "Wnd.com",
-          "published": "December 6, 2026",
-          "publishedAt": "2026-12-06T00:53:55Z",
-          "link": "https://www.wnd.com/2026/12/irans-dirty-bomb-plot-d-c-alarm-washington/",
-          "citation": "(U) RealClearWire. \"Iran’s dirty bomb plot in D.C.: Alarm in Washington.\" Wnd.com, December 6, 2026. https://www.wnd.com/2026/12/irans-dirty-bomb-plot-d-c-alarm-washington/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bdirty bomb\\b"
-          ]
-        },
-        {
-          "author": "Al Jazeera English Staff",
-          "title": "Full stop saves Palestine Action protester from ‘terrorism’ arrest",
-          "outlet": "Al Jazeera English",
-          "published": "December 5, 2026",
-          "publishedAt": "2026-12-05T23:47:47Z",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest",
-          "citation": "(U) Al Jazeera English Staff. \"Full stop saves Palestine Action protester from ‘terrorism’ arrest.\" Al Jazeera English, December 5, 2026. https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bterroris(m|t|ts)\\b"
-          ]
-        },
-        {
-          "author": "Jewish News Syndicate",
-          "title": "Hezbollah chief says riots will continue indefinitely as terrorist group battles with Lebanese government",
-          "outlet": "New York Post",
-          "published": "December 5, 2026",
-          "publishedAt": "2026-12-05T22:31:26Z",
-          "link": "https://nypost.com/2026/12/05/world-news/hezbollah-chief-says-riots-will-continue-indefinitely-as-terrorist-group-battles-with-lebanese-government/",
-          "citation": "(U) Jewish News Syndicate. \"Hezbollah chief says riots will continue indefinitely as terrorist group battles with Lebanese government.\" New York Post, December 5, 2026. https://nypost.com/2026/12/05/world-news/hezbollah-chief-says-riots-will-continue-indefinitely-as-terrorist-group-battles-with-lebanese-government/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bterroris(m|t|ts)\\b"
-          ]
-        },
-        {
-          "author": "Bob Price",
-          "title": "Florida Man, 13 Others Indicted in Texas for Supporting Mexican Terrorist Cartels",
-          "outlet": "Breitbart News",
-          "published": "December 5, 2026",
-          "publishedAt": "2026-12-05T13:59:04Z",
-          "link": "https://www.breitbart.com/border/2026/12/05/florida-man-13-others-indicted-in-texas-for-supporting-mexican-terrorist-cartels/",
-          "citation": "(U) Bob Price. \"Florida Man, 13 Others Indicted in Texas for Supporting Mexican Terrorist Cartels.\" Breitbart News, December 5, 2026. https://www.breitbart.com/border/2026/12/05/florida-man-13-others-indicted-in-texas-for-supporting-mexican-terrorist-cartels/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bterroris(m|t|ts)\\b"
           ]
         }
       ]
@@ -2036,9 +2180,34 @@
     },
     {
       "query": "(pipeline OR refinery OR LNG OR tanker OR \"oil port\") AND (attack OR strike OR sabotage OR drone OR missile)",
-      "count": 5,
+      "count": 7,
       "error": null,
       "articles": [
+        {
+          "author": "Christian K. Caruzo",
+          "title": "Iran-Backed Houthi Terrorists Hit Saudi Arabia's Kingdom Tower in Riyadh, Injuring 13",
+          "outlet": "Breitbart News",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T10:15:28Z",
+          "link": "https://www.breitbart.com/europe/2026/12/09/houthis-hit-saudi-arabias-kingdom-tower-in-riyadh-injuring-13/",
+          "citation": "(U) Christian K. Caruzo. \"Iran-Backed Houthi Terrorists Hit Saudi Arabia's Kingdom Tower in Riyadh, Injuring 13.\" Breitbart News, December 9, 2026. https://www.breitbart.com/europe/2026/12/09/houthis-hit-saudi-arabias-kingdom-tower-in-riyadh-injuring-13/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b",
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Anniek Bao",
+          "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+          "outlet": "CNBC",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T06:24:15Z",
+          "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+          "citation": "(U) Anniek Bao. \"Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions.\" CNBC, December 9, 2026. https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
         {
           "author": "Joshua Klein",
           "title": "Bessent: Trump Has Brought Iran ‘to the Brink and the IRGC to a Panic’ — Warns Next 100 Days Will Be a ‘Reckoning’",
@@ -2103,9 +2272,430 @@
     },
     {
       "query": "(ISIS OR \"Islamic State\" OR \"al-Qaeda\" OR \"al-Shabaab\" OR Houthi OR Houthis) AND (attack OR plot OR claimed OR drone OR missile)",
-      "count": 21,
+      "count": 42,
       "error": null,
       "articles": [
+        {
+          "author": "ET Online",
+          "title": "Iran-backed Houthis strike Saudi skyscraper; 13 injured",
+          "outlet": "Economictimes.com",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T15:23:29Z",
+          "link": "https://m.economictimes.com/news/international/world-news/iran-backed-houthis-strike-saudi-skyscraper-13-injured/articleshow/136597771.cms",
+          "citation": "(U) ET Online. \"Iran-backed Houthis strike Saudi skyscraper; 13 injured.\" Economictimes.com, December 9, 2026. https://m.economictimes.com/news/international/world-news/iran-backed-houthis-strike-saudi-skyscraper-13-injured/articleshow/136597771.cms. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Callum Sutherland, Olivia-Anne Cleary",
+          "title": "Houthis Strike Skyscraper in Riyadh Injuring at Least 13, Say Saudi Officials",
+          "outlet": "Time",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T14:08:47Z",
+          "link": "https://time.com/article/2026/12/09/houthis-strike-skyscraper-in-riyadh-injuring-at-least-13-say-saudi-officials/",
+          "citation": "(U) Callum Sutherland, Olivia-Anne Cleary. \"Houthis Strike Skyscraper in Riyadh Injuring at Least 13, Say Saudi Officials.\" Time, December 9, 2026. https://time.com/article/2026/12/09/houthis-strike-skyscraper-in-riyadh-injuring-at-least-13-say-saudi-officials/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "BBC News Staff",
+          "title": "Watch: Riyadh skyscraper hit by Houthi projectile",
+          "outlet": "BBC News",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T13:07:27Z",
+          "link": "https://www.bbc.co.uk/news/videos/cklyeppjgjzlo",
+          "citation": "(U) BBC News Staff. \"Watch: Riyadh skyscraper hit by Houthi projectile.\" BBC News, December 9, 2026. https://www.bbc.co.uk/news/videos/cklyeppjgjzlo. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "TODAY",
+          "title": "Houthi Attack on Saudi Arabia Skyscraper Leaves at Least 13 Hurt",
+          "outlet": "TODAY",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T12:27:17Z",
+          "link": "https://www.today.com/video/houthi-attack-on-saudi-arabia-skyscraper-leaves-at-least-13-hurt-274933317894",
+          "citation": "(U) TODAY. \"Houthi Attack on Saudi Arabia Skyscraper Leaves at Least 13 Hurt.\" TODAY, December 9, 2026. https://www.today.com/video/houthi-attack-on-saudi-arabia-skyscraper-leaves-at-least-13-hurt-274933317894. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Jenn Gidman with Newser.AI",
+          "title": "Houthi Missile Strike Hits Riyadh Skyscraper, Injures 13",
+          "outlet": "Newser",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T11:33:45Z",
+          "link": "https://www.newser.com/story/401341/houthi-missile-strike-hits-riyadh-skyscraper-injures-13.html",
+          "citation": "(U) Jenn Gidman with Newser.AI. \"Houthi Missile Strike Hits Riyadh Skyscraper, Injures 13.\" Newser, December 9, 2026. https://www.newser.com/story/401341/houthi-missile-strike-hits-riyadh-skyscraper-injures-13.html. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Newsroom",
+          "title": "At least 13 injured in Houthi strike on Riyadh’s Kingdom Center – Repair work to begin (videos)",
+          "outlet": "Protothema.gr",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T11:16:00Z",
+          "link": "https://en.protothema.gr/2026/12/09/at-least-13-injured-in-houthi-strike-on-riyadhs-kingdom-center-repair-work-to-begin-videos/",
+          "citation": "(U) Newsroom. \"At least 13 injured in Houthi strike on Riyadh’s Kingdom Center – Repair work to begin (videos).\" Protothema.gr, December 9, 2026. https://en.protothema.gr/2026/12/09/at-least-13-injured-in-houthi-strike-on-riyadhs-kingdom-center-repair-work-to-begin-videos/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Amy Peacock",
+          "title": "Kingdom Tower in Riyadh damaged by Houthi strike",
+          "outlet": "Dezeen",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T10:45:00Z",
+          "link": "https://www.dezeen.com/2026/12/09/kingdom-tower-riyadh-houthi-strike/",
+          "citation": "(U) Amy Peacock. \"Kingdom Tower in Riyadh damaged by Houthi strike.\" Dezeen, December 9, 2026. https://www.dezeen.com/2026/12/09/kingdom-tower-riyadh-houthi-strike/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Al Jazeera English Staff",
+          "title": "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
+          "outlet": "Al Jazeera English",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T10:33:41Z",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack",
+          "citation": "(U) Al Jazeera English Staff. \"Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack.\" Al Jazeera English, December 9, 2026. https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Christian K. Caruzo",
+          "title": "Iran-Backed Houthi Terrorists Hit Saudi Arabia's Kingdom Tower in Riyadh, Injuring 13",
+          "outlet": "Breitbart News",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T10:15:28Z",
+          "link": "https://www.breitbart.com/europe/2026/12/09/houthis-hit-saudi-arabias-kingdom-tower-in-riyadh-injuring-13/",
+          "citation": "(U) Christian K. Caruzo. \"Iran-Backed Houthi Terrorists Hit Saudi Arabia's Kingdom Tower in Riyadh, Injuring 13.\" Breitbart News, December 9, 2026. https://www.breitbart.com/europe/2026/12/09/houthis-hit-saudi-arabias-kingdom-tower-in-riyadh-injuring-13/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b",
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Will Hallowell",
+          "title": "Iran-backed Houthis strike landmark Saudi Arabian skyscraper with drone, with multiple injured including six foreign nationals",
+          "outlet": "Dailymail.com",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T09:48:13Z",
+          "link": "https://www.dailymail.com/news/article-16356095/Houthis-strike-Saudi-Arabian-skyscraper-drone.html",
+          "citation": "(U) Will Hallowell. \"Iran-backed Houthis strike landmark Saudi Arabian skyscraper with drone, with multiple injured including six foreign nationals.\" Dailymail.com, December 9, 2026. https://www.dailymail.com/news/article-16356095/Houthis-strike-Saudi-Arabian-skyscraper-drone.html. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "AP",
+          "title": "Iran-Backed Houthi Rebels Strike Skyscraper In Saudi Capital, Second Hit In Less Than A Week",
+          "outlet": "HuffPost",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T09:44:38Z",
+          "link": "https://www.huffpost.com/entry/houthis-strike-skyscraper-riyadh_n_6b19200ce4b0d91340aebf58",
+          "citation": "(U) AP. \"Iran-Backed Houthi Rebels Strike Skyscraper In Saudi Capital, Second Hit In Less Than A Week.\" HuffPost, December 9, 2026. https://www.huffpost.com/entry/houthis-strike-skyscraper-riyadh_n_6b19200ce4b0d91340aebf58. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "CBC News Staff",
+          "title": "Iran-backed Houthi rebels strike landmark skyscraper in Saudi capital, injuring 13",
+          "outlet": "CBC News",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T09:36:59Z",
+          "link": "https://www.cbc.ca/news/world/houthi-attack-kingdom-tower-saudi-ariabia-9.7453773",
+          "citation": "(U) CBC News Staff. \"Iran-backed Houthi rebels strike landmark skyscraper in Saudi capital, injuring 13.\" CBC News, December 9, 2026. https://www.cbc.ca/news/world/houthi-attack-kingdom-tower-saudi-ariabia-9.7453773. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Subhadra Srivastava",
+          "title": "Indian among 13 injured as Houthi strike hits Riyadh’s iconic Kingdom Tower",
+          "outlet": "The Times of India",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T08:56:33Z",
+          "link": "https://timesofindia.indiatimes.com/world/middle-east/indian-among-13-injured-as-houthi-strike-hits-riyadhs-iconic-kingdom-tower/articleshow/136585734.cms",
+          "citation": "(U) Subhadra Srivastava. \"Indian among 13 injured as Houthi strike hits Riyadh’s iconic Kingdom Tower.\" The Times of India, December 9, 2026. https://timesofindia.indiatimes.com/world/middle-east/indian-among-13-injured-as-houthi-strike-hits-riyadhs-iconic-kingdom-tower/articleshow/136585734.cms. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Google News Staff",
+          "title": "Indian among 13 injured as Houthi strike hits Riyadh’s iconic Kingdom Tower - The Times of India",
+          "outlet": "Google News",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T08:56:00Z",
+          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ3hiSmFJcjBGcldhNEtaNnhBQWZZQkZuYlFRT3h2azBuYkVsM3FjRlJHU25xandpamdkTmM1QlppN1hzck9iQlJoOS1zOHZMNGFDeTF0aUcwcm5nUmV3VnNuMy1heU9GSkVFOE5NQXRFaUpoa0t6eC0zMFZjdmY3cHc2M3RGakJPbTFLVlVORmFUOFpOU2h5eVduRGx6U0ZYVTdiN2NzUmNRV1l6bUJmZUNpUWttZ0JuU3hSbnV5YzlMV21waDA0eTlOQ3NROWt4WjdmNS01MjNxMjg2MjBFR1dqR0FyclRsdXfSAe8BQVVfeXFMT1cwLXhURWVxQUhjMHN0bFBUdEVCdmN1dHVPeTZVNVl3cEp5NjhGcTV6cVdnc1lyX3R6UjNlNEo1c0xVNzd4MzFQZFRpRUxGS3ZWcVhLNGFaV25wTG9uMUxPUUdtb0cxTm9pUWtTZllmV2VIclpaVGc2SGJRWEVSSXFrVk1yZkhwOVBud19vQ2xUX3NKX1NUaThqMHRVUVpiNy0zdDloVlA4emozUkJNNk5UdDJyWlBOZm5icXZRcEJHVFFsMDhRcnhiQk14NW9NRXdDZnNBTGFmNWJpUXJZdHZSZURGR3hJMXVSRFlTRFE?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBQhlXVjFXTSHJeOul0qsQy5j6cIFTY_",
+          "citation": "(U) Google News Staff. \"Indian among 13 injured as Houthi strike hits Riyadh’s iconic Kingdom Tower - The Times of India.\" Google News, December 9, 2026. https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ3hiSmFJcjBGcldhNEtaNnhBQWZZQkZuYlFRT3h2azBuYkVsM3FjRlJHU25xandpamdkTmM1QlppN1hzck9iQlJoOS1zOHZMNGFDeTF0aUcwcm5nUmV3VnNuMy1heU9GSkVFOE5NQXRFaUpoa0t6eC0zMFZjdmY3cHc2M3RGakJPbTFLVlVORmFUOFpOU2h5eVduRGx6U0ZYVTdiN2NzUmNRV1l6bUJmZUNpUWttZ0JuU3hSbnV5YzlMV21waDA0eTlOQ3NROWt4WjdmNS01MjNxMjg2MjBFR1dqR0FyclRsdXfSAe8BQVVfeXFMT1cwLXhURWVxQUhjMHN0bFBUdEVCdmN1dHVPeTZVNVl3cEp5NjhGcTV6cVdnc1lyX3R6UjNlNEo1c0xVNzd4MzFQZFRpRUxGS3ZWcVhLNGFaV25wTG9uMUxPUUdtb0cxTm9pUWtTZllmV2VIclpaVGc2SGJRWEVSSXFrVk1yZkhwOVBud19vQ2xUX3NKX1NUaThqMHRVUVpiNy0zdDloVlA4emozUkJNNk5UdDJyWlBOZm5icXZRcEJHVFFsMDhRcnhiQk14NW9NRXdDZnNBTGFmNWJpUXJZdHZSZURGR3hJMXVSRFlTRFE?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBQhlXVjFXTSHJeOul0qsQy5j6cIFTY_. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "RTÉ News",
+          "title": "Houthis strike Saudi landmark Kingdom Tower after warning",
+          "outlet": "RTE",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T07:56:02Z",
+          "link": "https://www.rte.ie/news/2026/1209/1602246-yemen-saudi-arabia/",
+          "citation": "(U) RTÉ News. \"Houthis strike Saudi landmark Kingdom Tower after warning.\" RTE, December 9, 2026. https://www.rte.ie/news/2026/1209/1602246-yemen-saudi-arabia/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "AFP",
+          "title": "Houthis strike landmark Kingdom Tower in Saudi Arabia, injuring 13 people",
+          "outlet": "TheJournal.ie",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T07:25:15Z",
+          "link": "https://www.thejournal.ie/houthis-strike-landmark-kingdom-tower-in-saudi-arabia-riyadh-7252552-Dec2026/",
+          "citation": "(U) AFP. \"Houthis strike landmark Kingdom Tower in Saudi Arabia, injuring 13 people.\" TheJournal.ie, December 9, 2026. https://www.thejournal.ie/houthis-strike-landmark-kingdom-tower-in-saudi-arabia-riyadh-7252552-Dec2026/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Reuters",
+          "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
+          "outlet": "Haaretz",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T07:15:26Z",
+          "link": "https://www.haaretz.com/middle-east-news/2026-12-09/ty-article/saudi-kingdom-tower-damaged-13-injured-in-houthi-attack-on-a-riyadh-landmark/000001a2-5946-d619-adb3-7d5e70ec0000",
+          "citation": "(U) Reuters. \"Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark.\" Haaretz, December 9, 2026. https://www.haaretz.com/middle-east-news/2026-12-09/ty-article/saudi-kingdom-tower-damaged-13-injured-in-houthi-attack-on-a-riyadh-landmark/000001a2-5946-d619-adb3-7d5e70ec0000. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Timour Azhari",
+          "title": "Thirteen injured in Houthi attack on Saudi Kingdom Tower in Riyadh",
+          "outlet": "The Irish Times",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T06:47:23Z",
+          "link": "https://www.irishtimes.com/world/middle-east/2026/12/09/thirteen-injured-in-houthi-attack-on-saudi-kingdom-tower-in-riyadh/",
+          "citation": "(U) Timour Azhari. \"Thirteen injured in Houthi attack on Saudi Kingdom Tower in Riyadh.\" The Irish Times, December 9, 2026. https://www.irishtimes.com/world/middle-east/2026/12/09/thirteen-injured-in-houthi-attack-on-saudi-kingdom-tower-in-riyadh/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Reuters",
+          "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on Riyadh landmark",
+          "outlet": "New York Post",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T06:42:27Z",
+          "link": "https://nypost.com/2026/12/09/world-news/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark/",
+          "citation": "(U) Reuters. \"Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on Riyadh landmark.\" New York Post, December 9, 2026. https://nypost.com/2026/12/09/world-news/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Hurriyet Daily News Staff",
+          "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week",
+          "outlet": "Hurriyet Daily News",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T06:35:00Z",
+          "link": "https://www.hurriyetdailynews.com/iran-backed-houthi-rebels-strike-skyscraper-in-saudi-capital-second-hit-in-less-than-a-week-230324",
+          "citation": "(U) Hurriyet Daily News Staff. \"Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week.\" Hurriyet Daily News, December 9, 2026. https://www.hurriyetdailynews.com/iran-backed-houthi-rebels-strike-skyscraper-in-saudi-capital-second-hit-in-less-than-a-week-230324. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Velica Andreea",
+          "title": "Arabia Saudită. Kingdom Tower, un zgârie-nor renumit din Riad, a fost avariat miercuri dimineața, în timpul unui atac atribuit grupării Houthi. Cel puțin 13 persoane au fost rănite. Este a treia clădire din centrul capitalei saudite lovită în mai puțin de o săptămână.",
+          "outlet": "Biziday.ro",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T06:26:21Z",
+          "link": "https://www.biziday.ro/378559-2/",
+          "citation": "(U) Velica Andreea. \"Arabia Saudită. Kingdom Tower, un zgârie-nor renumit din Riad, a fost avariat miercuri dimineața, în timpul unui atac atribuit grupării Houthi. Cel puțin 13 persoane au fost rănite. Este a treia clădire din centrul capitalei saudite lovită în mai puțin de o săptămână..\" Biziday.ro, December 9, 2026. https://www.biziday.ro/378559-2/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Anniek Bao",
+          "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+          "outlet": "CNBC",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T06:24:15Z",
+          "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+          "citation": "(U) Anniek Bao. \"Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions.\" CNBC, December 9, 2026. https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "ET Online",
+          "title": "Houthi threat in Riyadh: Iconic Kingdom Centre tower in Saudi capital damaged in suspected attack",
+          "outlet": "The Times of India",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T04:41:01Z",
+          "link": "https://economictimes.indiatimes.com/news/international/world-news/houthi-threat-in-riyadh-iconic-kingdom-centre-tower-in-saudi-capital-damaged-in-suspected-attack/videoshow/136580216.cms",
+          "citation": "(U) ET Online. \"Houthi threat in Riyadh: Iconic Kingdom Centre tower in Saudi capital damaged in suspected attack.\" The Times of India, December 9, 2026. https://economictimes.indiatimes.com/news/international/world-news/houthi-threat-in-riyadh-iconic-kingdom-centre-tower-in-saudi-capital-damaged-in-suspected-attack/videoshow/136580216.cms. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Dharvi Vaid Dhulia",
+          "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+          "outlet": "DW (English)",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T04:21:00Z",
+          "link": "https://www.dw.com/en/houthis-hit-saudi-arabias-iconic-kingdom-tower-13-injuries-reported/a-80174459",
+          "citation": "(U) Dharvi Vaid Dhulia. \"Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported.\" DW (English), December 9, 2026. https://www.dw.com/en/houthis-hit-saudi-arabias-iconic-kingdom-tower-13-injuries-reported/a-80174459. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "CBS News Staff",
+          "title": "Houthi attack on Riyadh's Kingdom Tower wounds 13",
+          "outlet": "CBS News",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T02:59:00Z",
+          "link": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
+          "citation": "(U) CBS News Staff. \"Houthi attack on Riyadh's Kingdom Tower wounds 13.\" CBS News, December 9, 2026. https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Reuters",
+          "title": "Houthi attack targets Riyadh’s Kingdom Tower, 13 injured",
+          "outlet": "Free Malaysia Today",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T02:58:00Z",
+          "link": "https://www.freemalaysiatoday.com/category/world/2026/12/09/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark",
+          "citation": "(U) Reuters. \"Houthi attack targets Riyadh’s Kingdom Tower, 13 injured.\" Free Malaysia Today, December 9, 2026. https://www.freemalaysiatoday.com/category/world/2026/12/09/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Helen Davidson",
+          "title": "Houthi strike on Riyadh skyscraper injures at least 13, Saudi officials say",
+          "outlet": "BBC News",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T02:56:05Z",
+          "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
+          "citation": "(U) Helen Davidson. \"Houthi strike on Riyadh skyscraper injures at least 13, Saudi officials say.\" BBC News, December 9, 2026. https://www.bbc.co.uk/news/articles/cr782q4gv2glo. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "CNA Staff",
+          "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
+          "outlet": "CNA",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T02:52:19Z",
+          "link": "https://www.channelnewsasia.com/world/saudi-kingdom-tower-houthi-attack-riyadh-6642056",
+          "citation": "(U) CNA Staff. \"Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark.\" CNA, December 9, 2026. https://www.channelnewsasia.com/world/saudi-kingdom-tower-houthi-attack-riyadh-6642056. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "AFP",
+          "title": "Houthi attack on landmark Saudi skyscraper leaves 13 people injured",
+          "outlet": "Yahoo Entertainment",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T02:24:49Z",
+          "link": "https://www.yahoo.com/news/world/articles/houthis-hit-saudi-landmark-warning-014651416.html",
+          "citation": "(U) AFP. \"Houthi attack on landmark Saudi skyscraper leaves 13 people injured.\" Yahoo Entertainment, December 9, 2026. https://www.yahoo.com/news/world/articles/houthis-hit-saudi-landmark-warning-014651416.html. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Emma Bussey",
+          "title": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
+          "outlet": "Fox News",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T02:22:21Z",
+          "link": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation",
+          "citation": "(U) Emma Bussey. \"Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation.\" Fox News, December 9, 2026. https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Al Jazeera Staff",
+          "title": "Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site",
+          "outlet": "Al Jazeera English",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T02:02:32Z",
+          "link": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+          "citation": "(U) Al Jazeera Staff. \"Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site.\" Al Jazeera English, December 9, 2026. https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "AFP",
+          "title": "Houthis hit Saudi landmark after warning",
+          "outlet": "Economictimes.com",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T01:50:51Z",
+          "link": "https://m.economictimes.com/news/defence/houthis-hit-saudi-landmark-after-warning/articleshow/136577398.cms",
+          "citation": "(U) AFP. \"Houthis hit Saudi landmark after warning.\" Economictimes.com, December 9, 2026. https://m.economictimes.com/news/defence/houthis-hit-saudi-landmark-after-warning/articleshow/136577398.cms. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Helen Regan, Eyad Kourdi",
+          "title": "Saudi Arabia’s iconic Kingdom Tower damaged in suspected Houthi attack | CNN",
+          "outlet": "CNN",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T01:16:56Z",
+          "link": "https://www.cnn.com/2026/12/08/middleeast/saudi-arabia-kingdom-tower-houthi-attack-intl-hnk",
+          "citation": "(U) Helen Regan, Eyad Kourdi. \"Saudi Arabia’s iconic Kingdom Tower damaged in suspected Houthi attack | CNN.\" CNN, December 9, 2026. https://www.cnn.com/2026/12/08/middleeast/saudi-arabia-kingdom-tower-houthi-attack-intl-hnk. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Al Jazeera English Staff",
+          "title": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
+          "outlet": "Al Jazeera English",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T01:16:30Z",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles",
+          "citation": "(U) Al Jazeera English Staff. \"Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles.\" Al Jazeera English, December 9, 2026. https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Elad Benari",
+          "title": "Houthis strike Riyadh's iconic Kingdom Centre Tower as attacks on Saudi Arabia escalate",
+          "outlet": "Israelnationalnews.com",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T01:07:22Z",
+          "link": "https://www.israelnationalnews.com/news/438191",
+          "citation": "(U) Elad Benari. \"Houthis strike Riyadh's iconic Kingdom Centre Tower as attacks on Saudi Arabia escalate.\" Israelnationalnews.com, December 9, 2026. https://www.israelnationalnews.com/news/438191. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
         {
           "author": "Subhadra Srivastava",
           "title": "Riyadh’s iconic Kingdom Tower hit hours after Houthi threat; Indian embassy sounds alert",
@@ -2114,18 +2704,6 @@
           "publishedAt": "2026-12-09T00:41:18Z",
           "link": "https://timesofindia.indiatimes.com/world/middle-east/riyadhs-iconic-kingdom-tower-hit-hours-after-houthi-threat-indian-embassy-sounds-alert/articleshow/136576733.cms",
           "citation": "(U) Subhadra Srivastava. \"Riyadh’s iconic Kingdom Tower hit hours after Houthi threat; Indian embassy sounds alert.\" The Times of India, December 9, 2026. https://timesofindia.indiatimes.com/world/middle-east/riyadhs-iconic-kingdom-tower-hit-hours-after-houthi-threat-indian-embassy-sounds-alert/articleshow/136576733.cms. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Google News Staff",
-          "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
-          "outlet": "Google News",
-          "published": "December 9, 2026",
-          "publishedAt": "2026-12-09T00:41:01Z",
-          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBlABcwvIEtcMRmjFL6-WrjoyNY297kLdrOrBJvXjzvBaDMOyGpA1BpuGS0Da9P1jtpSDQVgCx7GwIPl6TDRoSYKF0-xxq_",
-          "citation": "(U) Google News Staff. \"Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters.\" Google News, December 9, 2026. https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBlABcwvIEtcMRmjFL6-WrjoyNY297kLdrOrBJvXjzvBaDMOyGpA1BpuGS0Da9P1jtpSDQVgCx7GwIPl6TDRoSYKF0-xxq_. Accessed December 10, 2026.",
           "ci_match_patterns": [
             "\\bhouthi(s)?\\b"
           ]
@@ -2201,162 +2779,6 @@
           "ci_match_patterns": [
             "\\bterroris(m|t|ts)\\b"
           ]
-        },
-        {
-          "author": "Kai Greet",
-          "title": "Royal Air Force Typhoon Shot Down a Houthi Drone Approaching HMS Prince of Wales",
-          "outlet": "Theaviationist.com",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T23:27:15Z",
-          "link": "https://theaviationist.com/2026/12/08/raf-typhoon-downs-houthi-drone/",
-          "citation": "(U) Kai Greet. \"Royal Air Force Typhoon Shot Down a Houthi Drone Approaching HMS Prince of Wales.\" Theaviationist.com, December 7, 2026. https://theaviationist.com/2026/12/08/raf-typhoon-downs-houthi-drone/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Oliver JJ Lane",
-          "title": "Royal Air Force Shot Down 'Houthi Attack Drone' Heading for Flagship Aircraft Carrier",
-          "outlet": "Breitbart News",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T18:28:31Z",
-          "link": "https://www.breitbart.com/europe/2026/12/07/uk-shot-down-houthi-attack-drone-heading-for-flagship-aircraft-carrier/",
-          "citation": "(U) Oliver JJ Lane. \"Royal Air Force Shot Down 'Houthi Attack Drone' Heading for Flagship Aircraft Carrier.\" Breitbart News, December 7, 2026. https://www.breitbart.com/europe/2026/12/07/uk-shot-down-houthi-attack-drone-heading-for-flagship-aircraft-carrier/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "John Johnson",
-          "title": "Houthis Attack Famed Saudi Skyscraper",
-          "outlet": "Newser",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T18:19:00Z",
-          "link": "https://www.newser.com/story/401230/houthis-attack-famed-saudi-skyscraper.html",
-          "citation": "(U) John Johnson. \"Houthis Attack Famed Saudi Skyscraper.\" Newser, December 7, 2026. https://www.newser.com/story/401230/houthis-attack-famed-saudi-skyscraper.html. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "feedfeeder",
-          "title": "Houthis strike skyscraper in central Riyadh with drone after threatening attack - The Times of Israel",
-          "outlet": "Slashdot.org",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T09:52:59Z",
-          "link": "https://slashdot.org/firehose.pl?op=view&id=186991237",
-          "citation": "(U) feedfeeder. \"Houthis strike skyscraper in central Riyadh with drone after threatening attack - The Times of Israel.\" Slashdot.org, December 7, 2026. https://slashdot.org/firehose.pl?op=view&id=186991237. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "The Irish Times Staff",
-          "title": "Houthis strike landmark skyscraper in Saudi Arabia’s capital",
-          "outlet": "The Irish Times",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T07:40:40Z",
-          "link": "https://www.irishtimes.com/world/middle-east/2026/12/07/houthis-strike-landmark-skyscraper-in-saudi-arabias-capital/",
-          "citation": "(U) The Irish Times Staff. \"Houthis strike landmark skyscraper in Saudi Arabia’s capital.\" The Irish Times, December 7, 2026. https://www.irishtimes.com/world/middle-east/2026/12/07/houthis-strike-landmark-skyscraper-in-saudi-arabias-capital/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "AFP",
-          "title": "Houthis strike Saudi skyscraper, Red Sea power plant",
-          "outlet": "Free Malaysia Today",
-          "published": "December 6, 2026",
-          "publishedAt": "2026-12-06T23:50:00Z",
-          "link": "https://www.freemalaysiatoday.com/category/world/2026/12/07/houthis-strike-saudi-skyscraper-red-sea-power-plant",
-          "citation": "(U) AFP. \"Houthis strike Saudi skyscraper, Red Sea power plant.\" Free Malaysia Today, December 6, 2026. https://www.freemalaysiatoday.com/category/world/2026/12/07/houthis-strike-saudi-skyscraper-red-sea-power-plant. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Al Jazeera Staff",
-          "title": "Houthi drone strikes iconic Riyadh tower",
-          "outlet": "Al Jazeera English",
-          "published": "December 6, 2026",
-          "publishedAt": "2026-12-06T20:24:16Z",
-          "link": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
-          "citation": "(U) Al Jazeera Staff. \"Houthi drone strikes iconic Riyadh tower.\" Al Jazeera English, December 6, 2026. https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "RT",
-          "title": "Houthi drone hits landmark Saudi skyscraper (VIDEO)",
-          "outlet": "Rt-english.com",
-          "published": "December 6, 2026",
-          "publishedAt": "2026-12-06T19:57:55Z",
-          "link": "https://rt-english.com/news/649755-houthi-drone-hits-saudi-skyscraper/",
-          "citation": "(U) RT. \"Houthi drone hits landmark Saudi skyscraper (VIDEO).\" Rt-english.com, December 6, 2026. https://rt-english.com/news/649755-houthi-drone-hits-saudi-skyscraper/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Elizabeth Weibel",
-          "title": "Trump Remembers Navy Servicemembers Killed in 2019 Pensacola Naval Air Station Shooting: 'American Spirit Does Not Bend to Terrorist Thugs'",
-          "outlet": "Breitbart News",
-          "published": "December 6, 2026",
-          "publishedAt": "2026-12-06T19:38:37Z",
-          "link": "https://www.breitbart.com/politics/2026/12/06/trump-remembers-navy-servicemembers-killed-in-2019-pensacola-naval-air-station-shooting-american-spirit-does-not-bend-to-terrorist-thugs/",
-          "citation": "(U) Elizabeth Weibel. \"Trump Remembers Navy Servicemembers Killed in 2019 Pensacola Naval Air Station Shooting: 'American Spirit Does Not Bend to Terrorist Thugs'.\" Breitbart News, December 6, 2026. https://www.breitbart.com/politics/2026/12/06/trump-remembers-navy-servicemembers-killed-in-2019-pensacola-naval-air-station-shooting-american-spirit-does-not-bend-to-terrorist-thugs/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bterroris(m|t|ts)\\b"
-          ]
-        },
-        {
-          "author": "CNA Staff",
-          "title": "Houthis strike skyscraper in centre of Saudi capital",
-          "outlet": "CNA",
-          "published": "December 6, 2026",
-          "publishedAt": "2026-12-06T18:19:27Z",
-          "link": "https://www.channelnewsasia.com/world/saudi-arabia-houthi-strike-skyscraper-riyadh-6608086",
-          "citation": "(U) CNA Staff. \"Houthis strike skyscraper in centre of Saudi capital.\" CNA, December 6, 2026. https://www.channelnewsasia.com/world/saudi-arabia-houthi-strike-skyscraper-riyadh-6608086. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "The Associated Press",
-          "title": "A skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels",
-          "outlet": "Haaretz",
-          "published": "December 6, 2026",
-          "publishedAt": "2026-12-06T17:47:51Z",
-          "link": "https://www.haaretz.com/middle-east-news/2026-12-06/ty-article/houthis-hit-riyadh-skyscraper-a-day-after-threatening-to-strike-it/000001a2-4c17-dee8-a5be-ecbf33430000",
-          "citation": "(U) The Associated Press. \"A skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels.\" Haaretz, December 6, 2026. https://www.haaretz.com/middle-east-news/2026-12-06/ty-article/houthis-hit-riyadh-skyscraper-a-day-after-threatening-to-strike-it/000001a2-4c17-dee8-a5be-ecbf33430000. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "The Associated Press",
-          "title": "A skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels",
-          "outlet": "Haaretz",
-          "published": "December 6, 2026",
-          "publishedAt": "2026-12-06T17:47:51Z",
-          "link": "https://www.haaretz.com/middle-east-news/2026-12-06/ty-article/houthis-hit-skyscraper-in-saudi-capital-a-day-after-threatening-to-strike-it/000001a2-4c17-dee8-a5be-ecbf33430000",
-          "citation": "(U) The Associated Press. \"A skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels.\" Haaretz, December 6, 2026. https://www.haaretz.com/middle-east-news/2026-12-06/ty-article/houthis-hit-skyscraper-in-saudi-capital-a-day-after-threatening-to-strike-it/000001a2-4c17-dee8-a5be-ecbf33430000. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Israelnationalnews.com Staff",
-          "title": "Houthis claim attack on landmark Saudi skyscraper amid escalating hostilities",
-          "outlet": "Israelnationalnews.com",
-          "published": "December 6, 2026",
-          "publishedAt": "2026-12-06T17:26:01Z",
-          "link": "https://www.israelnationalnews.com/news/437989",
-          "citation": "(U) Israelnationalnews.com Staff. \"Houthis claim attack on landmark Saudi skyscraper amid escalating hostilities.\" Israelnationalnews.com, December 6, 2026. https://www.israelnationalnews.com/news/437989. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
         }
       ]
     },
@@ -2393,9 +2815,45 @@
     },
     {
       "query": "\"Critical infrastructure\" AND (attack OR sabotage OR incident OR outage OR hack) NOT contract NOT loan",
-      "count": 10,
+      "count": 12,
       "error": null,
       "articles": [
+        {
+          "author": "Rajeev Singh",
+          "title": "Iran 'highly likely' behind global cyberattack that disrupted UK industrial firm",
+          "outlet": "The Times of India",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T09:48:19Z",
+          "link": "https://timesofindia.indiatimes.com/world/europe/iran-highly-likely-behind-global-cyberattack-that-disrupted-uk-industrial-firm/articleshow/136587827.cms",
+          "citation": "(U) Rajeev Singh. \"Iran 'highly likely' behind global cyberattack that disrupted UK industrial firm.\" The Times of India, December 9, 2026. https://timesofindia.indiatimes.com/world/europe/iran-highly-likely-behind-global-cyberattack-that-disrupted-uk-industrial-firm/articleshow/136587827.cms. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Aidan Radnedge",
+          "title": "Minister reveals Iranian cyber attack disrupted major firm - as hackers to be handed 'cyber Asbos' and threatened with 'digital prison'",
+          "outlet": "Dailymail.com",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T09:38:12Z",
+          "link": "https://www.dailymail.com/news/article-16356131/Hackers-handed-cyber-Asbos-threatened-digital-prison.html",
+          "citation": "(U) Aidan Radnedge. \"Minister reveals Iranian cyber attack disrupted major firm - as hackers to be handed 'cyber Asbos' and threatened with 'digital prison'.\" Dailymail.com, December 9, 2026. https://www.dailymail.com/news/article-16356131/Hackers-handed-cyber-Asbos-threatened-digital-prison.html. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Ashley Burke",
+          "title": "Security officials simulated a catastrophic cyberattack in a bunker. What can Canadians do to prepare?",
+          "outlet": "CBC News",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T09:00:00Z",
+          "link": "https://www.cbc.ca/news/politics/cyber-attack-simulation-diefenbunker-advice-canadian-response-9.7453224",
+          "citation": "(U) Ashley Burke. \"Security officials simulated a catastrophic cyberattack in a bunker. What can Canadians do to prepare?.\" CBC News, December 9, 2026. https://www.cbc.ca/news/politics/cyber-attack-simulation-diefenbunker-advice-canadian-response-9.7453224. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
         {
           "author": "Brian Harrell",
           "title": "AI is changing the rules of cyber warfare, and America’s critical infrastructure is in the crosshairs",
@@ -2501,19 +2959,6 @@
           "link": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
           "citation": "(U) Connor Jones. \"UK tells public services to stop paying the ransomware racket.\" Theregister.com, December 3, 2026. https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266. Accessed December 10, 2026.",
           "ci_match_patterns": [
-            "\\bransomware\\b"
-          ]
-        },
-        {
-          "author": "Zeljka Zorz",
-          "title": "UK to ban ransomware payments for public sector, critical infrastructure orgs",
-          "outlet": "Help Net Security",
-          "published": "December 3, 2026",
-          "publishedAt": "2026-12-03T13:15:06Z",
-          "link": "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/",
-          "citation": "(U) Zeljka Zorz. \"UK to ban ransomware payments for public sector, critical infrastructure orgs.\" Help Net Security, December 3, 2026. https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bcritical infrastructure\\b",
             "\\bransomware\\b"
           ]
         }
@@ -2626,9 +3071,33 @@
     },
     {
       "query": "(Espionage OR \"murder for hire\" OR assassination OR \"finance terrorism\" OR \"material support\") AND (charged OR indictment OR arrested OR plot OR expelled OR diplomat OR \"trade secret\" OR classified)",
-      "count": 11,
+      "count": 10,
       "error": null,
       "articles": [
+        {
+          "author": "Justin Papp",
+          "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+          "outlet": "CNBC",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T14:37:50Z",
+          "link": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
+          "citation": "(U) Justin Papp. \"House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks.\" CNBC, December 9, 2026. https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bespionage\\b"
+          ]
+        },
+        {
+          "author": "Jennifer Swann",
+          "title": "Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard of",
+          "outlet": "Wired",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T11:00:00Z",
+          "link": "https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/",
+          "citation": "(U) Jennifer Swann. \"Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard of.\" Wired, December 9, 2026. https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
         {
           "author": "Mary Chastain",
           "title": "DOJ Targets Alleged NVIDIA Chip Pipeline to China Involving Megaspeed",
@@ -2724,42 +3193,6 @@
           "ci_match_patterns": [
             "\\bterroris(m|t|ts)\\b"
           ]
-        },
-        {
-          "author": "Douglas Charles",
-          "title": "John Travolta’s New Movie Has Him Convinced The Mafia Was Behind The Assassination Of President John F. Kennedy",
-          "outlet": "BroBible",
-          "published": "December 4, 2026",
-          "publishedAt": "2026-12-04T19:49:52Z",
-          "link": "https://brobible.com/culture/article/john-travolta-jfk-assassination-mafia-theory/",
-          "citation": "(U) Douglas Charles. \"John Travolta’s New Movie Has Him Convinced The Mafia Was Behind The Assassination Of President John F. Kennedy.\" BroBible, December 4, 2026. https://brobible.com/culture/article/john-travolta-jfk-assassination-mafia-theory/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bassassination\\b"
-          ]
-        },
-        {
-          "author": "the us sun",
-          "title": "6 MONTHS... | Begged judge for freedom... | Lawyer claimed assassination risk...",
-          "outlet": "The-sun.com",
-          "published": "December 4, 2026",
-          "publishedAt": "2026-12-04T19:00:13Z",
-          "link": "https://www.the-sun.com/news/17399132/john-bolton-faces-jail-us-secrets-classified-information/",
-          "citation": "(U) the us sun. \"6 MONTHS... | Begged judge for freedom... | Lawyer claimed assassination risk....\" The-sun.com, December 4, 2026. https://www.the-sun.com/news/17399132/john-bolton-faces-jail-us-secrets-classified-information/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bassassination\\b"
-          ]
-        },
-        {
-          "author": "Nola Ojomu",
-          "title": "John Travolta claims he’s uncovered ‘truth’ about JFK’s assassination after starring in new conspiracy movie",
-          "outlet": "Page Six",
-          "published": "December 4, 2026",
-          "publishedAt": "2026-12-04T16:06:54Z",
-          "link": "https://pagesix.com/2026/12/04/celebrity-news/john-travolta-uncovers-truth-about-jfks-assassination/",
-          "citation": "(U) Nola Ojomu. \"John Travolta claims he’s uncovered ‘truth’ about JFK’s assassination after starring in new conspiracy movie.\" Page Six, December 4, 2026. https://pagesix.com/2026/12/04/celebrity-news/john-travolta-uncovers-truth-about-jfks-assassination/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bassassination\\b"
-          ]
         }
       ]
     },
@@ -2768,6 +3201,18 @@
       "count": 23,
       "error": null,
       "articles": [
+        {
+          "author": "RT",
+          "title": "Russia foils Ukrainian helicopter hijack plot (VIDEOS)",
+          "outlet": "Rt-english.com",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T08:23:09Z",
+          "link": "https://rt-english.com/news/649849-fsb-foils-ukraine-helicopter-hijack-plot/",
+          "citation": "(U) RT. \"Russia foils Ukrainian helicopter hijack plot (VIDEOS).\" Rt-english.com, December 9, 2026. https://rt-english.com/news/649849-fsb-foils-ukraine-helicopter-hijack-plot/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bfsb\\b"
+          ]
+        },
         {
           "author": "RFE/RL's Ukrainian Service",
           "title": "Over A Quarter Of Russia's Sabotage Recruits In Ukraine Are Minors, Kyiv Says. Here's How It Happens.",
@@ -3038,26 +3483,27 @@
           "ci_match_patterns": [
             "\\brussian plots?\\b"
           ]
-        },
-        {
-          "author": "Jov Onsat",
-          "title": "Equinor Says Cyberattack Stopped",
-          "outlet": "Rigzone",
-          "published": "November 20, 2026",
-          "publishedAt": "2026-11-20T08:58:13Z",
-          "link": "https://www.rigzone.com/news/equinor_says_cyberattack_stopped-20-nov-2026-185131-article/",
-          "citation": "(U) Jov Onsat. \"Equinor Says Cyberattack Stopped.\" Rigzone, November 20, 2026. https://www.rigzone.com/news/equinor_says_cyberattack_stopped-20-nov-2026-185131-article/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
         }
       ]
     },
     {
       "query": "(\"Chinese intelligence\" OR MSS OR \"Ministry of State Security\" OR Guoanbu OR MSSA OR \"United Front\" OR \"PLA intelligence\") AND (charged OR plot OR arrest OR sabotage OR surveillance OR espionage)",
-      "count": 4,
+      "count": 5,
       "error": null,
       "articles": [
+        {
+          "author": "George Anton",
+          "title": "US Charges Chinese CEO in Megaspeed Nvidia Chip Smuggling Plot as Texts About Beautiful Boss Surface in Case",
+          "outlet": "Ibtimes.com.au",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T09:41:11Z",
+          "link": "https://www.ibtimes.com.au/chinese-executive-charged-nvidia-ai-chip-shipments-china-1880137",
+          "citation": "(U) George Anton. \"US Charges Chinese CEO in Megaspeed Nvidia Chip Smuggling Plot as Texts About Beautiful Boss Surface in Case.\" Ibtimes.com.au, December 9, 2026. https://www.ibtimes.com.au/chinese-executive-charged-nvidia-ai-chip-shipments-china-1880137. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\b(charg(e|es|ed)|indictment|arrest(ed|s)?)\\b.*\\b(russian|china|chinese|iran|iranian)\\b.*\\b(plot|plots|assassination|murder)\\b",
+            "\\b(russian|china|chinese|iran|iranian)\\b.*\\b(charg(e|es|ed)|indictment)\\b.*\\b(plot|plots|assassination|murder)\\b"
+          ]
+        },
         {
           "author": "Jenn Gidman with Newser.AI",
           "title": "Australia Charges Local With Spying for Chinese Intelligence",
@@ -3315,6 +3761,42 @@
       "error": null,
       "articles": [
         {
+          "author": "Al Jazeera English Staff",
+          "title": "Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says",
+          "outlet": "Al Jazeera English",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T13:05:41Z",
+          "link": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says",
+          "citation": "(U) Al Jazeera English Staff. \"Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says.\" Al Jazeera English, December 9, 2026. https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "CBC News Staff",
+          "title": "U.K. blames Iran for July cyberattack, charges dual national with spying from inside Foreign Office",
+          "outlet": "CBC News",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T12:45:19Z",
+          "link": "https://www.cbc.ca/news/world/uk-iran-cyberattack-foreign-office-surveillance-9.7453788",
+          "citation": "(U) CBC News Staff. \"U.K. blames Iran for July cyberattack, charges dual national with spying from inside Foreign Office.\" CBC News, December 9, 2026. https://www.cbc.ca/news/world/uk-iran-cyberattack-foreign-office-surveillance-9.7453788. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "RT",
+          "title": "Russia foils Ukrainian helicopter hijack plot (VIDEOS)",
+          "outlet": "Rt-english.com",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T08:23:09Z",
+          "link": "https://rt-english.com/news/649849-fsb-foils-ukraine-helicopter-hijack-plot/",
+          "citation": "(U) RT. \"Russia foils Ukrainian helicopter hijack plot (VIDEOS).\" Rt-english.com, December 9, 2026. https://rt-english.com/news/649849-fsb-foils-ukraine-helicopter-hijack-plot/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bfsb\\b"
+          ]
+        },
+        {
           "author": "Aaron Edwards",
           "title": "Recent arrests suggest far-right terrorism may be on the rise in Northern Ireland",
           "outlet": "The Conversation Africa",
@@ -3493,53 +3975,38 @@
           "ci_match_patterns": [
             "\\bassassination\\b"
           ]
-        },
-        {
-          "author": "Joseph MacKinnon",
-          "title": "MKUltra and CIA lies: House JFK assassination report details deep state cover-up efforts",
-          "outlet": "TheBlaze",
-          "published": "December 1, 2026",
-          "publishedAt": "2026-12-01T19:15:00Z",
-          "link": "https://www.theblaze.com/news/mkultra-and-cia-lies-house-jfk-assassination-report-details-deep-state-coverup-efforts",
-          "citation": "(U) Joseph MacKinnon. \"MKUltra and CIA lies: House JFK assassination report details deep state cover-up efforts.\" TheBlaze, December 1, 2026. https://www.theblaze.com/news/mkultra-and-cia-lies-house-jfk-assassination-report-details-deep-state-coverup-efforts. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bassassination\\b"
-          ]
-        },
-        {
-          "author": "Thibault Krause",
-          "title": "Germany charges 2 over alleged Russian plot to kill drone supplier to Ukraine",
-          "outlet": "POLITICO.eu",
-          "published": "December 1, 2026",
-          "publishedAt": "2026-12-01T16:07:24Z",
-          "link": "https://www.politico.eu/article/germany-charges-2-over-alleged-russian-plot-drone-supplier-ukraine/",
-          "citation": "(U) Thibault Krause. \"Germany charges 2 over alleged Russian plot to kill drone supplier to Ukraine.\" POLITICO.eu, December 1, 2026. https://www.politico.eu/article/germany-charges-2-over-alleged-russian-plot-drone-supplier-ukraine/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\b(charg(e|es|ed)|indictment|arrest(ed|s)?)\\b.*\\b(russian|china|chinese|iran|iranian)\\b.*\\b(plot|plots|assassination|murder)\\b",
-            "\\b(russian|china|chinese|iran|iranian)\\b.*\\b(charg(e|es|ed)|indictment)\\b.*\\b(plot|plots|assassination|murder)\\b",
-            "\\brussian plots?\\b"
-          ]
-        },
-        {
-          "author": "RT",
-          "title": "Ukrainian bomb plots thwarted in Russian security operations (FSB VIDEOS)",
-          "outlet": "Rt-english.com",
-          "published": "December 1, 2026",
-          "publishedAt": "2026-12-01T12:21:45Z",
-          "link": "https://rt-english.com/russia/649548-ukraine-rail-bombing-plots/",
-          "citation": "(U) RT. \"Ukrainian bomb plots thwarted in Russian security operations (FSB VIDEOS).\" Rt-english.com, December 1, 2026. https://rt-english.com/russia/649548-ukraine-rail-bombing-plots/. Accessed December 10, 2026.",
-          "ci_match_patterns": [
-            "\\bbombing\\b",
-            "\\bfsb\\b"
-          ]
         }
       ]
     },
     {
       "query": "\"Supply chain\" AND (compromise OR breach OR poisoned OR \"software supply\")",
-      "count": 6,
+      "count": 8,
       "error": null,
       "articles": [
+        {
+          "author": "AFP",
+          "title": "Australian govt meets with supermarkets after cyberattack",
+          "outlet": "Free Malaysia Today",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T10:52:00Z",
+          "link": "https://www.freemalaysiatoday.com/category/business/2026/12/09/australian-govt-meets-with-supermarkets-after-cyberattack",
+          "citation": "(U) AFP. \"Australian govt meets with supermarkets after cyberattack.\" Free Malaysia Today, December 9, 2026. https://www.freemalaysiatoday.com/category/business/2026/12/09/australian-govt-meets-with-supermarkets-after-cyberattack. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "AFP",
+          "title": "Australia’s biggest grocer closes online shopping for a second day due to cyberattack",
+          "outlet": "TheJournal.ie",
+          "published": "December 9, 2026",
+          "publishedAt": "2026-12-09T07:39:48Z",
+          "link": "https://www.thejournal.ie/australias-biggest-grocer-closes-online-shopping-for-a-second-day-due-to-cyberattack-7252575-Dec2026/",
+          "citation": "(U) AFP. \"Australia’s biggest grocer closes online shopping for a second day due to cyberattack.\" TheJournal.ie, December 9, 2026. https://www.thejournal.ie/australias-biggest-grocer-closes-online-shopping-for-a-second-day-due-to-cyberattack-7252575-Dec2026/. Accessed December 10, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
         {
           "author": "Bill Toulas",
           "title": "ExtendThemes supply chain attack creates rogue WordPress admins",

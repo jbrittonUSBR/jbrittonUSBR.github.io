@@ -1,20 +1,153 @@
 {
-  "pulled_at_utc": "2026-12-11T03:11:19Z",
+  "pulled_at_utc": "2026-12-11T15:42:12Z",
   "accessed": "December 11, 2026",
-  "filtered_at_utc": "2026-12-11T03:16:58Z",
+  "filtered_at_utc": "2026-12-11T15:47:36Z",
   "filter": "manual_title_review_terrorism_or_CI",
   "source_file": "newspull_merged.json",
-  "source_article_count": 2251,
-  "article_count": 330,
-  "dropped_count": 1921,
+  "source_article_count": 2238,
+  "article_count": 344,
+  "dropped_count": 1894,
   "term_count": 25,
   "note": "Title-only CI/terrorism screen. Transactional contract/award/market pieces excluded. Biztoc dropped.",
   "results": [
     {
       "query": "(Drone OR UAS OR UAV) AND (\"drone attack\" OR \"drone strike\" OR incursion OR \"hostile drone\" OR \"counter-UAS\" OR airport OR substation OR border OR port)",
-      "count": 24,
+      "count": 25,
       "error": null,
       "articles": [
+        {
+          "author": "Damián Autorino",
+          "title": "Ukraine’s National Opera Assesses Damage From Russian Drone Attack",
+          "outlet": "Moto-perpetuo.com",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T14:31:00Z",
+          "link": "https://moto-perpetuo.com/ukraine-national-opera-performances-rescheduled/",
+          "citation": "(U) Damián Autorino. \"Ukraine’s National Opera Assesses Damage From Russian Drone Attack.\" Moto-perpetuo.com, December 10, 2026. https://moto-perpetuo.com/ukraine-national-opera-performances-rescheduled/. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bdrone (attack|strike|incursion|sighting)\\b"
+          ]
+        },
+        {
+          "author": "Eric G",
+          "title": "Training for the Drone Age: Lockheed Martin and Drone Round Join Forces on Counter-UAS Readiness",
+          "outlet": "Soldiersystems.net",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T10:00:00Z",
+          "link": "https://soldiersystems.net/2026/12/10/training-for-the-drone-age-lockheed-martin-and-drone-round-join-forces-on-counter-uas-readiness/",
+          "citation": "(U) Eric G. \"Training for the Drone Age: Lockheed Martin and Drone Round Join Forces on Counter-UAS Readiness.\" Soldiersystems.net, December 10, 2026. https://soldiersystems.net/2026/12/10/training-for-the-drone-age-lockheed-martin-and-drone-round-join-forces-on-counter-uas-readiness/. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcounter-?uas\\b",
+            "\\buas\\b"
+          ]
+        },
+        {
+          "author": "Agency Report",
+          "title": "Colombian president escapes drone attack, one killed",
+          "outlet": "The Punch",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T08:35:04Z",
+          "link": "https://punchng.com/colombian-president-escapes-drone-attack-one-killed/",
+          "citation": "(U) Agency Report. \"Colombian president escapes drone attack, one killed.\" The Punch, December 10, 2026. https://punchng.com/colombian-president-escapes-drone-attack-one-killed/. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bdrone (attack|strike|incursion|sighting)\\b"
+          ]
+        },
+        {
+          "author": "Ione Wells, Helen Davidson",
+          "title": "Colombian president says his helicopter was targeted in fatal drone attack",
+          "outlet": "BBC News",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T06:07:39Z",
+          "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo",
+          "citation": "(U) Ione Wells, Helen Davidson. \"Colombian president says his helicopter was targeted in fatal drone attack.\" BBC News, December 10, 2026. https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bdrone (attack|strike|incursion|sighting)\\b"
+          ]
+        },
+        {
+          "author": "Newsroom",
+          "title": "Colombia’s President targeted in drone terrorist attack: “Those responsible will end up in prison or in the grave” (video)",
+          "outlet": "Protothema.gr",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T05:29:00Z",
+          "link": "https://en.protothema.gr/2026/12/10/colombias-president-targeted-in-drone-terrorist-attack-those-responsible-will-end-up-in-prison-or-in-the-grave-video/",
+          "citation": "(U) Newsroom. \"Colombia’s President targeted in drone terrorist attack: “Those responsible will end up in prison or in the grave” (video).\" Protothema.gr, December 10, 2026. https://en.protothema.gr/2026/12/10/colombias-president-targeted-in-drone-terrorist-attack-those-responsible-will-end-up-in-prison-or-in-the-grave-video/. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
+        {
+          "author": "Subhadra Srivastava",
+          "title": "Colombian president’s helicopter targeted in ‘terrorist attack’; one dead, Rubio expresses concern",
+          "outlet": "The Times of India",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T05:12:54Z",
+          "link": "https://timesofindia.indiatimes.com/world/rest-of-world/colombian-presidents-helicopter-targeted-in-terrorist-attack-one-dead-rubio-expresses-concern/articleshow/136611479.cms",
+          "citation": "(U) Subhadra Srivastava. \"Colombian president’s helicopter targeted in ‘terrorist attack’; one dead, Rubio expresses concern.\" The Times of India, December 10, 2026. https://timesofindia.indiatimes.com/world/rest-of-world/colombian-presidents-helicopter-targeted-in-terrorist-attack-one-dead-rubio-expresses-concern/articleshow/136611479.cms. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
+        {
+          "author": "Paul Rogers",
+          "title": "Iran & Houthis: Have Drones given Small Powers New Resilience against Hegemons?",
+          "outlet": "Juancole.com",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T05:06:38Z",
+          "link": "https://www.juancole.com/2026/12/houthis-resilience-hegemons.html",
+          "citation": "(U) Paul Rogers. \"Iran & Houthis: Have Drones given Small Powers New Resilience against Hegemons?.\" Juancole.com, December 10, 2026. https://www.juancole.com/2026/12/houthis-resilience-hegemons.html. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "RT",
+          "title": "Colombian president says he survived ‘narcoterrorist’ drone attack",
+          "outlet": "Rt-english.com",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T04:31:43Z",
+          "link": "https://rt-english.com/news/649900-colombian-president-survived-drone-strike/",
+          "citation": "(U) RT. \"Colombian president says he survived ‘narcoterrorist’ drone attack.\" Rt-english.com, December 10, 2026. https://rt-english.com/news/649900-colombian-president-survived-drone-strike/. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bdrone (attack|strike|incursion|sighting)\\b"
+          ]
+        },
+        {
+          "author": "Google News Staff",
+          "title": "Drone attack on Colombian President De la Espriella's helicopter kills one - Euronews.com",
+          "outlet": "Google News",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T04:08:17Z",
+          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMirgFBVV95cUxQQjkteUNvXzZuQjkxc0pqVnJnWEtXUVdSZVc5d2hzT0FUUFg0OFVZNmNtUGZYVVlRT21PcGtHX3pQM3JRVmJzb1ZLbGRZMEJwM1MyUExrbE83dExjMlZVcEJmT2x1MXBjcHd2cTAzbzJYZVBrNHYxNTdhWGZsU1dPdTlBbm1WYkluRUJkUzgzQXcyOHdBWG1POVlqNmVobURDSlFQNzhLODcxZ2VYNUE?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBkfDsruNQsOtJ3dermQySaEOq0ogTtrd4X63KF9R92V_zn4sUVd5CuJD9yauuEha8PC5epKbQPKp7N_Tre1nRU_4WnKaVL",
+          "citation": "(U) Google News Staff. \"Drone attack on Colombian President De la Espriella's helicopter kills one - Euronews.com.\" Google News, December 10, 2026. https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMirgFBVV95cUxQQjkteUNvXzZuQjkxc0pqVnJnWEtXUVdSZVc5d2hzT0FUUFg0OFVZNmNtUGZYVVlRT21PcGtHX3pQM3JRVmJzb1ZLbGRZMEJwM1MyUExrbE83dExjMlZVcEJmT2x1MXBjcHd2cTAzbzJYZVBrNHYxNTdhWGZsU1dPdTlBbm1WYkluRUJkUzgzQXcyOHdBWG1POVlqNmVobURDSlFQNzhLODcxZ2VYNUE?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBkfDsruNQsOtJ3dermQySaEOq0ogTtrd4X63KF9R92V_zn4sUVd5CuJD9yauuEha8PC5epKbQPKp7N_Tre1nRU_4WnKaVL. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bdrone (attack|strike|incursion|sighting)\\b"
+          ]
+        },
+        {
+          "author": "Dharvi Vaid Dhulia",
+          "title": "Colombia president says he was targeted by drone strike",
+          "outlet": "DW (English)",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T04:04:00Z",
+          "link": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004",
+          "citation": "(U) Dharvi Vaid Dhulia. \"Colombia president says he was targeted by drone strike.\" DW (English), December 10, 2026. https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bdrone (attack|strike|incursion|sighting)\\b"
+          ]
+        },
+        {
+          "author": "Al Jazeera Staff",
+          "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+          "outlet": "Al Jazeera English",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T03:42:56Z",
+          "link": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows",
+          "citation": "(U) Al Jazeera Staff. \"Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows.\" Al Jazeera English, December 10, 2026. https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
         {
           "author": "CBS News Staff",
           "title": "Colombian president says his chopper was targeted by drone strike",
@@ -35,19 +168,6 @@
           "publishedAt": "2026-12-10T02:31:33Z",
           "link": "https://www.dailymail.com/news/article-16358251/colombia-president-drone-strike-assassination-attempt.html",
           "citation": "(U) Wilko Martinez-cachero. \"Colombian president says he escaped assassination attempt after drone strike targeted helicopter, leaving one person dead and another injured.\" Dailymail.com, December 10, 2026. https://www.dailymail.com/news/article-16358251/colombia-president-drone-strike-assassination-attempt.html. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bassassination\\b",
-            "\\bdrone (attack|strike|incursion|sighting)\\b"
-          ]
-        },
-        {
-          "author": "Google News Staff",
-          "title": "Colombian president survives suspected assassination attempt as drone strike kills one - Fox News",
-          "outlet": "Google News",
-          "published": "December 9, 2026",
-          "publishedAt": "2026-12-09T23:21:04Z",
-          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHY2eVZkTDdrazR0QUQ4ZTBXelltQjZsa2ZvdE1oRXJNLWN5ay10X3JhdFlUQnNhZkloSmEyMWtiSUFUbVQ4YVl1YjlDVVJNUDN6UkZnV09zZmJPOU14WkVPZzJKYWNjenBSUnFwbWlEdVQzZDJPa0lmb0o1V2cwWk02djNuWjZkalZIRlRNNENtMlhyS3YzQS1qQVI4N1FTdklDSklGZEVkSHNjZXRSbUdnUdIBuAFBVV95cUxQenBJbkFfSmtVWmY1WlhlNmlRVXlFVklrUTBtUG9vZEFZcjFUWXVTcHFUcVh5Z0ZaVWFaQnhKUFlYNDQxWU85WjloMWNsaFRBXzNObUFWX2VIa3J0VXY5OVk0VVZxRTVXWmtFM3E2Uk9oNWR0WWVqekJlZEloY1J3cHZwZFFHLTEtSzlJQnozT3FYWXowRk1rMWcwazNhOG9KekZ3TzFhZmJ3OFEyNUpSRUt6dHJMem1z?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jA_9XO9i0VFjM4SVLej9Q6q6VAEfjGuILd2Px7FucP43cRd5eOhowWk4tAYb6q7DTemdpadOCRyqKBptS9imZKCoUbzl0Lz",
-          "citation": "(U) Google News Staff. \"Colombian president survives suspected assassination attempt as drone strike kills one - Fox News.\" Google News, December 9, 2026. https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHY2eVZkTDdrazR0QUQ4ZTBXelltQjZsa2ZvdE1oRXJNLWN5ay10X3JhdFlUQnNhZkloSmEyMWtiSUFUbVQ4YVl1YjlDVVJNUDN6UkZnV09zZmJPOU14WkVPZzJKYWNjenBSUnFwbWlEdVQzZDJPa0lmb0o1V2cwWk02djNuWjZkalZIRlRNNENtMlhyS3YzQS1qQVI4N1FTdklDSklGZEVkSHNjZXRSbUdnUdIBuAFBVV95cUxQenBJbkFfSmtVWmY1WlhlNmlRVXlFVklrUTBtUG9vZEFZcjFUWXVTcHFUcVh5Z0ZaVWFaQnhKUFlYNDQxWU85WjloMWNsaFRBXzNObUFWX2VIa3J0VXY5OVk0VVZxRTVXWmtFM3E2Uk9oNWR0WWVqekJlZEloY1J3cHZwZFFHLTEtSzlJQnozT3FYWXowRk1rMWcwazNhOG9KekZ3TzFhZmJ3OFEyNUpSRUt6dHJMem1z?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jA_9XO9i0VFjM4SVLej9Q6q6VAEfjGuILd2Px7FucP43cRd5eOhowWk4tAYb6q7DTemdpadOCRyqKBptS9imZKCoUbzl0Lz. Accessed December 11, 2026.",
           "ci_match_patterns": [
             "\\bassassination\\b",
             "\\bdrone (attack|strike|incursion|sighting)\\b"
@@ -198,122 +318,62 @@
           "ci_match_patterns": [
             "\\bhouthi(s)?\\b"
           ]
-        },
-        {
-          "author": "Timour Azhari",
-          "title": "Thirteen injured in Houthi attack on Saudi Kingdom Tower in Riyadh",
-          "outlet": "The Irish Times",
-          "published": "December 9, 2026",
-          "publishedAt": "2026-12-09T06:47:23Z",
-          "link": "https://www.irishtimes.com/world/middle-east/2026/12/09/thirteen-injured-in-houthi-attack-on-saudi-kingdom-tower-in-riyadh/",
-          "citation": "(U) Timour Azhari. \"Thirteen injured in Houthi attack on Saudi Kingdom Tower in Riyadh.\" The Irish Times, December 9, 2026. https://www.irishtimes.com/world/middle-east/2026/12/09/thirteen-injured-in-houthi-attack-on-saudi-kingdom-tower-in-riyadh/. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Reuters",
-          "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on Riyadh landmark",
-          "outlet": "New York Post",
-          "published": "December 9, 2026",
-          "publishedAt": "2026-12-09T06:42:27Z",
-          "link": "https://nypost.com/2026/12/09/world-news/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark/",
-          "citation": "(U) Reuters. \"Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on Riyadh landmark.\" New York Post, December 9, 2026. https://nypost.com/2026/12/09/world-news/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark/. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Reuters",
-          "title": "Houthi attack targets Riyadh’s Kingdom Tower, 13 injured",
-          "outlet": "Free Malaysia Today",
-          "published": "December 9, 2026",
-          "publishedAt": "2026-12-09T02:58:00Z",
-          "link": "https://www.freemalaysiatoday.com/category/world/2026/12/09/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark",
-          "citation": "(U) Reuters. \"Houthi attack targets Riyadh’s Kingdom Tower, 13 injured.\" Free Malaysia Today, December 9, 2026. https://www.freemalaysiatoday.com/category/world/2026/12/09/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Helen Davidson",
-          "title": "Houthi strike on Riyadh skyscraper injures at least 13, Saudi officials say",
-          "outlet": "BBC News",
-          "published": "December 9, 2026",
-          "publishedAt": "2026-12-09T02:56:05Z",
-          "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
-          "citation": "(U) Helen Davidson. \"Houthi strike on Riyadh skyscraper injures at least 13, Saudi officials say.\" BBC News, December 9, 2026. https://www.bbc.co.uk/news/articles/cr782q4gv2glo. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "CNA Staff",
-          "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
-          "outlet": "CNA",
-          "published": "December 9, 2026",
-          "publishedAt": "2026-12-09T02:52:19Z",
-          "link": "https://www.channelnewsasia.com/world/saudi-kingdom-tower-houthi-attack-riyadh-6642056",
-          "citation": "(U) CNA Staff. \"Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark.\" CNA, December 9, 2026. https://www.channelnewsasia.com/world/saudi-kingdom-tower-houthi-attack-riyadh-6642056. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "AFP",
-          "title": "Houthi attack on landmark Saudi skyscraper leaves 13 people injured",
-          "outlet": "Yahoo Entertainment",
-          "published": "December 9, 2026",
-          "publishedAt": "2026-12-09T02:24:49Z",
-          "link": "https://www.yahoo.com/news/world/articles/houthis-hit-saudi-landmark-warning-014651416.html",
-          "citation": "(U) AFP. \"Houthi attack on landmark Saudi skyscraper leaves 13 people injured.\" Yahoo Entertainment, December 9, 2026. https://www.yahoo.com/news/world/articles/houthis-hit-saudi-landmark-warning-014651416.html. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Emma Bussey",
-          "title": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
-          "outlet": "Fox News",
-          "published": "December 9, 2026",
-          "publishedAt": "2026-12-09T02:22:21Z",
-          "link": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation",
-          "citation": "(U) Emma Bussey. \"Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation.\" Fox News, December 9, 2026. https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "AFP",
-          "title": "Houthis hit Saudi landmark after warning",
-          "outlet": "Economictimes.com",
-          "published": "December 9, 2026",
-          "publishedAt": "2026-12-09T01:50:51Z",
-          "link": "https://m.economictimes.com/news/defence/houthis-hit-saudi-landmark-after-warning/articleshow/136577398.cms",
-          "citation": "(U) AFP. \"Houthis hit Saudi landmark after warning.\" Economictimes.com, December 9, 2026. https://m.economictimes.com/news/defence/houthis-hit-saudi-landmark-after-warning/articleshow/136577398.cms. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Subhadra Srivastava",
-          "title": "Riyadh’s iconic Kingdom Tower hit hours after Houthi threat; Indian embassy sounds alert",
-          "outlet": "The Times of India",
-          "published": "December 9, 2026",
-          "publishedAt": "2026-12-09T00:41:18Z",
-          "link": "https://timesofindia.indiatimes.com/world/middle-east/riyadhs-iconic-kingdom-tower-hit-hours-after-houthi-threat-indian-embassy-sounds-alert/articleshow/136576733.cms",
-          "citation": "(U) Subhadra Srivastava. \"Riyadh’s iconic Kingdom Tower hit hours after Houthi threat; Indian embassy sounds alert.\" The Times of India, December 9, 2026. https://timesofindia.indiatimes.com/world/middle-east/riyadhs-iconic-kingdom-tower-hit-hours-after-houthi-threat-indian-embassy-sounds-alert/articleshow/136576733.cms. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
         }
       ]
     },
     {
       "query": "(Bombing OR explosion OR IED OR \"improvised explosive device\") AND (plot OR arrested OR detonat OR foiled OR blast OR VBIED)",
-      "count": 6,
+      "count": 10,
       "error": null,
       "articles": [
+        {
+          "author": "The Irish Times Staff",
+          "title": "Russian nuclear plant blast killed scientists behind military project, say documents",
+          "outlet": "The Irish Times",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T13:22:21Z",
+          "link": "https://www.irishtimes.com/world/europe/2026/12/10/russian-nuclear-plant-blast-killed-scientists-behind-military-project-say-documents/",
+          "citation": "(U) The Irish Times Staff. \"Russian nuclear plant blast killed scientists behind military project, say documents.\" The Irish Times, December 10, 2026. https://www.irishtimes.com/world/europe/2026/12/10/russian-nuclear-plant-blast-killed-scientists-behind-military-project-say-documents/. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bnuclear (plant|facility|site|power|safety)\\b"
+          ]
+        },
+        {
+          "author": "Reuters",
+          "title": "Russian nuclear plant blast killed top scientists behind experimental military project",
+          "outlet": "New York Post",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T11:44:59Z",
+          "link": "https://nypost.com/2026/12/10/world-news/russian-sarov-nuclear-plant-explosion-killed-scientists-behind-experimental-military-project/",
+          "citation": "(U) Reuters. \"Russian nuclear plant blast killed top scientists behind experimental military project.\" New York Post, December 10, 2026. https://nypost.com/2026/12/10/world-news/russian-sarov-nuclear-plant-explosion-killed-scientists-behind-experimental-military-project/. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bnuclear (plant|facility|site|power|safety)\\b"
+          ]
+        },
+        {
+          "author": "Google News Staff",
+          "title": "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project: documents - Reuters",
+          "outlet": "Google News",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T10:44:19Z",
+          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDmNBbibg_BsH-f8dBnLSNlc0LB87cbJV2eEbkCuuIYCz8TtGKTk7UpK3kNDPn_BSLvbe-A54h3qj_PpnTiP6qJlEjx-gR6",
+          "citation": "(U) Google News Staff. \"EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project: documents - Reuters.\" Google News, December 10, 2026. https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDmNBbibg_BsH-f8dBnLSNlc0LB87cbJV2eEbkCuuIYCz8TtGKTk7UpK3kNDPn_BSLvbe-A54h3qj_PpnTiP6qJlEjx-gR6. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bnuclear (plant|facility|site|power|safety)\\b"
+          ]
+        },
+        {
+          "author": "Julie Chernov Hwang, Jacob Ware",
+          "title": "Are These Nihilistic Young People ‘Terrorists’?",
+          "outlet": "Foreign Policy",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T06:00:41Z",
+          "link": "https://foreignpolicy.com/2026/12/10/true-crime-community-terrorist/",
+          "citation": "(U) Julie Chernov Hwang, Jacob Ware. \"Are These Nihilistic Young People ‘Terrorists’?.\" Foreign Policy, December 10, 2026. https://foreignpolicy.com/2026/12/10/true-crime-community-terrorist/. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
         {
           "author": "Wilko Martinez-cachero",
           "title": "Colombian president says he escaped assassination attempt after drone strike targeted helicopter, leaving one person dead and another injured",
@@ -495,9 +555,33 @@
     },
     {
       "query": "\"Active shooter\" OR \"mass shooting\" OR \"mass casualty incident\" OR \"armed assault\"",
-      "count": 18,
+      "count": 19,
       "error": null,
       "articles": [
+        {
+          "author": "Julie Chernov Hwang, Jacob Ware",
+          "title": "Are These Nihilistic Young People ‘Terrorists’?",
+          "outlet": "Foreign Policy",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T06:00:41Z",
+          "link": "https://foreignpolicy.com/2026/12/10/true-crime-community-terrorist/",
+          "citation": "(U) Julie Chernov Hwang, Jacob Ware. \"Are These Nihilistic Young People ‘Terrorists’?.\" Foreign Policy, December 10, 2026. https://foreignpolicy.com/2026/12/10/true-crime-community-terrorist/. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
+        {
+          "author": "David Ehl",
+          "title": "What part did ChatGPT play in Canadian mass shooting?",
+          "outlet": "DW (English)",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T05:43:00Z",
+          "link": "https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856",
+          "citation": "(U) David Ehl. \"What part did ChatGPT play in Canadian mass shooting?.\" DW (English), December 10, 2026. https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bmass (casualty|shooting)\\b"
+          ]
+        },
         {
           "author": "Andrew Kurjata",
           "title": "Firearms used in Tumbler Ridge mass shooting were legally purchased, RCMP say",
@@ -700,18 +784,6 @@
           "citation": "(U) Courtney Kube. \"Fort Hood gunman set to be executed by firing squad at site of 2009 mass shooting.\" NBC News, December 5, 2026. https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830. Accessed December 11, 2026.",
           "ci_match_patterns": [
             "\\bmass (casualty|shooting)\\b"
-          ]
-        },
-        {
-          "author": "Nick Allen",
-          "title": "Every second of how Fort Hood terrorist will die by firing squad: Wheeled in, hooded, a target on his chest. Then his heart explodes... with a 'Grim Reaper' standing by if it's botched",
-          "outlet": "Dailymail.com",
-          "published": "December 4, 2026",
-          "publishedAt": "2026-12-04T23:32:09Z",
-          "link": "https://www.dailymail.com/news/article-16323325/fort-hood-nidal-hasan-firing-squad-execution.html",
-          "citation": "(U) Nick Allen. \"Every second of how Fort Hood terrorist will die by firing squad: Wheeled in, hooded, a target on his chest. Then his heart explodes... with a 'Grim Reaper' standing by if it's botched.\" Dailymail.com, December 4, 2026. https://www.dailymail.com/news/article-16323325/fort-hood-nidal-hasan-firing-squad-execution.html. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bterroris(m|t|ts)\\b"
           ]
         }
       ]
@@ -1213,52 +1285,232 @@
     },
     {
       "query": "(CBRN OR chemical OR biological OR radiological OR nuclear) AND (weapon OR plot OR attack OR seized OR ricin OR \"dirty bomb\")",
-      "count": 3,
+      "count": 2,
       "error": null,
       "articles": [
         {
-          "author": "Aidan Radnedge",
-          "title": "Minister reveals Iranian cyber attack disrupted major firm - as hackers to be handed 'cyber Asbos' and threatened with 'digital prison'",
-          "outlet": "Dailymail.com",
-          "published": "December 9, 2026",
-          "publishedAt": "2026-12-09T09:38:12Z",
-          "link": "https://www.dailymail.com/news/article-16356131/Hackers-handed-cyber-Asbos-threatened-digital-prison.html",
-          "citation": "(U) Aidan Radnedge. \"Minister reveals Iranian cyber attack disrupted major firm - as hackers to be handed 'cyber Asbos' and threatened with 'digital prison'.\" Dailymail.com, December 9, 2026. https://www.dailymail.com/news/article-16356131/Hackers-handed-cyber-Asbos-threatened-digital-prison.html. Accessed December 11, 2026.",
+          "author": "The Irish Times Staff",
+          "title": "Russian nuclear plant blast killed scientists behind military project, say documents",
+          "outlet": "The Irish Times",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T13:22:21Z",
+          "link": "https://www.irishtimes.com/world/europe/2026/12/10/russian-nuclear-plant-blast-killed-scientists-behind-military-project-say-documents/",
+          "citation": "(U) The Irish Times Staff. \"Russian nuclear plant blast killed scientists behind military project, say documents.\" The Irish Times, December 10, 2026. https://www.irishtimes.com/world/europe/2026/12/10/russian-nuclear-plant-blast-killed-scientists-behind-military-project-say-documents/. Accessed December 11, 2026.",
           "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
+            "\\bnuclear (plant|facility|site|power|safety)\\b"
           ]
         },
         {
-          "author": "Ashley Burke",
-          "title": "Security officials simulated a catastrophic cyberattack in a bunker. What can Canadians do to prepare?",
-          "outlet": "CBC News",
-          "published": "December 9, 2026",
-          "publishedAt": "2026-12-09T09:00:00Z",
-          "link": "https://www.cbc.ca/news/politics/cyber-attack-simulation-diefenbunker-advice-canadian-response-9.7453224",
-          "citation": "(U) Ashley Burke. \"Security officials simulated a catastrophic cyberattack in a bunker. What can Canadians do to prepare?.\" CBC News, December 9, 2026. https://www.cbc.ca/news/politics/cyber-attack-simulation-diefenbunker-advice-canadian-response-9.7453224. Accessed December 11, 2026.",
+          "author": "Sean Smith",
+          "title": "Bunnings cyber attack: Personal details of more than 70,000 customers and suppliers exposed",
+          "outlet": "The West Australian",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T07:14:07Z",
+          "link": "https://thewest.com.au/business/retail/bunnings-cyber-attack-personal-details-of-more-than-70000-customers-and-suppliers-exposed-c-23281702",
+          "citation": "(U) Sean Smith. \"Bunnings cyber attack: Personal details of more than 70,000 customers and suppliers exposed.\" The West Australian, December 10, 2026. https://thewest.com.au/business/retail/bunnings-cyber-attack-personal-details-of-more-than-70000-customers-and-suppliers-exposed-c-23281702. Accessed December 11, 2026.",
           "ci_match_patterns": [
             "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "ANI",
-          "title": "Trump declares Nidal Hasan's Fort Hood attack an 'Act of Terrorism', revises death toll to 14, including unborn child of victim",
-          "outlet": "Economictimes.com",
-          "published": "December 9, 2026",
-          "publishedAt": "2026-12-09T02:44:45Z",
-          "link": "https://m.economictimes.com/news/international/world-news/trump-declares-nidal-hasans-fort-hood-attack-an-act-of-terrorism-revises-death-toll-to-14-including-unborn-child-of-victim/articleshow/136578298.cms",
-          "citation": "(U) ANI. \"Trump declares Nidal Hasan's Fort Hood attack an 'Act of Terrorism', revises death toll to 14, including unborn child of victim.\" Economictimes.com, December 9, 2026. https://m.economictimes.com/news/international/world-news/trump-declares-nidal-hasans-fort-hood-attack-an-act-of-terrorism-revises-death-toll-to-14-including-unborn-child-of-victim/articleshow/136578298.cms. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bterroris(m|t|ts)\\b"
           ]
         }
       ]
     },
     {
       "query": "(Cyberattack OR SCADA OR \"Industrial Control Systems\") AND (hack OR ransomware OR breach OR sabotage OR outage OR \"water utility\" OR \"power grid\")",
-      "count": 44,
+      "count": 49,
       "error": null,
       "articles": [
+        {
+          "author": "Katie Kindelan",
+          "title": "Nestlé says it was hit by cyberattack, impacting some consumer data",
+          "outlet": "Abcnews.com",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T13:57:09Z",
+          "link": "https://abcnews.com/US/nestle-hit-cyberattack-impacting-consumer-data/story?id=138814047",
+          "citation": "(U) Katie Kindelan. \"Nestlé says it was hit by cyberattack, impacting some consumer data.\" Abcnews.com, December 10, 2026. https://abcnews.com/US/nestle-hit-cyberattack-impacting-consumer-data/story?id=138814047. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "AJ Vicens, Maria Tsvetkova",
+          "title": "Unemployment Insurance Sites Down in Several States After Suspected Cyberattack",
+          "outlet": "Insurance Journal",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T13:50:22Z",
+          "link": "https://www.insurancejournal.com/news/national/2026/12/10/895307.htm",
+          "citation": "(U) AJ Vicens, Maria Tsvetkova. \"Unemployment Insurance Sites Down in Several States After Suspected Cyberattack.\" Insurance Journal, December 10, 2026. https://www.insurancejournal.com/news/national/2026/12/10/895307.htm. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Nicholas Comino, Kylie Stevens, Caitlin Powell",
+          "title": "'Cancel your credit cards': Expert warns the scale of Woolworths cyberattack might be much bigger than first thought - as more companies are hacked and government is accused of being caught off guard",
+          "outlet": "Dailymail.com",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T13:48:43Z",
+          "link": "https://www.dailymail.com/news/article-16358753/woolworths-hack-customers-cancel-bank-cards.html",
+          "citation": "(U) Nicholas Comino, Kylie Stevens, Caitlin Powell. \"'Cancel your credit cards': Expert warns the scale of Woolworths cyberattack might be much bigger than first thought - as more companies are hacked and government is accused of being caught off guard.\" Dailymail.com, December 10, 2026. https://www.dailymail.com/news/article-16358753/woolworths-hack-customers-cancel-bank-cards.html. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Matthew Chapman",
+          "title": "Chaos erupts as cyberattack takes down critical state safety nets: NBC",
+          "outlet": "Raw Story",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T13:21:47Z",
+          "link": "https://www.rawstory.com/cyberattack-new-critical-safety-report/",
+          "citation": "(U) Matthew Chapman. \"Chaos erupts as cyberattack takes down critical state safety nets: NBC.\" Raw Story, December 10, 2026. https://www.rawstory.com/cyberattack-new-critical-safety-report/. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Reuters",
+          "title": "Unemployment insurance websites down in several states after suspected cyberattack",
+          "outlet": "NBC News",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T12:41:50Z",
+          "link": "https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867",
+          "citation": "(U) Reuters. \"Unemployment insurance websites down in several states after suspected cyberattack.\" NBC News, December 10, 2026. https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "CNA Staff",
+          "title": "Greece trying to ‘plug holes’ after major cyberattack",
+          "outlet": "CNA",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T12:34:31Z",
+          "link": "https://www.channelnewsasia.com/world/greece-cyberattack-tax-logins-foreign-justice-ministries-6702021",
+          "citation": "(U) CNA Staff. \"Greece trying to ‘plug holes’ after major cyberattack.\" CNA, December 10, 2026. https://www.channelnewsasia.com/world/greece-cyberattack-tax-logins-foreign-justice-ministries-6702021. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Chelsea Ong",
+          "title": "Atlas Kitchen cyberattack: Personal data of about 340,000 diners accessed across 74 merchant accounts",
+          "outlet": "CNA",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T12:08:56Z",
+          "link": "https://www.channelnewsasia.com/singapore/atlas-kitchen-cybersecurity-breach-data-6694886",
+          "citation": "(U) Chelsea Ong. \"Atlas Kitchen cyberattack: Personal data of about 340,000 diners accessed across 74 merchant accounts.\" CNA, December 10, 2026. https://www.channelnewsasia.com/singapore/atlas-kitchen-cybersecurity-breach-data-6694886. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Wiliam Hunter",
+          "title": "Britain could be paralysed by an AI cyberattack in just seven MINUTES, Ministry of Defence's new technology chief warns",
+          "outlet": "Dailymail.com",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T11:48:13Z",
+          "link": "https://www.dailymail.com/sciencetech/article-16359441/Britain-AI-cyberattack-seven-MINUTES.html",
+          "citation": "(U) Wiliam Hunter. \"Britain could be paralysed by an AI cyberattack in just seven MINUTES, Ministry of Defence's new technology chief warns.\" Dailymail.com, December 10, 2026. https://www.dailymail.com/sciencetech/article-16359441/Britain-AI-cyberattack-seven-MINUTES.html. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Trisha Mahajan",
+          "title": "Nestle cyberattack: Hackers access employee & consumer data, says FMCG giant",
+          "outlet": "The Times of India",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T09:59:48Z",
+          "link": "https://timesofindia.indiatimes.com/business/international-business/nestle-cyberattack-hackers-access-employee-consumer-data-says-fmcg-giant/articleshow/136617542.cms",
+          "citation": "(U) Trisha Mahajan. \"Nestle cyberattack: Hackers access employee & consumer data, says FMCG giant.\" The Times of India, December 10, 2026. https://timesofindia.indiatimes.com/business/international-business/nestle-cyberattack-hackers-access-employee-consumer-data-says-fmcg-giant/articleshow/136617542.cms. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Sarah N. Lynch",
+          "title": "Rep. Raskin accuses Patel of cover-up after FBI data hacked",
+          "outlet": "CBS News",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T09:45:05Z",
+          "link": "https://www.cbsnews.com/news/rep-raskin-accuses-fbi-kash-patel-cover-up-cyberattack/",
+          "citation": "(U) Sarah N. Lynch. \"Rep. Raskin accuses Patel of cover-up after FBI data hacked.\" CBS News, December 10, 2026. https://www.cbsnews.com/news/rep-raskin-accuses-fbi-kash-patel-cover-up-cyberattack/. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Securden",
+          "title": "Supermarket Freezer Cyberattack: Lessons for OT Security",
+          "outlet": "hackernoon.com",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T07:12:03Z",
+          "link": "https://hackernoon.com/supermarket-freezer-cyberattack-lessons-for-ot-security",
+          "citation": "(U) Securden. \"Supermarket Freezer Cyberattack: Lessons for OT Security.\" hackernoon.com, December 10, 2026. https://hackernoon.com/supermarket-freezer-cyberattack-lessons-for-ot-security. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Insurance Journal Staff",
+          "title": "UK’s Hargreaves Lansdown Hit by Cyberattack, Says Investments Are Safe",
+          "outlet": "Insurance Journal",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T06:10:40Z",
+          "link": "https://www.insurancejournal.com/news/international/2026/12/10/895177.htm",
+          "citation": "(U) Insurance Journal Staff. \"UK’s Hargreaves Lansdown Hit by Cyberattack, Says Investments Are Safe.\" Insurance Journal, December 10, 2026. https://www.insurancejournal.com/news/international/2026/12/10/895177.htm. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Reuters",
+          "title": "US unemployment insurance websites down in several states after suspected cyberattack",
+          "outlet": "BusinessLine",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T05:45:37Z",
+          "link": "https://www.thehindubusinessline.com/news/world/us-unemployment-insurance-websites-down-in-several-states-after-suspected-cyberattack/article71798492.ece",
+          "citation": "(U) Reuters. \"US unemployment insurance websites down in several states after suspected cyberattack.\" BusinessLine, December 10, 2026. https://www.thehindubusinessline.com/news/world/us-unemployment-insurance-websites-down-in-several-states-after-suspected-cyberattack/article71798492.ece. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Reuters",
+          "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
+          "outlet": "CNBC",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T05:02:28Z",
+          "link": "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html",
+          "citation": "(U) Reuters. \"Unemployment insurance websites down in several US states after suspected cyberattack.\" CNBC, December 10, 2026. https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "CNA Staff",
+          "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
+          "outlet": "CNA",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T04:22:41Z",
+          "link": "https://www.channelnewsasia.com/business/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack-6671601",
+          "citation": "(U) CNA Staff. \"Unemployment insurance websites down in several US states after suspected cyberattack.\" CNA, December 10, 2026. https://www.channelnewsasia.com/business/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack-6671601. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Maisy Rae",
+          "title": "Woolworths offshored tech jobs to India to maximise profits just months before a cyberattack leaked the personal details of millions of Australians - and the embattled CEO even boasted about the cheap overseas workers to shareholders",
+          "outlet": "Dailymail.com",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T03:19:29Z",
+          "link": "https://www.dailymail.com/news/article-16358399/Woolworths-offshored-tech-jobs-India-maximise-profits-just-months-cyberattack-leaked-personal-details-millions-Australians-embattled-CEO-boasted-cheap-overseas-workers-shareholders.html",
+          "citation": "(U) Maisy Rae. \"Woolworths offshored tech jobs to India to maximise profits just months before a cyberattack leaked the personal details of millions of Australians - and the embattled CEO even boasted about the cheap overseas workers to shareholders.\" Dailymail.com, December 10, 2026. https://www.dailymail.com/news/article-16358399/Woolworths-offshored-tech-jobs-India-maximise-profits-just-months-cyberattack-leaked-personal-details-millions-Australians-embattled-CEO-boasted-cheap-overseas-workers-shareholders.html. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
         {
           "author": "Jack Davis",
           "title": "NBC News Targeted by ‘Sophisticated’ Cyberattack as Critical System Suffers Major Outage",
@@ -1654,138 +1906,6 @@
           "ci_match_patterns": [
             "\\bcyber ?attack\\b"
           ]
-        },
-        {
-          "author": "CNA Staff",
-          "title": "South Korea's Hyundai Card suffers data breach following cyberattack -reports",
-          "outlet": "CNA",
-          "published": "December 8, 2026",
-          "publishedAt": "2026-12-08T09:43:40Z",
-          "link": "https://www.channelnewsasia.com/business/south-koreas-hyundai-card-says-data-breach-affects-about-800000-merchants-6635556",
-          "citation": "(U) CNA Staff. \"South Korea's Hyundai Card suffers data breach following cyberattack -reports.\" CNA, December 8, 2026. https://www.channelnewsasia.com/business/south-koreas-hyundai-card-says-data-breach-affects-about-800000-merchants-6635556. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Sergiu Gatlan",
-          "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-          "outlet": "BleepingComputer",
-          "published": "December 8, 2026",
-          "publishedAt": "2026-12-08T07:36:09Z",
-          "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-          "citation": "(U) Sergiu Gatlan. \"Fortra revokes all Cobalt Strike license keys after cyberattack.\" BleepingComputer, December 8, 2026. https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Protothema.gr Staff",
-          "title": "Greek state tightens security after cyberattack: Asset declaration platform to reopen with one-time password sent to mobile phones",
-          "outlet": "Protothema.gr",
-          "published": "December 8, 2026",
-          "publishedAt": "2026-12-08T07:14:55Z",
-          "link": "https://en.protothema.gr/2026/12/08/greek-state-tightens-security-after-cyberattack-asset-declaration-platform-to-reopen-with-one-time-password-sent-to-mobile-phones/",
-          "citation": "(U) Protothema.gr Staff. \"Greek state tightens security after cyberattack: Asset declaration platform to reopen with one-time password sent to mobile phones.\" Protothema.gr, December 8, 2026. https://en.protothema.gr/2026/12/08/greek-state-tightens-security-after-cyberattack-asset-declaration-platform-to-reopen-with-one-time-password-sent-to-mobile-phones/. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Emma Bussey",
-          "title": "South Africa scrambles to restore operations at major port after cyberattack on terminals",
-          "outlet": "Fox News",
-          "published": "December 8, 2026",
-          "publishedAt": "2026-12-08T02:26:11Z",
-          "link": "https://www.foxnews.com/world/south-africa-scrambles-restore-operations-major-port-cyberattack-terminals",
-          "citation": "(U) Emma Bussey. \"South Africa scrambles to restore operations at major port after cyberattack on terminals.\" Fox News, December 8, 2026. https://www.foxnews.com/world/south-africa-scrambles-restore-operations-major-port-cyberattack-terminals. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "PYMNTS",
-          "title": "Cyberattack Leads Software Firm WHI Holdings to Cancel Planned Tokyo IPO",
-          "outlet": "pymnts.com",
-          "published": "December 8, 2026",
-          "publishedAt": "2026-12-08T01:59:04Z",
-          "link": "https://www.pymnts.com/cybersecurity/2026/cyberattack-leads-software-firm-whi-holdings-to-cancel-planned-tokyo-ipo/",
-          "citation": "(U) PYMNTS. \"Cyberattack Leads Software Firm WHI Holdings to Cancel Planned Tokyo IPO.\" pymnts.com, December 8, 2026. https://www.pymnts.com/cybersecurity/2026/cyberattack-leads-software-firm-whi-holdings-to-cancel-planned-tokyo-ipo/. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Jim Hᴏft",
-          "title": "State Department Forced to Shut Down Global Payment System After Massive Cyberattack: Report",
-          "outlet": "Thegatewaypundit.com",
-          "published": "December 8, 2026",
-          "publishedAt": "2026-12-08T00:20:20Z",
-          "link": "https://www.thegatewaypundit.com/2026/12/state-department-forced-shut-down-global-payment-system/",
-          "citation": "(U) Jim Hᴏft. \"State Department Forced to Shut Down Global Payment System After Massive Cyberattack: Report.\" Thegatewaypundit.com, December 8, 2026. https://www.thegatewaypundit.com/2026/12/state-department-forced-shut-down-global-payment-system/. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "nomilk",
-          "title": "US State Department Hit by Major Cyberattack Forcing Shutdown of Payments System",
-          "outlet": "NBC News",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T22:52:34Z",
-          "link": "https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305",
-          "citation": "(U) nomilk. \"US State Department Hit by Major Cyberattack Forcing Shutdown of Payments System.\" NBC News, December 7, 2026. https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Brian Harrell",
-          "title": "AI is changing the rules of cyber warfare, and America’s critical infrastructure is in the crosshairs",
-          "outlet": "Nextgov",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T22:20:00Z",
-          "link": "https://www.nextgov.com/ideas/2026/12/ai-changing-rules-cyber-warfare-and-americas-critical-infrastructure-crosshairs/417616/",
-          "citation": "(U) Brian Harrell. \"AI is changing the rules of cyber warfare, and America’s critical infrastructure is in the crosshairs.\" Nextgov, December 7, 2026. https://www.nextgov.com/ideas/2026/12/ai-changing-rules-cyber-warfare-and-americas-critical-infrastructure-crosshairs/417616/. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bcritical infrastructure\\b"
-          ]
-        },
-        {
-          "author": "ZeroHedge",
-          "title": "Cyberattack Shuts Down LG Energy’s Entire Global Battery Production Network",
-          "outlet": "OilPrice.com",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T21:00:00Z",
-          "link": "https://oilprice.com/Energy/Energy-General/Cyberattack-Shuts-Down-LG-Energys-Entire-Global-Battery-Production-Network.html",
-          "citation": "(U) ZeroHedge. \"Cyberattack Shuts Down LG Energy’s Entire Global Battery Production Network.\" OilPrice.com, December 7, 2026. https://oilprice.com/Energy/Energy-General/Cyberattack-Shuts-Down-LG-Energys-Entire-Global-Battery-Production-Network.html. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Bill Toulas",
-          "title": "LG Energy Solution cyberattack disrupts global production",
-          "outlet": "BleepingComputer",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T20:30:40Z",
-          "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-          "citation": "(U) Bill Toulas. \"LG Energy Solution cyberattack disrupts global production.\" BleepingComputer, December 7, 2026. https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "MICHELLE GUMEDE Associated Press",
-          "title": "South Africa's ports operator races to restore container terminal operations after cyberattack",
-          "outlet": "Abcnews.com",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T17:30:46Z",
-          "link": "https://abcnews.com/Technology/wireStory/south-africas-ports-operator-races-restore-container-terminal-138727471",
-          "citation": "(U) MICHELLE GUMEDE Associated Press. \"South Africa's ports operator races to restore container terminal operations after cyberattack.\" Abcnews.com, December 7, 2026. https://abcnews.com/Technology/wireStory/south-africas-ports-operator-races-restore-container-terminal-138727471. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
         }
       ]
     },
@@ -1794,6 +1914,18 @@
       "count": 8,
       "error": null,
       "articles": [
+        {
+          "author": "Philippe Perez",
+          "title": "Man sentenced over 'appalling, outrageous' vandalism at sacred site",
+          "outlet": "ABC News (AU)",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T05:40:09Z",
+          "link": "https://www.abc.net.au/news/2026-12-10/jarrod-waddington-jailed-for-graffiti-at-aboriginal-sacred-site/107484438",
+          "citation": "(U) Philippe Perez. \"Man sentenced over 'appalling, outrageous' vandalism at sacred site.\" ABC News (AU), December 10, 2026. https://www.abc.net.au/news/2026-12-10/jarrod-waddington-jailed-for-graffiti-at-aboriginal-sacred-site/107484438. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bvandalism\\b"
+          ]
+        },
         {
           "author": "Charles Kennedy",
           "title": "Russia Bans Power Grid Data as Ukrainian Drones Close In",
@@ -1879,18 +2011,6 @@
           "ci_match_patterns": [
             "\\bdam(s)?\\b"
           ]
-        },
-        {
-          "author": "ABC News (AU) Staff",
-          "title": "Estonia closes land borders with Russia after sabotage attack",
-          "outlet": "ABC News (AU)",
-          "published": "November 30, 2026",
-          "publishedAt": "2026-11-30T18:06:45Z",
-          "link": "https://www.abc.net.au/news/2026-12-01/estonia-closes-land-borders-to-russia/107442528",
-          "citation": "(U) ABC News (AU) Staff. \"Estonia closes land borders with Russia after sabotage attack.\" ABC News (AU), November 30, 2026. https://www.abc.net.au/news/2026-12-01/estonia-closes-land-borders-to-russia/107442528. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bsabotage\\b"
-          ]
         }
       ]
     },
@@ -1939,9 +2059,33 @@
     },
     {
       "query": "(Terrorism OR terrorist OR \"extremist group\") AND (plot OR arrested OR charged OR foiled OR bombing) NOT memorial NOT anniversary",
-      "count": 13,
+      "count": 14,
       "error": null,
       "articles": [
+        {
+          "author": "Prisha Patnaik",
+          "title": "Salman Rushdie stabbing: Attacker faces second prison sentence after conviction in terrorism case",
+          "outlet": "The Times of India",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T08:55:31Z",
+          "link": "https://timesofindia.indiatimes.com/world/us/salman-rushdie-stabbing-attacker-faces-second-prison-sentence-after-conviction-in-terrorism-case/articleshow/136616260.cms",
+          "citation": "(U) Prisha Patnaik. \"Salman Rushdie stabbing: Attacker faces second prison sentence after conviction in terrorism case.\" The Times of India, December 10, 2026. https://timesofindia.indiatimes.com/world/us/salman-rushdie-stabbing-attacker-faces-second-prison-sentence-after-conviction-in-terrorism-case/articleshow/136616260.cms. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
+        {
+          "author": "Agency Report",
+          "title": "Colombian president escapes drone attack, one killed",
+          "outlet": "The Punch",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T08:35:04Z",
+          "link": "https://punchng.com/colombian-president-escapes-drone-attack-one-killed/",
+          "citation": "(U) Agency Report. \"Colombian president escapes drone attack, one killed.\" The Punch, December 10, 2026. https://punchng.com/colombian-president-escapes-drone-attack-one-killed/. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bdrone (attack|strike|incursion|sighting)\\b"
+          ]
+        },
         {
           "author": "Wilko Martinez-cachero",
           "title": "Colombian president says he escaped assassination attempt after drone strike targeted helicopter, leaving one person dead and another injured",
@@ -2086,18 +2230,6 @@
           "ci_match_patterns": [
             "\\bterroris(m|t|ts)\\b"
           ]
-        },
-        {
-          "author": "Florence Davey-Attlee, Jomana Karadsheh, Farida Elsebai",
-          "title": "Mohammed Ali al-Hassani rubbed shoulders with the rich and famous. Now he’s accused of plotting attacks for Iran",
-          "outlet": "CNN",
-          "published": "December 8, 2026",
-          "publishedAt": "2026-12-08T05:20:11Z",
-          "link": "https://www.cnn.com/2026/12/08/europe/mohammed-ali-al-hassani-fairford-terror-irgc-intl",
-          "citation": "(U) Florence Davey-Attlee, Jomana Karadsheh, Farida Elsebai. \"Mohammed Ali al-Hassani rubbed shoulders with the rich and famous. Now he’s accused of plotting attacks for Iran.\" CNN, December 8, 2026. https://www.cnn.com/2026/12/08/europe/mohammed-ali-al-hassani-fairford-terror-irgc-intl. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\birgc\\b"
-          ]
         }
       ]
     },
@@ -2218,9 +2350,21 @@
     },
     {
       "query": "\"Emerging threats\" AND (infrastructure OR drone OR cyber OR terrorism OR \"data center\")",
-      "count": 9,
+      "count": 10,
       "error": null,
       "articles": [
+        {
+          "author": "Nassim Khadem",
+          "title": "Banks, super funds and insurers called to emergency cyber attack briefing",
+          "outlet": "ABC News (AU)",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T03:15:57Z",
+          "link": "https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090",
+          "citation": "(U) Nassim Khadem. \"Banks, super funds and insurers called to emergency cyber attack briefing.\" ABC News (AU), December 10, 2026. https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
         {
           "author": "Sponsored by Acronis",
           "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
@@ -2353,9 +2497,21 @@
     },
     {
       "query": "(pipeline OR refinery OR LNG OR tanker OR \"oil port\") AND (attack OR strike OR sabotage OR drone OR missile)",
-      "count": 6,
+      "count": 7,
       "error": null,
       "articles": [
+        {
+          "author": "Paul Rogers",
+          "title": "Iran & Houthis: Have Drones given Small Powers New Resilience against Hegemons?",
+          "outlet": "Juancole.com",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T05:06:38Z",
+          "link": "https://www.juancole.com/2026/12/houthis-resilience-hegemons.html",
+          "citation": "(U) Paul Rogers. \"Iran & Houthis: Have Drones given Small Powers New Resilience against Hegemons?.\" Juancole.com, December 10, 2026. https://www.juancole.com/2026/12/houthis-resilience-hegemons.html. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
         {
           "author": "Charles Kennedy",
           "title": "Kingdom Tower Hit as Houthis Take Aim at Saudi Arabia's Skyline",
@@ -2433,9 +2589,45 @@
     },
     {
       "query": "(ISIS OR \"Islamic State\" OR \"al-Qaeda\" OR \"al-Shabaab\" OR Houthi OR Houthis) AND (attack OR plot OR claimed OR drone OR missile)",
-      "count": 45,
+      "count": 46,
       "error": null,
       "articles": [
+        {
+          "author": "Julie Chernov Hwang, Jacob Ware",
+          "title": "Are These Nihilistic Young People ‘Terrorists’?",
+          "outlet": "Foreign Policy",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T06:00:41Z",
+          "link": "https://foreignpolicy.com/2026/12/10/true-crime-community-terrorist/",
+          "citation": "(U) Julie Chernov Hwang, Jacob Ware. \"Are These Nihilistic Young People ‘Terrorists’?.\" Foreign Policy, December 10, 2026. https://foreignpolicy.com/2026/12/10/true-crime-community-terrorist/. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
+        {
+          "author": "Paul Rogers",
+          "title": "Iran & Houthis: Have Drones given Small Powers New Resilience against Hegemons?",
+          "outlet": "Juancole.com",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T05:06:38Z",
+          "link": "https://www.juancole.com/2026/12/houthis-resilience-hegemons.html",
+          "citation": "(U) Paul Rogers. \"Iran & Houthis: Have Drones given Small Powers New Resilience against Hegemons?.\" Juancole.com, December 10, 2026. https://www.juancole.com/2026/12/houthis-resilience-hegemons.html. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Al Jazeera Staff",
+          "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+          "outlet": "Al Jazeera English",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T03:42:56Z",
+          "link": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows",
+          "citation": "(U) Al Jazeera Staff. \"Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows.\" Al Jazeera English, December 10, 2026. https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
         {
           "author": "Google News Staff",
           "title": "Houthis strike central Riyadh with direct hit on Saudi landmark - PBS",
@@ -2952,30 +3144,6 @@
           "ci_match_patterns": [
             "\\bhouthi(s)?\\b"
           ]
-        },
-        {
-          "author": "Subhadra Srivastava",
-          "title": "Riyadh’s iconic Kingdom Tower hit hours after Houthi threat; Indian embassy sounds alert",
-          "outlet": "The Times of India",
-          "published": "December 9, 2026",
-          "publishedAt": "2026-12-09T00:41:18Z",
-          "link": "https://timesofindia.indiatimes.com/world/middle-east/riyadhs-iconic-kingdom-tower-hit-hours-after-houthi-threat-indian-embassy-sounds-alert/articleshow/136576733.cms",
-          "citation": "(U) Subhadra Srivastava. \"Riyadh’s iconic Kingdom Tower hit hours after Houthi threat; Indian embassy sounds alert.\" The Times of India, December 9, 2026. https://timesofindia.indiatimes.com/world/middle-east/riyadhs-iconic-kingdom-tower-hit-hours-after-houthi-threat-indian-embassy-sounds-alert/articleshow/136576733.cms. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Jordan Conradson",
-          "title": "JUST IN: Trump Declares Nidal Hasan’s Fort Hood Shooting, Which Obama Called “Workplace Violence,” an Act of Terrorism – Recognizes 14 Lives, Including Unborn Child",
-          "outlet": "Thegatewaypundit.com",
-          "published": "December 9, 2026",
-          "publishedAt": "2026-12-09T00:00:57Z",
-          "link": "https://www.thegatewaypundit.com/2026/12/just-trump-declares-nidal-hasans-fort-hood-shooting/",
-          "citation": "(U) Jordan Conradson. \"JUST IN: Trump Declares Nidal Hasan’s Fort Hood Shooting, Which Obama Called “Workplace Violence,” an Act of Terrorism – Recognizes 14 Lives, Including Unborn Child.\" Thegatewaypundit.com, December 9, 2026. https://www.thegatewaypundit.com/2026/12/just-trump-declares-nidal-hasans-fort-hood-shooting/. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bterroris(m|t|ts)\\b"
-          ]
         }
       ]
     },
@@ -3012,9 +3180,93 @@
     },
     {
       "query": "\"Critical infrastructure\" AND (attack OR sabotage OR incident OR outage OR hack) NOT contract NOT loan",
-      "count": 12,
+      "count": 17,
       "error": null,
       "articles": [
+        {
+          "author": "AJ Vicens, Maria Tsvetkova",
+          "title": "Unemployment Insurance Sites Down in Several States After Suspected Cyberattack",
+          "outlet": "Insurance Journal",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T13:50:22Z",
+          "link": "https://www.insurancejournal.com/news/national/2026/12/10/895307.htm",
+          "citation": "(U) AJ Vicens, Maria Tsvetkova. \"Unemployment Insurance Sites Down in Several States After Suspected Cyberattack.\" Insurance Journal, December 10, 2026. https://www.insurancejournal.com/news/national/2026/12/10/895307.htm. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Matthew Chapman",
+          "title": "Chaos erupts as cyberattack takes down critical state safety nets: NBC",
+          "outlet": "Raw Story",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T13:21:47Z",
+          "link": "https://www.rawstory.com/cyberattack-new-critical-safety-report/",
+          "citation": "(U) Matthew Chapman. \"Chaos erupts as cyberattack takes down critical state safety nets: NBC.\" Raw Story, December 10, 2026. https://www.rawstory.com/cyberattack-new-critical-safety-report/. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Reuters",
+          "title": "Unemployment insurance websites down in several states after suspected cyberattack",
+          "outlet": "NBC News",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T12:41:50Z",
+          "link": "https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867",
+          "citation": "(U) Reuters. \"Unemployment insurance websites down in several states after suspected cyberattack.\" NBC News, December 10, 2026. https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Wiliam Hunter",
+          "title": "Britain could be paralysed by an AI cyberattack in just seven MINUTES, Ministry of Defence's new technology chief warns",
+          "outlet": "Dailymail.com",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T11:48:13Z",
+          "link": "https://www.dailymail.com/sciencetech/article-16359441/Britain-AI-cyberattack-seven-MINUTES.html",
+          "citation": "(U) Wiliam Hunter. \"Britain could be paralysed by an AI cyberattack in just seven MINUTES, Ministry of Defence's new technology chief warns.\" Dailymail.com, December 10, 2026. https://www.dailymail.com/sciencetech/article-16359441/Britain-AI-cyberattack-seven-MINUTES.html. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Reuters",
+          "title": "US unemployment insurance websites down in several states after suspected cyberattack",
+          "outlet": "BusinessLine",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T05:45:37Z",
+          "link": "https://www.thehindubusinessline.com/news/world/us-unemployment-insurance-websites-down-in-several-states-after-suspected-cyberattack/article71798492.ece",
+          "citation": "(U) Reuters. \"US unemployment insurance websites down in several states after suspected cyberattack.\" BusinessLine, December 10, 2026. https://www.thehindubusinessline.com/news/world/us-unemployment-insurance-websites-down-in-several-states-after-suspected-cyberattack/article71798492.ece. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Reuters",
+          "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
+          "outlet": "CNBC",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T05:02:28Z",
+          "link": "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html",
+          "citation": "(U) Reuters. \"Unemployment insurance websites down in several US states after suspected cyberattack.\" CNBC, December 10, 2026. https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "CNA Staff",
+          "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
+          "outlet": "CNA",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T04:22:41Z",
+          "link": "https://www.channelnewsasia.com/business/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack-6671601",
+          "citation": "(U) CNA Staff. \"Unemployment insurance websites down in several US states after suspected cyberattack.\" CNA, December 10, 2026. https://www.channelnewsasia.com/business/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack-6671601. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
         {
           "author": "MIKE CORDER Associated Press",
           "title": "Dutch police say Rotterdam hydrogen pipeline fire may have been started deliberately",
@@ -3134,30 +3386,6 @@
           "ci_match_patterns": [
             "\\bcritical infrastructure\\b"
           ]
-        },
-        {
-          "author": "RT",
-          "title": "Ukrainian drone strike on hotel kills four in Russia – governor",
-          "outlet": "Rt-english.com",
-          "published": "December 4, 2026",
-          "publishedAt": "2026-12-04T08:39:52Z",
-          "link": "https://rt-english.com/russia/649682-kherson-region-drone-attack/",
-          "citation": "(U) RT. \"Ukrainian drone strike on hotel kills four in Russia – governor.\" Rt-english.com, December 4, 2026. https://rt-english.com/russia/649682-kherson-region-drone-attack/. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bdrone (attack|strike|incursion|sighting)\\b"
-          ]
-        },
-        {
-          "author": "Al Jazeera Staff",
-          "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
-          "outlet": "Al Jazeera English",
-          "published": "December 4, 2026",
-          "publishedAt": "2026-12-04T02:23:24Z",
-          "link": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs",
-          "citation": "(U) Al Jazeera Staff. \"Salvadoran troops in Haiti seize critical infrastructure from gangs.\" Al Jazeera English, December 4, 2026. https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bcritical infrastructure\\b"
-          ]
         }
       ]
     },
@@ -3166,6 +3394,18 @@
       "count": 8,
       "error": null,
       "articles": [
+        {
+          "author": "Securden",
+          "title": "Supermarket Freezer Cyberattack: Lessons for OT Security",
+          "outlet": "hackernoon.com",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T07:12:03Z",
+          "link": "https://hackernoon.com/supermarket-freezer-cyberattack-lessons-for-ot-security",
+          "citation": "(U) Securden. \"Supermarket Freezer Cyberattack: Lessons for OT Security.\" hackernoon.com, December 10, 2026. https://hackernoon.com/supermarket-freezer-cyberattack-lessons-for-ot-security. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
         {
           "author": "CNA Staff",
           "title": "Hackers behind summer water utility intrusions used automated, low-sophistication malware, cybersecurity firm says",
@@ -3251,26 +3491,26 @@
           "ci_match_patterns": [
             "\\bdam(s)?\\b"
           ]
-        },
-        {
-          "author": "Bastine Rodrigues",
-          "title": "River flows fall nearly 50% in Dakshina Kannada; minor irrigation department begins early water conservation at vented dams after lower rainfall",
-          "outlet": "The Times of India",
-          "published": "November 22, 2026",
-          "publishedAt": "2026-11-22T17:19:18Z",
-          "link": "https://timesofindia.indiatimes.com/city/mangaluru/river-flows-fall-nearly-50-in-dakshina-kannada-minor-irrigation-department-begins-early-water-conservation-at-vented-dams-after-lower-rainfall/articleshow/136080073.cms",
-          "citation": "(U) Bastine Rodrigues. \"River flows fall nearly 50% in Dakshina Kannada; minor irrigation department begins early water conservation at vented dams after lower rainfall.\" The Times of India, November 22, 2026. https://timesofindia.indiatimes.com/city/mangaluru/river-flows-fall-nearly-50-in-dakshina-kannada-minor-irrigation-department-begins-early-water-conservation-at-vented-dams-after-lower-rainfall/articleshow/136080073.cms. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bdam(s)?\\b"
-          ]
         }
       ]
     },
     {
       "query": "(Espionage OR \"murder for hire\" OR assassination OR \"finance terrorism\" OR \"material support\") AND (charged OR indictment OR arrested OR plot OR expelled OR diplomat OR \"trade secret\" OR classified)",
-      "count": 8,
+      "count": 7,
       "error": null,
       "articles": [
+        {
+          "author": "Protothema.gr Staff",
+          "title": "Jensen Huang returns to Nvidia at $1 annual salary following espionage scandal",
+          "outlet": "Protothema.gr",
+          "published": "December 10, 2026",
+          "publishedAt": "2026-12-10T10:04:00Z",
+          "link": "https://en.protothema.gr/2026/12/10/jensen-huang-returns-to-nvidia-at-1-annual-salary-following-espionage-scandal/",
+          "citation": "(U) Protothema.gr Staff. \"Jensen Huang returns to Nvidia at $1 annual salary following espionage scandal.\" Protothema.gr, December 10, 2026. https://en.protothema.gr/2026/12/10/jensen-huang-returns-to-nvidia-at-1-annual-salary-following-espionage-scandal/. Accessed December 11, 2026.",
+          "ci_match_patterns": [
+            "\\bespionage\\b"
+          ]
+        },
         {
           "author": "Wilko Martinez-cachero",
           "title": "Colombian president says he escaped assassination attempt after drone strike targeted helicopter, leaving one person dead and another injured",
@@ -3343,36 +3583,12 @@
           "ci_match_patterns": [
             "\\birgc\\b"
           ]
-        },
-        {
-          "author": "Arthur Zaczkiewicz",
-          "title": "Nvidia Espionage Scandal Could Prompt Apparel Industry to Reconsider AI Investments",
-          "outlet": "WWD",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T17:19:25Z",
-          "link": "https://wwd.com/sourcing-journal/industry-news/could-nvidia-prompt-industry-to-rethink-ai-investments-1239483573/",
-          "citation": "(U) Arthur Zaczkiewicz. \"Nvidia Espionage Scandal Could Prompt Apparel Industry to Reconsider AI Investments.\" WWD, December 7, 2026. https://wwd.com/sourcing-journal/industry-news/could-nvidia-prompt-industry-to-rethink-ai-investments-1239483573/. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bespionage\\b"
-          ]
-        },
-        {
-          "author": "Fox News Staff",
-          "title": "Espionage, Tradecraft & Navigating Grief | Dan Hoffman on Life After the CIA",
-          "outlet": "Fox News",
-          "published": "December 7, 2026",
-          "publishedAt": "2026-12-07T14:39:03Z",
-          "link": "https://radio.foxnews.com/2026/12/07/espionage-tradecraft-navigating-grief-dan-hoffman-on-life-after-the-cia/",
-          "citation": "(U) Fox News Staff. \"Espionage, Tradecraft & Navigating Grief | Dan Hoffman on Life After the CIA.\" Fox News, December 7, 2026. https://radio.foxnews.com/2026/12/07/espionage-tradecraft-navigating-grief-dan-hoffman-on-life-after-the-cia/. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bespionage\\b"
-          ]
         }
       ]
     },
     {
       "query": "(\"Russian intelligence\" OR GRU OR FSB OR SVR) AND (charged OR plot OR arrest OR sabotage OR surveillance)",
-      "count": 19,
+      "count": 18,
       "error": null,
       "articles": [
         {
@@ -3596,18 +3812,6 @@
           "ci_match_patterns": [
             "\\bassassination\\b",
             "\\bassassination plots?\\b"
-          ]
-        },
-        {
-          "author": "Protothema.gr Staff",
-          "title": "Cyprus expels two Russian diplomats over espionage targeting state secrets and European technology",
-          "outlet": "Protothema.gr",
-          "published": "November 21, 2026",
-          "publishedAt": "2026-11-21T06:09:00Z",
-          "link": "https://en.protothema.gr/2026/11/21/cyprus-expels-two-russian-diplomats-over-espionage-targeting-state-secrets-and-european-technology/",
-          "citation": "(U) Protothema.gr Staff. \"Cyprus expels two Russian diplomats over espionage targeting state secrets and European technology.\" Protothema.gr, November 21, 2026. https://en.protothema.gr/2026/11/21/cyprus-expels-two-russian-diplomats-over-espionage-targeting-state-secrets-and-european-technology/. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bespionage\\b"
           ]
         }
       ]
@@ -3871,7 +4075,7 @@
     },
     {
       "query": "(\"intelligence service\" OR \"intelligence services\" OR \"foreign intelligence\" OR \"state intelligence\") AND (charged OR indictment OR plot OR arrest OR sabotage OR assassination OR \"murder for hire\")",
-      "count": 15,
+      "count": 13,
       "error": null,
       "articles": [
         {
@@ -4029,36 +4233,12 @@
           "ci_match_patterns": [
             "\\bransomware\\b"
           ]
-        },
-        {
-          "author": "Eliana Silver",
-          "title": "Notorious British female jihadist whose four-year-old son executed prisoners in an ISIS video is arrested in Syria",
-          "outlet": "Dailymail.com",
-          "published": "December 3, 2026",
-          "publishedAt": "2026-12-03T09:18:02Z",
-          "link": "https://www.dailymail.com/news/article-16341465/Notorious-British-female-jihadist-four-year-old-son-executed-prisoners-ISIS-video-arrested-Syria.html",
-          "citation": "(U) Eliana Silver. \"Notorious British female jihadist whose four-year-old son executed prisoners in an ISIS video is arrested in Syria.\" Dailymail.com, December 3, 2026. https://www.dailymail.com/news/article-16341465/Notorious-British-female-jihadist-four-year-old-son-executed-prisoners-ISIS-video-arrested-Syria.html. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bisis\\b"
-          ]
-        },
-        {
-          "author": "Kevin Maimann",
-          "title": "How the Jensen Huang Nvidia scandal revives an outdated spy trope",
-          "outlet": "CBC News",
-          "published": "December 3, 2026",
-          "publishedAt": "2026-12-03T09:00:00Z",
-          "link": "https://www.cbc.ca/news/canada/jensen-huang-alice-huang-chinese-espionage-tropes-9.7444140",
-          "citation": "(U) Kevin Maimann. \"How the Jensen Huang Nvidia scandal revives an outdated spy trope.\" CBC News, December 3, 2026. https://www.cbc.ca/news/canada/jensen-huang-alice-huang-chinese-espionage-tropes-9.7444140. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bespionage\\b"
-          ]
         }
       ]
     },
     {
       "query": "\"Supply chain\" AND (compromise OR breach OR poisoned OR \"software supply\")",
-      "count": 9,
+      "count": 8,
       "error": null,
       "articles": [
         {
@@ -4155,18 +4335,6 @@
           "citation": "(U) Amazon Web Services. \"Introducing AWS Continuum for software supply chain (Preview).\" Amazon.com, December 1, 2026. https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/. Accessed December 11, 2026.",
           "ci_match_patterns": [
             "\\bsoftware supply\\b"
-          ]
-        },
-        {
-          "author": "Craig Risi",
-          "title": "Optimizely Supply-Chain Attack Delivers Malware Through Websites of Major Global Brands",
-          "outlet": "InfoQ.com",
-          "published": "December 1, 2026",
-          "publishedAt": "2026-12-01T12:00:00Z",
-          "link": "https://www.infoq.com/news/2026/12/optimizely-malware-attack/",
-          "citation": "(U) Craig Risi. \"Optimizely Supply-Chain Attack Delivers Malware Through Websites of Major Global Brands.\" InfoQ.com, December 1, 2026. https://www.infoq.com/news/2026/12/optimizely-malware-attack/. Accessed December 11, 2026.",
-          "ci_match_patterns": [
-            "\\bsupply[- ]chain (compromise|breach|attack|poison)\\b"
           ]
         }
       ]

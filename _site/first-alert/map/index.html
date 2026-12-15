@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1"><!-- Begin Jekyll SEO tag v2.7.1 -->
+<title>First Alert map | Priority Headlines</title>
+<meta name="generator" content="Jekyll v3.9.0" />
+<meta property="og:title" content="First Alert map" />
+<meta name="author" content="jbritton@usbr.gov" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Daily notes and source links." />
+<meta property="og:description" content="Daily notes and source links." />
+<link rel="canonical" href="https://jbrittonusbr.github.io/first-alert/map/" />
+<meta property="og:url" content="https://jbrittonusbr.github.io/first-alert/map/" />
+<meta property="og:site_name" content="Priority Headlines" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="First Alert map" />
+<script type="application/ld+json">
+{"author":{"@type":"Person","name":"jbritton@usbr.gov"},"url":"https://jbrittonusbr.github.io/first-alert/map/","headline":"First Alert map","@type":"WebPage","description":"Daily notes and source links.","@context":"https://schema.org"}</script>
+<!-- End Jekyll SEO tag -->
+<link rel="stylesheet" href="/assets/main.css"><link type="application/atom+xml" rel="alternate" href="https://jbrittonusbr.github.io/feed.xml" title="Priority Headlines" /></head>
+<body><header class="site-header" role="banner">
+
+  <div class="wrapper"><a class="site-title" rel="author" href="/">Priority Headlines</a><nav class="site-nav">
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <label for="nav-trigger">
+          <span class="menu-icon">
+            <svg viewBox="0 0 18 15" width="18px" height="15px">
+              <path d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.032C17.335,0,18,0.665,18,1.484L18,1.484z M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.032C17.335,6.031,18,6.696,18,7.516L18,7.516z M18,13.516C18,14.335,17.335,15,16.516,15H1.484 C0.665,15,0,14.335,0,13.516l0,0c0-0.82,0.665-1.483,1.484-1.483h15.032C17.335,12.031,18,12.695,18,13.516L18,13.516z"/>
+            </svg>
+          </span>
+        </label>
+
+        <div class="trigger"><a class="page-link" href="/about/">About</a></div>
+      </nav></div>
+</header>
+<main class="page-content" aria-label="Content">
+      <div class="wrapper page-wrap">
+        <div class="page-main">
+          <article class="post">
+
+  <header class="post-header">
+    <h1 class="post-title">First Alert map</h1>
+  </header>
+
+  <div class="post-content">
+    <p>Dam / facility First Alert points from the latest CSV drop. Default view is the last 7 days.</p>
+
+<div id="fa-filters" style="display:flex;gap:12px;align-items:center;margin:0 0 8px;font-size:0.9rem;"></div>
+<p id="first-alert-map-status">Loading map…</p>
+<div style="position:relative;">
+  <div class="fa-legend" style="position:absolute;right:8px;bottom:8px;z-index:1000;background:rgba(255,255,255,.94);padding:8px 10px;border-radius:4px;font:12px/1.35 sans-serif;box-shadow:0 1px 4px rgba(0,0,0,.25);">
+    <div style="font-weight:700;margin-bottom:4px;">Topic</div>
+    <div style="display:flex;align-items:center;gap:6px;margin:3px 0;"><span style="width:10px;height:10px;border-radius:50%;background:#c0392b;display:inline-block;"></span>Fire</div>
+    <div style="display:flex;align-items:center;gap:6px;margin:3px 0;"><span style="width:10px;height:10px;border-radius:50%;background:#8e44ad;display:inline-block;"></span>Outage / utilities</div>
+    <div style="display:flex;align-items:center;gap:6px;margin:3px 0;"><span style="width:10px;height:10px;border-radius:50%;background:#2980b9;display:inline-block;"></span>Flood / water</div>
+    <div style="display:flex;align-items:center;gap:6px;margin:3px 0;"><span style="width:10px;height:10px;border-radius:50%;background:#16a085;display:inline-block;"></span>Cyber</div>
+    <div style="display:flex;align-items:center;gap:6px;margin:3px 0;"><span style="width:10px;height:10px;border-radius:50%;background:#d35400;display:inline-block;"></span>Vandalism / attack</div>
+    <div style="display:flex;align-items:center;gap:6px;margin:3px 0;"><span style="width:10px;height:10px;border-radius:50%;background:#2c3e50;display:inline-block;"></span>Other</div>
+  </div>
+  <div id="first-alert-map" style="height: 480px; width: 100%; border: 1px solid #ddd4c4; border-radius: 4px;"></div>
+</div>
+<p class="lede"><a href="/first-alert/">Dashboard log</a> · update file: <code>data/first-alert/latest.csv</code></p>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="/assets/js/first-alert-map.js?v=9"></script>
+
+
+  </div>
+
+</article>
+
+        </div>
+        
+      </div>
+    </main><footer class="site-footer h-card">
+  <data class="u-url" href="/"></data>
+
+  <div class="wrapper">
+    <h3 class="footer-heading">For further information contact:</h3>
+
+    <div class="footer-col-wrapper">
+      <div class="footer-col footer-col-1">
+        <ul class="contact-list">
+          <li class="p-name">jbritton@usbr.gov</li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-col-2">
+      </div>
+
+      <div class="footer-col footer-col-3">
+        <p>Daily notes and source links.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

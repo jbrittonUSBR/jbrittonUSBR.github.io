@@ -1,20 +1,56 @@
 {
-  "pulled_at_utc": "2026-12-16T11:01:36Z",
+  "pulled_at_utc": "2026-12-16T19:50:53Z",
   "accessed": "December 16, 2026",
-  "filtered_at_utc": "2026-12-16T11:07:22Z",
+  "filtered_at_utc": "2026-12-16T19:56:39Z",
   "filter": "manual_title_review_terrorism_or_CI",
   "source_file": "newspull_merged.json",
-  "source_article_count": 2203,
-  "article_count": 354,
-  "dropped_count": 1849,
+  "source_article_count": 2209,
+  "article_count": 326,
+  "dropped_count": 1883,
   "term_count": 24,
   "note": "Title-only CI/terrorism screen. Transactional contract/award/market pieces excluded. Biztoc dropped.",
   "results": [
     {
       "query": "(Drone OR UAS OR UAV) AND (\"drone attack\" OR \"drone strike\" OR incursion OR \"hostile drone\" OR \"counter-UAS\" OR airport OR substation OR border OR port)",
-      "count": 16,
+      "count": 10,
       "error": null,
       "articles": [
+        {
+          "author": "MANUEL RUEDA Associated Press",
+          "title": "Drone attack in southwestern Colombia injures at least 52",
+          "outlet": "Abcnews.com",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T18:08:37Z",
+          "link": "https://abcnews.com/International/wireStory/drone-attack-southwestern-colombia-injures-52-138944423",
+          "citation": "(U) MANUEL RUEDA Associated Press. \"Drone attack in southwestern Colombia injures at least 52.\" Abcnews.com, December 15, 2026. https://abcnews.com/International/wireStory/drone-attack-southwestern-colombia-injures-52-138944423. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bdrone (attack|strike|incursion|sighting)\\b"
+          ]
+        },
+        {
+          "author": "Pranjal Pandey",
+          "title": "Video: Chilling moment drone strike kills 160, wipes out RSF training camp in Sudan",
+          "outlet": "The Times of India",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T13:26:10Z",
+          "link": "https://timesofindia.indiatimes.com/world/rest-of-world/video-chilling-moment-drone-strike-kills-160-wipes-out-rsf-training-camp-in-sudan/articleshow/136760532.cms",
+          "citation": "(U) Pranjal Pandey. \"Video: Chilling moment drone strike kills 160, wipes out RSF training camp in Sudan.\" The Times of India, December 15, 2026. https://timesofindia.indiatimes.com/world/rest-of-world/video-chilling-moment-drone-strike-kills-160-wipes-out-rsf-training-camp-in-sudan/articleshow/136760532.cms. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bdrone (attack|strike|incursion|sighting)\\b"
+          ]
+        },
+        {
+          "author": "Ethiopiaobserver.com Staff",
+          "title": "Drone strike on health center in North Wollo kills six, wounds seven - Ethiopia Observer",
+          "outlet": "Ethiopiaobserver.com",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T11:25:20Z",
+          "link": "https://www.ethiopiaobserver.com/2026/12/15/drone-strike-on-health-center-in-north-wollo-kills-six-wounds-seven/",
+          "citation": "(U) Ethiopiaobserver.com Staff. \"Drone strike on health center in North Wollo kills six, wounds seven - Ethiopia Observer.\" Ethiopiaobserver.com, December 15, 2026. https://www.ethiopiaobserver.com/2026/12/15/drone-strike-on-health-center-in-north-wollo-kills-six-wounds-seven/. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bdrone (attack|strike|incursion|sighting)\\b"
+          ]
+        },
         {
           "author": "SAMY MAGDY Associated Press",
           "title": "Saudi Arabia intercepts a Houthi missile headed for Riyadh, and other Mideast news",
@@ -99,122 +135,38 @@
           "ci_match_patterns": [
             "\\bdrone (attack|strike|incursion|sighting)\\b"
           ]
-        },
-        {
-          "author": "Reuters",
-          "title": "Yemen’s Houthis say Saudi strike on Hodeidah hospital kills 7 people",
-          "outlet": "Free Malaysia Today",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T08:42:57Z",
-          "link": "https://www.freemalaysiatoday.com/category/world/2026/12/14/yemen-s-houthis-say-saudi-strike-on-hodeidah-hospital-kills-7-people",
-          "citation": "(U) Reuters. \"Yemen’s Houthis say Saudi strike on Hodeidah hospital kills 7 people.\" Free Malaysia Today, December 14, 2026. https://www.freemalaysiatoday.com/category/world/2026/12/14/yemen-s-houthis-say-saudi-strike-on-hodeidah-hospital-kills-7-people. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Associated Press",
-          "title": "Iran claims drone attack on Kuwait’s Ali Al Salem airbase used by the US military",
-          "outlet": "New York Post",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T08:09:25Z",
-          "link": "https://nypost.com/2026/12/14/world-news/iran-claims-drone-attack-on-kuwaits-ali-al-salem-airbase-used-by-the-us-military/",
-          "citation": "(U) Associated Press. \"Iran claims drone attack on Kuwait’s Ali Al Salem airbase used by the US military.\" New York Post, December 14, 2026. https://nypost.com/2026/12/14/world-news/iran-claims-drone-attack-on-kuwaits-ali-al-salem-airbase-used-by-the-us-military/. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bdrone (attack|strike|incursion|sighting)\\b"
-          ]
-        },
-        {
-          "author": "The Associated Press",
-          "title": "Iran claims a drone attack on Kuwait’s Ali Al Salem airbase used by the US military",
-          "outlet": "Abcnews.com",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T07:42:15Z",
-          "link": "https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360",
-          "citation": "(U) The Associated Press. \"Iran claims a drone attack on Kuwait’s Ali Al Salem airbase used by the US military.\" Abcnews.com, December 14, 2026. https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bdrone (attack|strike|incursion|sighting)\\b"
-          ]
-        },
-        {
-          "author": "KAREEM CHEHAYEB Associated Press",
-          "title": "Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the economy",
-          "outlet": "Abcnews.com",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T06:00:09Z",
-          "link": "https://abcnews.com/Business/wireStory/saudi-crown-prince-missing-g20-florida-houthi-attacks-138897859",
-          "citation": "(U) KAREEM CHEHAYEB Associated Press. \"Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the economy.\" Abcnews.com, December 14, 2026. https://abcnews.com/Business/wireStory/saudi-crown-prince-missing-g20-florida-houthi-attacks-138897859. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "KAREEM CHEHAYEB Associated Press",
-          "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom's economy",
-          "outlet": "Abcnews.com",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T05:58:24Z",
-          "link": "https://abcnews.com/International/wireStory/saudi-crown-prince-missing-g20-florida-houthi-attacks-138897858",
-          "citation": "(U) KAREEM CHEHAYEB Associated Press. \"The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom's economy.\" Abcnews.com, December 14, 2026. https://abcnews.com/International/wireStory/saudi-crown-prince-missing-g20-florida-houthi-attacks-138897858. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Irina Slav",
-          "title": "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia",
-          "outlet": "OilPrice.com",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T05:50:00Z",
-          "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rebound-After-Reports-of-Houthi-Attacks-on-Saudi-Arabia.html",
-          "citation": "(U) Irina Slav. \"Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia.\" OilPrice.com, December 14, 2026. https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rebound-After-Reports-of-Houthi-Attacks-on-Saudi-Arabia.html. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Al Jazeera Staff",
-          "title": "Iran claims drone attack on Kuwaiti airbase",
-          "outlet": "Al Jazeera English",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T05:35:32Z",
-          "link": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
-          "citation": "(U) Al Jazeera Staff. \"Iran claims drone attack on Kuwaiti airbase.\" Al Jazeera English, December 14, 2026. https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bdrone (attack|strike|incursion|sighting)\\b"
-          ]
-        },
-        {
-          "author": "Reuters",
-          "title": "Iran’s IRGC says it targeted US drone communication centre in Kuwait",
-          "outlet": "Free Malaysia Today",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T04:55:49Z",
-          "link": "https://www.freemalaysiatoday.com/category/world/2026/12/14/iran-s-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait",
-          "citation": "(U) Reuters. \"Iran’s IRGC says it targeted US drone communication centre in Kuwait.\" Free Malaysia Today, December 14, 2026. https://www.freemalaysiatoday.com/category/world/2026/12/14/iran-s-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\birgc\\b"
-          ]
-        },
-        {
-          "author": "Al Jazeera Staff",
-          "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
-          "outlet": "Al Jazeera English",
-          "published": "December 13, 2026",
-          "publishedAt": "2026-12-13T13:54:56Z",
-          "link": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies",
-          "citation": "(U) Al Jazeera Staff. \"Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies.\" Al Jazeera English, December 13, 2026. https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
         }
       ]
     },
     {
       "query": "(Bombing OR explosion OR IED OR \"improvised explosive device\") AND (plot OR arrested OR detonat OR foiled OR blast OR VBIED)",
-      "count": 2,
+      "count": 4,
       "error": null,
       "articles": [
+        {
+          "author": "Barinderjit Saluja",
+          "title": "NIA files supplementary chargesheet against 6th accused in Shambhu-Rajpura rail blast case",
+          "outlet": "The Times of India",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T19:29:36Z",
+          "link": "https://timesofindia.indiatimes.com/city/chandigarh/nia-files-supplementary-chargesheet-against-6th-accused-in-shambhu-rajpura-rail-blast-case/articleshow/136770463.cms",
+          "citation": "(U) Barinderjit Saluja. \"NIA files supplementary chargesheet against 6th accused in Shambhu-Rajpura rail blast case.\" The Times of India, December 15, 2026. https://timesofindia.indiatimes.com/city/chandigarh/nia-files-supplementary-chargesheet-against-6th-accused-in-shambhu-rajpura-rail-blast-case/articleshow/136770463.cms. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bchargesheet\\b"
+          ]
+        },
+        {
+          "author": "Neel Kamal",
+          "title": "Tiffin-bomb IED seized from juvenile; police probe suspected ISI links",
+          "outlet": "The Times of India",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T17:42:04Z",
+          "link": "https://timesofindia.indiatimes.com/city/chandigarh/tiffin-bomb-ied-seized-from-juvenile-police-probe-suspected-isi-links/articleshow/136767870.cms",
+          "citation": "(U) Neel Kamal. \"Tiffin-bomb IED seized from juvenile; police probe suspected ISI links.\" The Times of India, December 15, 2026. https://timesofindia.indiatimes.com/city/chandigarh/tiffin-bomb-ied-seized-from-juvenile-police-probe-suspected-isi-links/articleshow/136767870.cms. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bied\\b"
+          ]
+        },
         {
           "author": "RFE/RL's Balkan Service",
           "title": "As Serbia Mourns Victims Of Explosions At Baric Factory, EU Urges Probe Into 'Terrorism'",
@@ -362,6 +314,18 @@
       "error": null,
       "articles": [
         {
+          "author": "Jillian Butler",
+          "title": "It Takes A Special Terrorism Court To Deport An Alleged Al-Qaida Leader From America",
+          "outlet": "The Daily Caller",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T18:47:42Z",
+          "link": "https://dailycaller.com/2026/12/15/al-qaida-nisani-alien-terrorist-removal-court-deportation/",
+          "citation": "(U) Jillian Butler. \"It Takes A Special Terrorism Court To Deport An Alleged Al-Qaida Leader From America.\" The Daily Caller, December 15, 2026. https://dailycaller.com/2026/12/15/al-qaida-nisani-alien-terrorist-removal-court-deportation/. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
+        {
           "author": "Israelnationalnews.com Staff",
           "title": "Mass casualty incident declared at Hadassah Ein Kerem following City Tower fire",
           "outlet": "Israelnationalnews.com",
@@ -491,18 +455,6 @@
           "citation": "(U) Joehoft.com Staff. \"ChatGPT in Court Over Mass Shooting and Mental Health. Why Aren’t Psychiatric Drugs?.\" Joehoft.com, December 10, 2026. https://joehoft.com/chatgpt-court-mass-shooting-mental-health-why-arent/. Accessed December 16, 2026.",
           "ci_match_patterns": [
             "\\bmass (casualty|shooting)\\b"
-          ]
-        },
-        {
-          "author": "Julie Chernov Hwang, Jacob Ware",
-          "title": "Are These Nihilistic Young People ‘Terrorists’?",
-          "outlet": "Foreign Policy",
-          "published": "December 10, 2026",
-          "publishedAt": "2026-12-10T06:00:41Z",
-          "link": "https://foreignpolicy.com/2026/12/10/true-crime-community-terrorist/",
-          "citation": "(U) Julie Chernov Hwang, Jacob Ware. \"Are These Nihilistic Young People ‘Terrorists’?.\" Foreign Policy, December 10, 2026. https://foreignpolicy.com/2026/12/10/true-crime-community-terrorist/. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bterroris(m|t|ts)\\b"
           ]
         }
       ]
@@ -636,9 +588,21 @@
     },
     {
       "query": "Arson AND (substation OR \"power plant\" OR mosque OR church OR synagogue OR warehouse OR rail OR electrical)",
-      "count": 26,
+      "count": 25,
       "error": null,
       "articles": [
+        {
+          "author": "Dwaipayan Ghosh",
+          "title": "Journey’s end for 265-tonne transformer from Andhra",
+          "outlet": "The Times of India",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T18:59:23Z",
+          "link": "https://timesofindia.indiatimes.com/city/kolkata/journeys-end-for-265-tonne-transformer-from-andhra/articleshow/136769991.cms",
+          "citation": "(U) Dwaipayan Ghosh. \"Journey’s end for 265-tonne transformer from Andhra.\" The Times of India, December 15, 2026. https://timesofindia.indiatimes.com/city/kolkata/journeys-end-for-265-tonne-transformer-from-andhra/articleshow/136769991.cms. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\btransformers?\\b"
+          ]
+        },
         {
           "author": "Katelin Belliveau",
           "title": "Man who burned historic Saint-Simon Church gets 4 years in prison",
@@ -927,38 +891,26 @@
           "ci_match_patterns": [
             "\\bextremist(s| group)?\\b"
           ]
-        },
-        {
-          "author": "Israelnationalnews.com Staff",
-          "title": "Israel allocates NIS 1 million to restore church damaged in arson attempt",
-          "outlet": "Israelnationalnews.com",
-          "published": "December 1, 2026",
-          "publishedAt": "2026-12-01T11:31:34Z",
-          "link": "https://www.israelnationalnews.com/flashes/699085",
-          "citation": "(U) Israelnationalnews.com Staff. \"Israel allocates NIS 1 million to restore church damaged in arson attempt.\" Israelnationalnews.com, December 1, 2026. https://www.israelnationalnews.com/flashes/699085. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\barson\\b"
-          ]
-        },
-        {
-          "author": "Israelnationalnews.com Staff",
-          "title": "Huckabee praises Israeli response to church arson",
-          "outlet": "Israelnationalnews.com",
-          "published": "December 1, 2026",
-          "publishedAt": "2026-12-01T11:25:00Z",
-          "link": "https://www.israelnationalnews.com/flashes/699084",
-          "citation": "(U) Israelnationalnews.com Staff. \"Huckabee praises Israeli response to church arson.\" Israelnationalnews.com, December 1, 2026. https://www.israelnationalnews.com/flashes/699084. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\barson\\b"
-          ]
         }
       ]
     },
     {
       "query": "(CBRN OR chemical OR biological OR radiological OR nuclear) AND (weapon OR plot OR attack OR seized OR ricin OR \"dirty bomb\")",
-      "count": 6,
+      "count": 2,
       "error": null,
       "articles": [
+        {
+          "author": "Chris Melore",
+          "title": "Microsoft issues chilling 60-day warning to Americans: 'We're living on borrowed time'",
+          "outlet": "Dailymail.com",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T13:28:58Z",
+          "link": "https://www.dailymail.com/sciencetech/article-16368325/microsoft-brad-smith-ai-cyberattack-warning.html",
+          "citation": "(U) Chris Melore. \"Microsoft issues chilling 60-day warning to Americans: 'We're living on borrowed time'.\" Dailymail.com, December 15, 2026. https://www.dailymail.com/sciencetech/article-16368325/microsoft-brad-smith-ai-cyberattack-warning.html. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
         {
           "author": "Rebecca Camber, Martin Beckford, James Tapsfield",
           "title": "Revealed: Russian cyber attack took UK power plant offline in summer",
@@ -970,75 +922,86 @@
           "ci_match_patterns": [
             "\\bcyber ?attack\\b"
           ]
-        },
-        {
-          "author": "Pierluigi Paganini",
-          "title": "UK Accuses Russian FSB Unit of Targeting Energy Infrastructure",
-          "outlet": "Securityaffairs.com",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T13:45:46Z",
-          "link": "https://securityaffairs.com/205512/security/uk-accuses-russian-fsb-unit-of-targeting-energy-infrastructure.html",
-          "citation": "(U) Pierluigi Paganini. \"UK Accuses Russian FSB Unit of Targeting Energy Infrastructure.\" Securityaffairs.com, December 14, 2026. https://securityaffairs.com/205512/security/uk-accuses-russian-fsb-unit-of-targeting-energy-infrastructure.html. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bfsb\\b"
-          ]
-        },
-        {
-          "author": "Rebecca Catalanello",
-          "title": "PolitiFact’s 2026 Lie of the Year: Trump officials falsely labeled Renee Good and Alex Pretti domestic terrorists",
-          "outlet": "Poynter",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T11:30:27Z",
-          "link": "https://www.poynter.org/fact-checking/2026/politifact-2026-lie-of-the-year-renee-good-alex-pretti-domestic-terrorism/",
-          "citation": "(U) Rebecca Catalanello. \"PolitiFact’s 2026 Lie of the Year: Trump officials falsely labeled Renee Good and Alex Pretti domestic terrorists.\" Poynter, December 14, 2026. https://www.poynter.org/fact-checking/2026/politifact-2026-lie-of-the-year-renee-good-alex-pretti-domestic-terrorism/. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bterroris(m|t|ts)\\b"
-          ]
-        },
-        {
-          "author": "Subhadra Srivastava",
-          "title": "UK says Russian spy agency behind cyberattack on energy infra, slaps tough sanctions",
-          "outlet": "The Times of India",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T08:19:50Z",
-          "link": "https://timesofindia.indiatimes.com/world/europe/uk-says-russian-spy-agency-behind-cyberattack-on-energy-infra-slaps-tough-sanctions/articleshow/136719812.cms",
-          "citation": "(U) Subhadra Srivastava. \"UK says Russian spy agency behind cyberattack on energy infra, slaps tough sanctions.\" The Times of India, December 14, 2026. https://timesofindia.indiatimes.com/world/europe/uk-says-russian-spy-agency-behind-cyberattack-on-energy-infra-slaps-tough-sanctions/articleshow/136719812.cms. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Dan Bloom",
-          "title": "Britain concludes Russian intelligence conducted cyberattack on UK energy sector",
-          "outlet": "POLITICO.eu",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T07:01:00Z",
-          "link": "https://www.politico.eu/article/britain-concludes-russian-intelligence-conducted-cyberattack-on-uk-energy-sector/",
-          "citation": "(U) Dan Bloom. \"Britain concludes Russian intelligence conducted cyberattack on UK energy sector.\" POLITICO.eu, December 14, 2026. https://www.politico.eu/article/britain-concludes-russian-intelligence-conducted-cyberattack-on-uk-energy-sector/. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\brussian intelligence\\b",
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Martin Beckford",
-          "title": "Russian spies have staged a cyber attack on Britain's energy sector for the first time, No10 admits",
-          "outlet": "Dailymail.com",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T07:00:56Z",
-          "link": "https://www.dailymail.com/news/article-16366835/Russian-spies-staged-cyber-attack.html",
-          "citation": "(U) Martin Beckford. \"Russian spies have staged a cyber attack on Britain's energy sector for the first time, No10 admits.\" Dailymail.com, December 14, 2026. https://www.dailymail.com/news/article-16366835/Russian-spies-staged-cyber-attack.html. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
         }
       ]
     },
     {
       "query": "(Cyberattack OR SCADA OR \"Industrial Control Systems\") AND (hack OR ransomware OR breach OR sabotage OR outage OR \"water utility\" OR \"power grid\")",
-      "count": 37,
+      "count": 35,
       "error": null,
       "articles": [
+        {
+          "author": "George Anton",
+          "title": "Sainsbury's Cyber Attack: Hackers Hit Christmas Food-To-Order Site As Names And Home Addresses May Be Exposed",
+          "outlet": "Ibtimes.com.au",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T15:37:47Z",
+          "link": "https://www.ibtimes.com.au/sainsburys-cyberattack-customer-data-accessed-1880557",
+          "citation": "(U) George Anton. \"Sainsbury's Cyber Attack: Hackers Hit Christmas Food-To-Order Site As Names And Home Addresses May Be Exposed.\" Ibtimes.com.au, December 15, 2026. https://www.ibtimes.com.au/sainsburys-cyberattack-customer-data-accessed-1880557. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Pierluigi Paganini",
+          "title": "EU Targets IRGC Cyber Unit Over Attacks on Supermarkets and Hydro Plants",
+          "outlet": "Securityaffairs.com",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T15:31:36Z",
+          "link": "https://securityaffairs.com/205629/cyber-warfare-2/eu-targets-irgc-cyber-unit-over-attacks-on-supermarkets-and-hydro-plants.html",
+          "citation": "(U) Pierluigi Paganini. \"EU Targets IRGC Cyber Unit Over Attacks on Supermarkets and Hydro Plants.\" Securityaffairs.com, December 15, 2026. https://securityaffairs.com/205629/cyber-warfare-2/eu-targets-irgc-cyber-unit-over-attacks-on-supermarkets-and-hydro-plants.html. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\birgc\\b"
+          ]
+        },
+        {
+          "author": "Zack Whittaker",
+          "title": "MetLife confirms data breach after November cyberattack | TechCrunch",
+          "outlet": "TechCrunch",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T14:29:23Z",
+          "link": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+          "citation": "(U) Zack Whittaker. \"MetLife confirms data breach after November cyberattack | TechCrunch.\" TechCrunch, December 15, 2026. https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Karleigh Smith",
+          "title": "Woolworths CEO's hardline reputation and very expensive taste exposed: Boss arrives home in $9,000 designer outfit (and a suspiciously Coles-looking bag) as workers face Christmas chaos after cyberattack",
+          "outlet": "Dailymail.com",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T14:03:57Z",
+          "link": "https://www.dailymail.com/news/article-16369809/Woolworths-Amanda-Bardwell-CEO-nickname-cyberattack.html",
+          "citation": "(U) Karleigh Smith. \"Woolworths CEO's hardline reputation and very expensive taste exposed: Boss arrives home in $9,000 designer outfit (and a suspiciously Coles-looking bag) as workers face Christmas chaos after cyberattack.\" Dailymail.com, December 15, 2026. https://www.dailymail.com/news/article-16369809/Woolworths-Amanda-Bardwell-CEO-nickname-cyberattack.html. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Chris Melore",
+          "title": "Microsoft issues chilling 60-day warning to Americans: 'We're living on borrowed time'",
+          "outlet": "Dailymail.com",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T13:28:58Z",
+          "link": "https://www.dailymail.com/sciencetech/article-16368325/microsoft-brad-smith-ai-cyberattack-warning.html",
+          "citation": "(U) Chris Melore. \"Microsoft issues chilling 60-day warning to Americans: 'We're living on borrowed time'.\" Dailymail.com, December 15, 2026. https://www.dailymail.com/sciencetech/article-16368325/microsoft-brad-smith-ai-cyberattack-warning.html. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Sead Fadilpašić",
+          "title": "New Look Christmas orders hit after cyberattack shuts down website and app",
+          "outlet": "TechRadar",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T11:10:15Z",
+          "link": "https://www.techradar.com/pro/security/new-look-christmas-orders-hit-after-cyberattack-shuts-down-website-and-app",
+          "citation": "(U) Sead Fadilpašić. \"New Look Christmas orders hit after cyberattack shuts down website and app.\" TechRadar, December 15, 2026. https://www.techradar.com/pro/security/new-look-christmas-orders-hit-after-cyberattack-shuts-down-website-and-app. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
         {
           "author": "Pierluigi Paganini",
           "title": "New Zealand Police Seize Infrastructure in KAZU Ransomware Investigation",
@@ -1387,108 +1350,12 @@
             "\\bfsb\\b",
             "\\bcyber ?attack\\b"
           ]
-        },
-        {
-          "author": "CNA Staff",
-          "title": "UK accuses Russia of cyberattack on energy sector",
-          "outlet": "CNA",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T09:27:17Z",
-          "link": "https://www.channelnewsasia.com/world/uk-accuses-russia-cyberattack-energy-sector-6714761",
-          "citation": "(U) CNA Staff. \"UK accuses Russia of cyberattack on energy sector.\" CNA, December 14, 2026. https://www.channelnewsasia.com/world/uk-accuses-russia-cyberattack-energy-sector-6714761. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Richard Connor",
-          "title": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
-          "outlet": "DW (English)",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T08:50:00Z",
-          "link": "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510",
-          "citation": "(U) Richard Connor. \"UK blames Russia for energy sector cyberattack, sanctions spy unit.\" DW (English), December 14, 2026. https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Reuters",
-          "title": "UK ‘almost certain’ Russia behind energy cyberattack, says Burnham",
-          "outlet": "Free Malaysia Today",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T08:23:40Z",
-          "link": "https://www.freemalaysiatoday.com/category/world/2026/12/14/uk-almost-certain-russia-behind-energy-cyberattack-says-burnham",
-          "citation": "(U) Reuters. \"UK ‘almost certain’ Russia behind energy cyberattack, says Burnham.\" Free Malaysia Today, December 14, 2026. https://www.freemalaysiatoday.com/category/world/2026/12/14/uk-almost-certain-russia-behind-energy-cyberattack-says-burnham. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Subhadra Srivastava",
-          "title": "UK says Russian spy agency behind cyberattack on energy infra, slaps tough sanctions",
-          "outlet": "The Times of India",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T08:19:50Z",
-          "link": "https://timesofindia.indiatimes.com/world/europe/uk-says-russian-spy-agency-behind-cyberattack-on-energy-infra-slaps-tough-sanctions/articleshow/136719812.cms",
-          "citation": "(U) Subhadra Srivastava. \"UK says Russian spy agency behind cyberattack on energy infra, slaps tough sanctions.\" The Times of India, December 14, 2026. https://timesofindia.indiatimes.com/world/europe/uk-says-russian-spy-agency-behind-cyberattack-on-energy-infra-slaps-tough-sanctions/articleshow/136719812.cms. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "CBS News Staff",
-          "title": "Russia almost certainly behind energy hack, British prime minister says",
-          "outlet": "CBS News",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T08:09:49Z",
-          "link": "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/",
-          "citation": "(U) CBS News Staff. \"Russia almost certainly behind energy hack, British prime minister says.\" CBS News, December 14, 2026. https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Martin Beckford",
-          "title": "Russian spies have staged a cyber attack on Britain's energy sector for the first time, No10 admits",
-          "outlet": "Dailymail.com",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T07:00:56Z",
-          "link": "https://www.dailymail.com/news/article-16366835/Russian-spies-staged-cyber-attack.html",
-          "citation": "(U) Martin Beckford. \"Russian spies have staged a cyber attack on Britain's energy sector for the first time, No10 admits.\" Dailymail.com, December 14, 2026. https://www.dailymail.com/news/article-16366835/Russian-spies-staged-cyber-attack.html. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Emily Bennett",
-          "title": "National health service investigates cyber attack",
-          "outlet": "Nine",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T03:36:46Z",
-          "link": "https://www.nine.com.au/australia-news/workforce-health-assessors-national-health-service-cyberattack-20261214-p61mas.html",
-          "citation": "(U) Emily Bennett. \"National health service investigates cyber attack.\" Nine, December 14, 2026. https://www.nine.com.au/australia-news/workforce-health-assessors-national-health-service-cyberattack-20261214-p61mas.html. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "TOI Tech Desk",
-          "title": "Microsoft cloud services disrupted across regions; company confirms outage; and says no evidence of cyberattack: Here's 'what happened' and more",
-          "outlet": "The Times of India",
-          "published": "December 14, 2026",
-          "publishedAt": "2026-12-14T03:09:23Z",
-          "link": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-cloud-services-disrupted-across-regions-company-confirms-outage-and-says-no-evidence-of-cyberattack-heres-what-happened-and-more/articleshow/136714303.cms",
-          "citation": "(U) TOI Tech Desk. \"Microsoft cloud services disrupted across regions; company confirms outage; and says no evidence of cyberattack: Here's 'what happened' and more.\" The Times of India, December 14, 2026. https://timesofindia.indiatimes.com/technology/tech-news/microsoft-cloud-services-disrupted-across-regions-company-confirms-outage-and-says-no-evidence-of-cyberattack-heres-what-happened-and-more/articleshow/136714303.cms. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
         }
       ]
     },
     {
       "query": "(Sabotage OR Vandalism OR Theft) AND (grid OR substation OR pipeline OR rail OR dam OR \"power line\" OR fiber OR copper)",
-      "count": 15,
+      "count": 13,
       "error": null,
       "articles": [
         {
@@ -1646,31 +1513,6 @@
           "ci_match_patterns": [
             "\\bespionage\\b"
           ]
-        },
-        {
-          "author": "LInus Effiong",
-          "title": "PINL reports fresh pipeline sabotage in Bayelsa communities",
-          "outlet": "The Punch",
-          "published": "December 5, 2026",
-          "publishedAt": "2026-12-05T10:05:36Z",
-          "link": "https://punchng.com/pinl-reports-fresh-pipeline-sabotage-in-bayelsa-communities/",
-          "citation": "(U) LInus Effiong. \"PINL reports fresh pipeline sabotage in Bayelsa communities.\" The Punch, December 5, 2026. https://punchng.com/pinl-reports-fresh-pipeline-sabotage-in-bayelsa-communities/. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bpipeline\\b",
-            "\\bsabotage\\b"
-          ]
-        },
-        {
-          "author": "James Bovard",
-          "title": "The Absurd U.S. Definition of Terrorism",
-          "outlet": "Lewrockwell.com",
-          "published": "December 5, 2026",
-          "publishedAt": "2026-12-05T05:01:00Z",
-          "link": "https://www.lewrockwell.com/2026/12/james-bovard/the-absurd-u-s-definition-of-terrorism/",
-          "citation": "(U) James Bovard. \"The Absurd U.S. Definition of Terrorism.\" Lewrockwell.com, December 5, 2026. https://www.lewrockwell.com/2026/12/james-bovard/the-absurd-u-s-definition-of-terrorism/. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bterroris(m|t|ts)\\b"
-          ]
         }
       ]
     },
@@ -1731,9 +1573,33 @@
     },
     {
       "query": "(Terrorism OR terrorist OR \"extremist group\") AND (plot OR arrested OR charged OR foiled OR bombing) NOT memorial NOT anniversary",
-      "count": 21,
+      "count": 20,
       "error": null,
       "articles": [
+        {
+          "author": "TT/Emma Löfgren",
+          "title": "Teen suspects face terrorism allegations over deadly school attack in Sweden",
+          "outlet": "The Local Sweden",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T13:24:50Z",
+          "link": "https://www.thelocal.se/20261215/teen-suspects-face-terrorism-allegations-over-deadly-school-attack-in-sweden",
+          "citation": "(U) TT/Emma Löfgren. \"Teen suspects face terrorism allegations over deadly school attack in Sweden.\" The Local Sweden, December 15, 2026. https://www.thelocal.se/20261215/teen-suspects-face-terrorism-allegations-over-deadly-school-attack-in-sweden. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
+        {
+          "author": "Bob Price",
+          "title": "11 Tren de Aragua Terrorists Indicted in Violent Texas-Based Sex-Trafficking Ring",
+          "outlet": "Breitbart News",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T13:20:55Z",
+          "link": "https://www.breitbart.com/border/2026/12/15/11-tren-de-aragua-terrorists-indicted-in-texas-in-violent-sex-trafficking-ring/",
+          "citation": "(U) Bob Price. \"11 Tren de Aragua Terrorists Indicted in Violent Texas-Based Sex-Trafficking Ring.\" Breitbart News, December 15, 2026. https://www.breitbart.com/border/2026/12/15/11-tren-de-aragua-terrorists-indicted-in-texas-in-violent-sex-trafficking-ring/. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bterroris(m|t|ts)\\b"
+          ]
+        },
         {
           "author": "Emma Bussey",
           "title": "ISIS terrorist tied to al-Baghdadi, 2019 Manbij bombing captured in major Syrian raid",
@@ -1953,42 +1819,6 @@
           "ci_match_patterns": [
             "\\bterroris(m|t|ts)\\b"
           ]
-        },
-        {
-          "author": "Samantha Max",
-          "title": "Luigi Mangione should get life sentence for crime akin to 'terrorism' prosecutors say",
-          "outlet": "Gothamist",
-          "published": "December 12, 2026",
-          "publishedAt": "2026-12-12T13:33:38Z",
-          "link": "https://gothamist.com/news/luigi-mangione-should-get-life-sentence-for-crime-akin-to-terrorism-prosecutors-say",
-          "citation": "(U) Samantha Max. \"Luigi Mangione should get life sentence for crime akin to 'terrorism' prosecutors say.\" Gothamist, December 12, 2026. https://gothamist.com/news/luigi-mangione-should-get-life-sentence-for-crime-akin-to-terrorism-prosecutors-say. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bterroris(m|t|ts)\\b"
-          ]
-        },
-        {
-          "author": "Rory Tingle",
-          "title": "How gangs of teenagers are spreading terror by 'bus bombing' and ambushing vehicles in town where woman died after being hit by concrete missile",
-          "outlet": "Dailymail.com",
-          "published": "December 12, 2026",
-          "publishedAt": "2026-12-12T01:38:01Z",
-          "link": "https://www.dailymail.com/news/article-16359323/How-gangs-teenagers-spreading-terror-bus-bombing-ambushing-vehicles-town-woman-died-hit-concrete-missile.html",
-          "citation": "(U) Rory Tingle. \"How gangs of teenagers are spreading terror by 'bus bombing' and ambushing vehicles in town where woman died after being hit by concrete missile.\" Dailymail.com, December 12, 2026. https://www.dailymail.com/news/article-16359323/How-gangs-teenagers-spreading-terror-bus-bombing-ambushing-vehicles-town-woman-died-hit-concrete-missile.html. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bbombing\\b"
-          ]
-        },
-        {
-          "author": "Francine Wolfisz",
-          "title": "Zelensky says military pensioner with ties to Russia was behind car bombing that killed Ukrainian general and is now in Belarus",
-          "outlet": "Dailymail.com",
-          "published": "December 11, 2026",
-          "publishedAt": "2026-12-11T23:30:59Z",
-          "link": "https://www.dailymail.com/news/article-16363867/Zelensky-military-pensioner-Russia-car-bombing-killed-general.html",
-          "citation": "(U) Francine Wolfisz. \"Zelensky says military pensioner with ties to Russia was behind car bombing that killed Ukrainian general and is now in Belarus.\" Dailymail.com, December 11, 2026. https://www.dailymail.com/news/article-16363867/Zelensky-military-pensioner-Russia-car-bombing-killed-general.html. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bbombing\\b"
-          ]
         }
       ]
     },
@@ -2154,7 +1984,7 @@
     },
     {
       "query": "(pipeline OR refinery OR LNG OR tanker OR \"oil port\") AND (attack OR strike OR sabotage OR drone OR missile)",
-      "count": 13,
+      "count": 10,
       "error": null,
       "articles": [
         {
@@ -2277,49 +2107,12 @@
           "ci_match_patterns": [
             "\\bpipeline\\b"
           ]
-        },
-        {
-          "author": "SAMY MAGDY Associated Press, AMIR VAHDAT Associated Press",
-          "title": "Houthis say Saudi strike killed 6 children, and other Mideast news",
-          "outlet": "Abcnews.com",
-          "published": "December 13, 2026",
-          "publishedAt": "2026-12-13T10:49:40Z",
-          "link": "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465",
-          "citation": "(U) SAMY MAGDY Associated Press, AMIR VAHDAT Associated Press. \"Houthis say Saudi strike killed 6 children, and other Mideast news.\" Abcnews.com, December 13, 2026. https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Juan Cole",
-          "title": "Houthi-Saudi War Heats up as Kingdom is struck 5 Times on Saturday",
-          "outlet": "Juancole.com",
-          "published": "December 13, 2026",
-          "publishedAt": "2026-12-13T05:15:04Z",
-          "link": "https://www.juancole.com/2026/12/houthi-kingdom-saturday.html",
-          "citation": "(U) Juan Cole. \"Houthi-Saudi War Heats up as Kingdom is struck 5 Times on Saturday.\" Juancole.com, December 13, 2026. https://www.juancole.com/2026/12/houthi-kingdom-saturday.html. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Israelnationalnews.com Staff",
-          "title": "Houthis claim attacks on Saudi port and key oil pipeline as fighting escalates",
-          "outlet": "Israelnationalnews.com",
-          "published": "December 13, 2026",
-          "publishedAt": "2026-12-13T00:00:10Z",
-          "link": "https://www.israelnationalnews.com/news/438485",
-          "citation": "(U) Israelnationalnews.com Staff. \"Houthis claim attacks on Saudi port and key oil pipeline as fighting escalates.\" Israelnationalnews.com, December 13, 2026. https://www.israelnationalnews.com/news/438485. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bpipeline\\b",
-            "\\bhouthi(s)?\\b"
-          ]
         }
       ]
     },
     {
       "query": "(ISIS OR \"Islamic State\" OR \"al-Qaeda\" OR \"al-Shabaab\" OR Houthi OR Houthis) AND (attack OR plot OR claimed OR drone OR missile)",
-      "count": 37,
+      "count": 33,
       "error": null,
       "articles": [
         {
@@ -2724,54 +2517,6 @@
             "\\bpipeline\\b",
             "\\bhouthi(s)?\\b"
           ]
-        },
-        {
-          "author": "AFP",
-          "title": "Yemeni authorities say 4 killed in Houthi strike on Aden coastguards",
-          "outlet": "Free Malaysia Today",
-          "published": "December 12, 2026",
-          "publishedAt": "2026-12-12T23:36:54Z",
-          "link": "https://www.freemalaysiatoday.com/category/world/2026/12/13/yemeni-authorities-say-4-killed-in-houthi-strike-on-aden-coastguards",
-          "citation": "(U) AFP. \"Yemeni authorities say 4 killed in Houthi strike on Aden coastguards.\" Free Malaysia Today, December 12, 2026. https://www.freemalaysiatoday.com/category/world/2026/12/13/yemeni-authorities-say-4-killed-in-houthi-strike-on-aden-coastguards. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Pranjal Pandey",
-          "title": "Yemen civil war escalates: Houthis strike Yemini coast guard HQ, 4 dead",
-          "outlet": "The Times of India",
-          "published": "December 12, 2026",
-          "publishedAt": "2026-12-12T17:54:18Z",
-          "link": "https://timesofindia.indiatimes.com/world/middle-east/yemen-civil-war-escalates-houthis-strike-yemini-coast-guard-hq-4-dead/articleshow/136687202.cms",
-          "citation": "(U) Pranjal Pandey. \"Yemen civil war escalates: Houthis strike Yemini coast guard HQ, 4 dead.\" The Times of India, December 12, 2026. https://timesofindia.indiatimes.com/world/middle-east/yemen-civil-war-escalates-houthis-strike-yemini-coast-guard-hq-4-dead/articleshow/136687202.cms. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Al Jazeera Staff",
-          "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
-          "outlet": "Al Jazeera English",
-          "published": "December 12, 2026",
-          "publishedAt": "2026-12-12T16:27:37Z",
-          "link": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities",
-          "citation": "(U) Al Jazeera Staff. \"Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities.\" Al Jazeera English, December 12, 2026. https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bdrone (attack|strike|incursion|sighting)\\b"
-          ]
-        },
-        {
-          "author": "RT",
-          "title": "Saudi crown prince to skip G20 summit over Houthi attacks – media",
-          "outlet": "Rt-english.com",
-          "published": "December 12, 2026",
-          "publishedAt": "2026-12-12T15:32:12Z",
-          "link": "https://rt-english.com/news/650066-saudi-crown-prince-to-skip/",
-          "citation": "(U) RT. \"Saudi crown prince to skip G20 summit over Houthi attacks – media.\" Rt-english.com, December 12, 2026. https://rt-english.com/news/650066-saudi-crown-prince-to-skip/. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
         }
       ]
     },
@@ -2832,9 +2577,33 @@
     },
     {
       "query": "\"Critical infrastructure\" AND (attack OR sabotage OR incident OR outage OR hack) NOT contract NOT loan",
-      "count": 34,
+      "count": 29,
       "error": null,
       "articles": [
+        {
+          "author": "PYMNTS",
+          "title": "DOJ Targets $400 Million Ransomware Network",
+          "outlet": "pymnts.com",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T13:47:16Z",
+          "link": "https://www.pymnts.com/cybersecurity/2026/doj-targets-400-million-ransomware-network/",
+          "citation": "(U) PYMNTS. \"DOJ Targets $400 Million Ransomware Network.\" pymnts.com, December 15, 2026. https://www.pymnts.com/cybersecurity/2026/doj-targets-400-million-ransomware-network/. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bransomware\\b"
+          ]
+        },
+        {
+          "author": "Chris Melore",
+          "title": "Microsoft issues chilling 60-day warning to Americans: 'We're living on borrowed time'",
+          "outlet": "Dailymail.com",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T13:28:58Z",
+          "link": "https://www.dailymail.com/sciencetech/article-16368325/microsoft-brad-smith-ai-cyberattack-warning.html",
+          "citation": "(U) Chris Melore. \"Microsoft issues chilling 60-day warning to Americans: 'We're living on borrowed time'.\" Dailymail.com, December 15, 2026. https://www.dailymail.com/sciencetech/article-16368325/microsoft-brad-smith-ai-cyberattack-warning.html. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
         {
           "author": "Cointelegraph by Nate Kostar",
           "title": "US disrupts Akira ransomware network following $3M USDT seizure",
@@ -3159,90 +2928,6 @@
           "ci_match_patterns": [
             "\\bcyber ?attack\\b"
           ]
-        },
-        {
-          "author": "Matthew Chapman",
-          "title": "Chaos erupts as cyberattack takes down critical state safety nets: NBC",
-          "outlet": "Raw Story",
-          "published": "December 10, 2026",
-          "publishedAt": "2026-12-10T13:21:47Z",
-          "link": "https://www.rawstory.com/cyberattack-new-critical-safety-report/",
-          "citation": "(U) Matthew Chapman. \"Chaos erupts as cyberattack takes down critical state safety nets: NBC.\" Raw Story, December 10, 2026. https://www.rawstory.com/cyberattack-new-critical-safety-report/. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Reuters",
-          "title": "Unemployment insurance websites down in several states after suspected cyberattack",
-          "outlet": "NBC News",
-          "published": "December 10, 2026",
-          "publishedAt": "2026-12-10T12:41:50Z",
-          "link": "https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867",
-          "citation": "(U) Reuters. \"Unemployment insurance websites down in several states after suspected cyberattack.\" NBC News, December 10, 2026. https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Wiliam Hunter",
-          "title": "Britain could be paralysed by an AI cyberattack in just seven MINUTES, Ministry of Defence's new technology chief warns",
-          "outlet": "Dailymail.com",
-          "published": "December 10, 2026",
-          "publishedAt": "2026-12-10T11:48:13Z",
-          "link": "https://www.dailymail.com/sciencetech/article-16359441/Britain-AI-cyberattack-seven-MINUTES.html",
-          "citation": "(U) Wiliam Hunter. \"Britain could be paralysed by an AI cyberattack in just seven MINUTES, Ministry of Defence's new technology chief warns.\" Dailymail.com, December 10, 2026. https://www.dailymail.com/sciencetech/article-16359441/Britain-AI-cyberattack-seven-MINUTES.html. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Reuters",
-          "title": "US unemployment insurance websites down in several states after suspected cyberattack",
-          "outlet": "BusinessLine",
-          "published": "December 10, 2026",
-          "publishedAt": "2026-12-10T05:45:37Z",
-          "link": "https://www.thehindubusinessline.com/news/world/us-unemployment-insurance-websites-down-in-several-states-after-suspected-cyberattack/article71798492.ece",
-          "citation": "(U) Reuters. \"US unemployment insurance websites down in several states after suspected cyberattack.\" BusinessLine, December 10, 2026. https://www.thehindubusinessline.com/news/world/us-unemployment-insurance-websites-down-in-several-states-after-suspected-cyberattack/article71798492.ece. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Reuters",
-          "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
-          "outlet": "CNBC",
-          "published": "December 10, 2026",
-          "publishedAt": "2026-12-10T05:02:28Z",
-          "link": "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html",
-          "citation": "(U) Reuters. \"Unemployment insurance websites down in several US states after suspected cyberattack.\" CNBC, December 10, 2026. https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "CNA Staff",
-          "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
-          "outlet": "CNA",
-          "published": "December 10, 2026",
-          "publishedAt": "2026-12-10T04:22:41Z",
-          "link": "https://www.channelnewsasia.com/business/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack-6671601",
-          "citation": "(U) CNA Staff. \"Unemployment insurance websites down in several US states after suspected cyberattack.\" CNA, December 10, 2026. https://www.channelnewsasia.com/business/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack-6671601. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "MIKE CORDER Associated Press",
-          "title": "Dutch police say Rotterdam hydrogen pipeline fire may have been started deliberately",
-          "outlet": "Abcnews.com",
-          "published": "December 9, 2026",
-          "publishedAt": "2026-12-09T21:12:32Z",
-          "link": "https://abcnews.com/International/wireStory/dutch-police-rotterdam-hydrogen-pipeline-fire-started-deliberately-138799708",
-          "citation": "(U) MIKE CORDER Associated Press. \"Dutch police say Rotterdam hydrogen pipeline fire may have been started deliberately.\" Abcnews.com, December 9, 2026. https://abcnews.com/International/wireStory/dutch-police-rotterdam-hydrogen-pipeline-fire-started-deliberately-138799708. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bpipeline\\b"
-          ]
         }
       ]
     },
@@ -3251,6 +2936,18 @@
       "count": 9,
       "error": null,
       "articles": [
+        {
+          "author": "Pierluigi Paganini",
+          "title": "EU Targets IRGC Cyber Unit Over Attacks on Supermarkets and Hydro Plants",
+          "outlet": "Securityaffairs.com",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T15:31:36Z",
+          "link": "https://securityaffairs.com/205629/cyber-warfare-2/eu-targets-irgc-cyber-unit-over-attacks-on-supermarkets-and-hydro-plants.html",
+          "citation": "(U) Pierluigi Paganini. \"EU Targets IRGC Cyber Unit Over Attacks on Supermarkets and Hydro Plants.\" Securityaffairs.com, December 15, 2026. https://securityaffairs.com/205629/cyber-warfare-2/eu-targets-irgc-cyber-unit-over-attacks-on-supermarkets-and-hydro-plants.html. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\birgc\\b"
+          ]
+        },
         {
           "author": "Michael",
           "title": "The Next Lehman Brothers? Principal Financial Group’s Customers Still Can’t Get Their Money 12 Days After A Devastating Cyberattack On December 2nd",
@@ -3345,19 +3042,6 @@
           "citation": "(U) Arshad Ahmed, Arunima Kar. \"‘Will die fighting’: Tribals in Indian border state protest Modi’s dam plan.\" Al Jazeera English, December 1, 2026. https://www.aljazeera.com/news/2026/12/1/will-die-fighting-tribals-in-indian-border-state-protest-modis-dam-plan. Accessed December 16, 2026.",
           "ci_match_patterns": [
             "\\bdam(s)?\\b"
-          ]
-        },
-        {
-          "author": "Pierluigi Paganini",
-          "title": "Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot",
-          "outlet": "Securityaffairs.com",
-          "published": "November 28, 2026",
-          "publishedAt": "2026-11-28T10:51:27Z",
-          "link": "https://securityaffairs.com/204166/cyber-crime/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot.html",
-          "citation": "(U) Pierluigi Paganini. \"Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot.\" Securityaffairs.com, November 28, 2026. https://securityaffairs.com/204166/cyber-crime/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot.html. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bwater (utility|treatment|system|plant|infrastructure|distribution)\\b",
-            "\\bransomware\\b"
           ]
         }
       ]
@@ -3960,9 +3644,21 @@
     },
     {
       "query": "(\"Iranian intelligence\" OR MOIS OR VEVAK OR \"IRGC\" OR \"Quds Force\" OR Quds) AND (charged OR plot OR arrest OR sabotage OR surveillance OR assassination)",
-      "count": 16,
+      "count": 14,
       "error": null,
       "articles": [
+        {
+          "author": "Pierluigi Paganini",
+          "title": "EU Targets IRGC Cyber Unit Over Attacks on Supermarkets and Hydro Plants",
+          "outlet": "Securityaffairs.com",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T15:31:36Z",
+          "link": "https://securityaffairs.com/205629/cyber-warfare-2/eu-targets-irgc-cyber-unit-over-attacks-on-supermarkets-and-hydro-plants.html",
+          "citation": "(U) Pierluigi Paganini. \"EU Targets IRGC Cyber Unit Over Attacks on Supermarkets and Hydro Plants.\" Securityaffairs.com, December 15, 2026. https://securityaffairs.com/205629/cyber-warfare-2/eu-targets-irgc-cyber-unit-over-attacks-on-supermarkets-and-hydro-plants.html. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\birgc\\b"
+          ]
+        },
         {
           "author": "AFP",
           "title": "EU sanctions Iranian state actors over supermarket fridge hacks",
@@ -4117,43 +3813,6 @@
           "citation": "(U) Yitz Goldberg. \"Khamenei orders Iranian intelligence overhaul after Israeli operations.\" Israelnationalnews.com, November 29, 2026. https://www.israelnationalnews.com/news/437397. Accessed December 16, 2026.",
           "ci_match_patterns": [
             "\\biranian intelligence\\b"
-          ]
-        },
-        {
-          "author": "Rory Tingle",
-          "title": "Moment RAF terror plot 'mastermind' is filmed directing Iran-backed arson attack on a London synagogue by video call from a warehouse in Iraq",
-          "outlet": "Dailymail.com",
-          "published": "November 27, 2026",
-          "publishedAt": "2026-11-27T14:19:40Z",
-          "link": "https://www.dailymail.com/news/article-16308655/Moment-Iranian-terror-plotters-direct-UK-arsonist.html",
-          "citation": "(U) Rory Tingle. \"Moment RAF terror plot 'mastermind' is filmed directing Iran-backed arson attack on a London synagogue by video call from a warehouse in Iraq.\" Dailymail.com, November 27, 2026. https://www.dailymail.com/news/article-16308655/Moment-Iranian-terror-plotters-direct-UK-arsonist.html. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\barson\\b"
-          ]
-        },
-        {
-          "author": "Emma Bussey",
-          "title": "Iran accuses Zelenskyy of 'false flag' Kuwait drone strike op to get Trump's attention",
-          "outlet": "Fox News",
-          "published": "November 26, 2026",
-          "publishedAt": "2026-11-26T23:19:59Z",
-          "link": "https://www.foxnews.com/world/iran-accuses-zelenskyy-false-flag-kuwait-drone-strike-op-get-trumps-attention",
-          "citation": "(U) Emma Bussey. \"Iran accuses Zelenskyy of 'false flag' Kuwait drone strike op to get Trump's attention.\" Fox News, November 26, 2026. https://www.foxnews.com/world/iran-accuses-zelenskyy-false-flag-kuwait-drone-strike-op-get-trumps-attention. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bdrone (attack|strike|incursion|sighting)\\b"
-          ]
-        },
-        {
-          "author": "Vijeta Uniyal",
-          "title": "Germany: Police Arrest Two Iran-Backed Terrorists Over Synagogue Bomb Plot",
-          "outlet": "Legalinsurrection.com",
-          "published": "November 26, 2026",
-          "publishedAt": "2026-11-26T23:00:19Z",
-          "link": "https://legalinsurrection.com/2026/11/germany-police-arrest-two-iran-backed-terrorists-over-synagogue-bomb-plot/",
-          "citation": "(U) Vijeta Uniyal. \"Germany: Police Arrest Two Iran-Backed Terrorists Over Synagogue Bomb Plot.\" Legalinsurrection.com, November 26, 2026. https://legalinsurrection.com/2026/11/germany-police-arrest-two-iran-backed-terrorists-over-synagogue-bomb-plot/. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bterroris(m|t|ts)\\b",
-            "\\b(charg(e|es|ed)|indictment|arrest(ed|s)?)\\b.*\\b(russian|china|chinese|iran|iranian)\\b.*\\b(plot|plots|assassination|murder)\\b"
           ]
         }
       ]

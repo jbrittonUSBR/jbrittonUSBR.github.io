@@ -1,20 +1,44 @@
 {
-  "pulled_at_utc": "2026-12-16T04:42:23Z",
+  "pulled_at_utc": "2026-12-16T11:01:36Z",
   "accessed": "December 16, 2026",
-  "filtered_at_utc": "2026-12-16T04:48:25Z",
+  "filtered_at_utc": "2026-12-16T11:07:22Z",
   "filter": "manual_title_review_terrorism_or_CI",
   "source_file": "newspull_merged.json",
-  "source_article_count": 2202,
+  "source_article_count": 2203,
   "article_count": 354,
-  "dropped_count": 1848,
+  "dropped_count": 1849,
   "term_count": 24,
   "note": "Title-only CI/terrorism screen. Transactional contract/award/market pieces excluded. Biztoc dropped.",
   "results": [
     {
       "query": "(Drone OR UAS OR UAV) AND (\"drone attack\" OR \"drone strike\" OR incursion OR \"hostile drone\" OR \"counter-UAS\" OR airport OR substation OR border OR port)",
-      "count": 14,
+      "count": 16,
       "error": null,
       "articles": [
+        {
+          "author": "SAMY MAGDY Associated Press",
+          "title": "Saudi Arabia intercepts a Houthi missile headed for Riyadh, and other Mideast news",
+          "outlet": "Abcnews.com",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T08:25:45Z",
+          "link": "https://abcnews.com/International/wireStory/saudi-arabia-intercepts-houthi-missile-headed-riyadh-mideast-138933086",
+          "citation": "(U) SAMY MAGDY Associated Press. \"Saudi Arabia intercepts a Houthi missile headed for Riyadh, and other Mideast news.\" Abcnews.com, December 15, 2026. https://abcnews.com/International/wireStory/saudi-arabia-intercepts-houthi-missile-headed-riyadh-mideast-138933086. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Mahima Sharma",
+          "title": "Saudi Arabia shoots down Houthi missile headed towards capital Riyadh",
+          "outlet": "The Times of India",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T08:04:42Z",
+          "link": "https://timesofindia.indiatimes.com/world/middle-east/saudi-arabia-shoots-down-houthi-missile-headed-towards-capital-riyadh/articleshow/136750895.cms",
+          "citation": "(U) Mahima Sharma. \"Saudi Arabia shoots down Houthi missile headed towards capital Riyadh.\" The Times of India, December 15, 2026. https://timesofindia.indiatimes.com/world/middle-east/saudi-arabia-shoots-down-houthi-missile-headed-towards-capital-riyadh/articleshow/136750895.cms. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
         {
           "author": "John Hayward",
           "title": "Trump Meets with Saudi Defense Chief as Houthi Attacks Continue",
@@ -188,7 +212,7 @@
     },
     {
       "query": "(Bombing OR explosion OR IED OR \"improvised explosive device\") AND (plot OR arrested OR detonat OR foiled OR blast OR VBIED)",
-      "count": 4,
+      "count": 2,
       "error": null,
       "articles": [
         {
@@ -211,30 +235,6 @@
           "publishedAt": "2026-12-14T18:11:00Z",
           "link": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-investigation-9.7460939",
           "citation": "(U) CBC News Staff. \"Sabotage not ruled out in deadly Serbian explosives factory blast.\" CBC News, December 14, 2026. https://www.cbc.ca/news/world/serbia-explosives-factory-blast-investigation-9.7460939. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bsabotage\\b"
-          ]
-        },
-        {
-          "author": "Breitbart London",
-          "title": "Serbian Authorities Consider Potential Sabotage Attack After Explosive Factory Destroyed in Enormous Blast",
-          "outlet": "Breitbart News",
-          "published": "December 13, 2026",
-          "publishedAt": "2026-12-13T12:35:53Z",
-          "link": "https://www.breitbart.com/europe/2026/12/13/serbian-authorities-consider-potential-sabotage-attack-after-explosive-factory-destroyed-in-enormous-blast/",
-          "citation": "(U) Breitbart London. \"Serbian Authorities Consider Potential Sabotage Attack After Explosive Factory Destroyed in Enormous Blast.\" Breitbart News, December 13, 2026. https://www.breitbart.com/europe/2026/12/13/serbian-authorities-consider-potential-sabotage-attack-after-explosive-factory-destroyed-in-enormous-blast/. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bsabotage\\b"
-          ]
-        },
-        {
-          "author": "Sam Lawley",
-          "title": "Serbia says probe into deadly blast will have 'no exceptions' as Russian ally refuses to rule out sabotage after 11 died and 1770 were injured including 20 Chinese workers",
-          "outlet": "Dailymail.com",
-          "published": "December 13, 2026",
-          "publishedAt": "2026-12-13T09:50:43Z",
-          "link": "https://www.dailymail.com/news/article-16365903/Serbia-deadly-blast-Russian-ally-sabotage-Chinese.html",
-          "citation": "(U) Sam Lawley. \"Serbia says probe into deadly blast will have 'no exceptions' as Russian ally refuses to rule out sabotage after 11 died and 1770 were injured including 20 Chinese workers.\" Dailymail.com, December 13, 2026. https://www.dailymail.com/news/article-16365903/Serbia-deadly-blast-Russian-ally-sabotage-Chinese.html. Accessed December 16, 2026.",
           "ci_match_patterns": [
             "\\bsabotage\\b"
           ]
@@ -358,7 +358,7 @@
     },
     {
       "query": "\"Active shooter\" OR \"mass shooting\" OR \"mass casualty incident\" OR \"armed assault\"",
-      "count": 13,
+      "count": 12,
       "error": null,
       "articles": [
         {
@@ -503,18 +503,6 @@
           "citation": "(U) Julie Chernov Hwang, Jacob Ware. \"Are These Nihilistic Young People ‘Terrorists’?.\" Foreign Policy, December 10, 2026. https://foreignpolicy.com/2026/12/10/true-crime-community-terrorist/. Accessed December 16, 2026.",
           "ci_match_patterns": [
             "\\bterroris(m|t|ts)\\b"
-          ]
-        },
-        {
-          "author": "David Ehl",
-          "title": "What part did ChatGPT play in Canadian mass shooting?",
-          "outlet": "DW (English)",
-          "published": "December 10, 2026",
-          "publishedAt": "2026-12-10T05:43:00Z",
-          "link": "https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856",
-          "citation": "(U) David Ehl. \"What part did ChatGPT play in Canadian mass shooting?.\" DW (English), December 10, 2026. https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bmass (casualty|shooting)\\b"
           ]
         }
       ]
@@ -1048,9 +1036,129 @@
     },
     {
       "query": "(Cyberattack OR SCADA OR \"Industrial Control Systems\") AND (hack OR ransomware OR breach OR sabotage OR outage OR \"water utility\" OR \"power grid\")",
-      "count": 32,
+      "count": 37,
       "error": null,
       "articles": [
+        {
+          "author": "Pierluigi Paganini",
+          "title": "New Zealand Police Seize Infrastructure in KAZU Ransomware Investigation",
+          "outlet": "Securityaffairs.com",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T09:17:10Z",
+          "link": "https://securityaffairs.com/205588/cyber-crime/new-zealand-police-seize-infrastructure-in-kazu-ransomware-investigation.html",
+          "citation": "(U) Pierluigi Paganini. \"New Zealand Police Seize Infrastructure in KAZU Ransomware Investigation.\" Securityaffairs.com, December 15, 2026. https://securityaffairs.com/205588/cyber-crime/new-zealand-police-seize-infrastructure-in-kazu-ransomware-investigation.html. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bransomware\\b"
+          ]
+        },
+        {
+          "author": "Daily Hodl Agent",
+          "title": "Payroll and Financial Systems Offline In Multiple US States After Cyberattack Hits Vendor",
+          "outlet": "The Daily Hodl",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T08:40:46Z",
+          "link": "https://dailyhodl.com/2026/12/15/payroll-and-financial-systems-offline-in-multiple-us-states-after-cyberattack-hits-vendor/",
+          "citation": "(U) Daily Hodl Agent. \"Payroll and Financial Systems Offline In Multiple US States After Cyberattack Hits Vendor.\" The Daily Hodl, December 15, 2026. https://dailyhodl.com/2026/12/15/payroll-and-financial-systems-offline-in-multiple-us-states-after-cyberattack-hits-vendor/. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Associated Press",
+          "title": "Cyberattack leaves shelves empty and halts online shopping at Australia’s Woolworths grocery stores",
+          "outlet": "New York Post",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T07:42:37Z",
+          "link": "https://nypost.com/2026/12/15/world-news/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+          "citation": "(U) Associated Press. \"Cyberattack leaves shelves empty and halts online shopping at Australia’s Woolworths grocery stores.\" New York Post, December 15, 2026. https://nypost.com/2026/12/15/world-news/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "CHARLOTTE GRAHAM-MCLAY Associated Press",
+          "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+          "outlet": "Abcnews.com",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T07:15:48Z",
+          "link": "https://abcnews.com/International/wireStory/cyberattack-leaves-shelves-empty-halts-online-shopping-australias-138931969",
+          "citation": "(U) CHARLOTTE GRAHAM-MCLAY Associated Press. \"Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores.\" Abcnews.com, December 15, 2026. https://abcnews.com/International/wireStory/cyberattack-leaves-shelves-empty-halts-online-shopping-australias-138931969. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "CHARLOTTE GRAHAM-MCLAY Associated Press",
+          "title": "Cyberattack leaves shelves empty, halts online shopping at Australia's Woolworths",
+          "outlet": "Abcnews.com",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T07:15:13Z",
+          "link": "https://abcnews.com/Technology/wireStory/cyberattack-leaves-shelves-empty-halts-online-shopping-australias-138931971",
+          "citation": "(U) CHARLOTTE GRAHAM-MCLAY Associated Press. \"Cyberattack leaves shelves empty, halts online shopping at Australia's Woolworths.\" Abcnews.com, December 15, 2026. https://abcnews.com/Technology/wireStory/cyberattack-leaves-shelves-empty-halts-online-shopping-australias-138931971. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Mahima Sharma",
+          "title": "Empty shelves, online shopping halted: Cyberattack disrupts stores across Australia",
+          "outlet": "The Times of India",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T07:06:22Z",
+          "link": "https://timesofindia.indiatimes.com/world/rest-of-world/empty-shelves-online-shopping-halted-cyberattack-disrupts-stores-across-australia/articleshow/136749262.cms",
+          "citation": "(U) Mahima Sharma. \"Empty shelves, online shopping halted: Cyberattack disrupts stores across Australia.\" The Times of India, December 15, 2026. https://timesofindia.indiatimes.com/world/rest-of-world/empty-shelves-online-shopping-halted-cyberattack-disrupts-stores-across-australia/articleshow/136749262.cms. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "BleepingComputer Staff",
+          "title": "Ransomware (OBOL)",
+          "outlet": "BleepingComputer",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T06:37:11Z",
+          "link": "https://www.bleepingcomputer.com/forums/t/820585/ransomware-obol/",
+          "citation": "(U) BleepingComputer Staff. \"Ransomware (OBOL).\" BleepingComputer, December 15, 2026. https://www.bleepingcomputer.com/forums/t/820585/ransomware-obol/. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bransomware\\b"
+          ]
+        },
+        {
+          "author": "OS-Informatik",
+          "title": "OBOL ransomware",
+          "outlet": "BleepingComputer",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T06:37:11Z",
+          "link": "https://www.bleepingcomputer.com/forums/t/820585/obol-ransomware/",
+          "citation": "(U) OS-Informatik. \"OBOL ransomware.\" BleepingComputer, December 15, 2026. https://www.bleepingcomputer.com/forums/t/820585/obol-ransomware/. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bransomware\\b"
+          ]
+        },
+        {
+          "author": "Charlotte Graham-mclay",
+          "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+          "outlet": "WDIV ClickOnDetroit",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T06:13:01Z",
+          "link": "https://www.clickondetroit.com/business/2026/12/15/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+          "citation": "(U) Charlotte Graham-mclay. \"Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores.\" WDIV ClickOnDetroit, December 15, 2026. https://www.clickondetroit.com/business/2026/12/15/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Google News Staff",
+          "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores - AP News",
+          "outlet": "Google News",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T05:31:00Z",
+          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEJaS0EyX0UzNTlyUU1nc09KZHJ4akF6b0FuTFlPR3JQTkM2d3J2WkpHTkZEOTNMcjRzN19uUGp2MkJHMjZRM1AzSlljM05lSHRlSGVGVWt0MHQ0MjNya0FpalhOclhjSXNfSjJ4WkpzS3JkUkExLTlpWkRMd2pIamZjTk1QNS1rNk9QaWQyWFdYNy1QRWp5aDNuUmhveDJ4a0NlZ204M2ZobWRqa2VxNWp2bF9JUTlES2tjV1AtX24?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9yA8x7hUHtEee2JnImL-myZl29hXvVagx9hj8sSRkpa2vTN2XPWgP8uYfVaVsrSJRVC56ZkCPAIR6ArBOd6_R9_-4gB8hGb",
+          "citation": "(U) Google News Staff. \"Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores - AP News.\" Google News, December 15, 2026. https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEJaS0EyX0UzNTlyUU1nc09KZHJ4akF6b0FuTFlPR3JQTkM2d3J2WkpHTkZEOTNMcjRzN19uUGp2MkJHMjZRM1AzSlljM05lSHRlSGVGVWt0MHQ0MjNya0FpalhOclhjSXNfSjJ4WkpzS3JkUkExLTlpWkRMd2pIamZjTk1QNS1rNk9QaWQyWFdYNy1QRWp5aDNuUmhveDJ4a0NlZ204M2ZobWRqa2VxNWp2bF9JUTlES2tjV1AtX24?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9yA8x7hUHtEee2JnImL-myZl29hXvVagx9hj8sSRkpa2vTN2XPWgP8uYfVaVsrSJRVC56ZkCPAIR6ArBOd6_R9_-4gB8hGb. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
         {
           "author": "Madeline Berg",
           "title": "Principal's 401(k) outage has lasted almost two weeks. Cybersecurity pros say that's the new normal.",
@@ -1375,66 +1483,6 @@
           "ci_match_patterns": [
             "\\bcyber ?attack\\b"
           ]
-        },
-        {
-          "author": "Renju Jose",
-          "title": "Australian prime minister calls for human control of AI after cyberattack costs Woolworths $180m",
-          "outlet": "The Irish Times",
-          "published": "December 13, 2026",
-          "publishedAt": "2026-12-13T23:57:47Z",
-          "link": "https://www.irishtimes.com/world/australia/2026/12/13/australian-pm-calls-for-human-control-of-ai-after-woolworths-takes-180m-hit-from-cyberattack/",
-          "citation": "(U) Renju Jose. \"Australian prime minister calls for human control of AI after cyberattack costs Woolworths $180m.\" The Irish Times, December 13, 2026. https://www.irishtimes.com/world/australia/2026/12/13/australian-pm-calls-for-human-control-of-ai-after-woolworths-takes-180m-hit-from-cyberattack/. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "TOI Tech Desk",
-          "title": "As fears of cyber attacks on banks, power and water plants and other critical infrastructure brought top execs from JPMorgan Chase, Goldman Sachs and other companies to White House; IBM CEO sees them as a worry, but not as …",
-          "outlet": "The Times of India",
-          "published": "December 13, 2026",
-          "publishedAt": "2026-12-13T09:51:02Z",
-          "link": "https://timesofindia.indiatimes.com/technology/tech-news/as-fears-of-cyber-attacks-on-banks-power-and-water-plants-and-other-critical-infrastructure-brought-top-execs-from-jpmorgan-chase-goldman-sachs-and-other-companies-to-white-house-ibm-ceo-sees-them-as-a-worry-but-not-as-/articleshow/136698366.cms",
-          "citation": "(U) TOI Tech Desk. \"As fears of cyber attacks on banks, power and water plants and other critical infrastructure brought top execs from JPMorgan Chase, Goldman Sachs and other companies to White House; IBM CEO sees them as a worry, but not as ….\" The Times of India, December 13, 2026. https://timesofindia.indiatimes.com/technology/tech-news/as-fears-of-cyber-attacks-on-banks-power-and-water-plants-and-other-critical-infrastructure-brought-top-execs-from-jpmorgan-chase-goldman-sachs-and-other-companies-to-white-house-ibm-ceo-sees-them-as-a-worry-but-not-as-/articleshow/136698366.cms. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcritical infrastructure\\b"
-          ]
-        },
-        {
-          "author": "Israelnationalnews.com Staff",
-          "title": "Britain's nuclear research agency hit by cyberattack",
-          "outlet": "Israelnationalnews.com",
-          "published": "December 13, 2026",
-          "publishedAt": "2026-12-13T03:48:10Z",
-          "link": "https://www.israelnationalnews.com/flashes/700196",
-          "citation": "(U) Israelnationalnews.com Staff. \"Britain's nuclear research agency hit by cyberattack.\" Israelnationalnews.com, December 13, 2026. https://www.israelnationalnews.com/flashes/700196. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "Israelnationalnews.com Staff",
-          "title": "Britain's nuclear research agency hit by cyberattack",
-          "outlet": "Israelnationalnews.com",
-          "published": "December 13, 2026",
-          "publishedAt": "2026-12-13T03:48:09Z",
-          "link": "https://www.israelnationalnews.com/news/438490",
-          "citation": "(U) Israelnationalnews.com Staff. \"Britain's nuclear research agency hit by cyberattack.\" Israelnationalnews.com, December 13, 2026. https://www.israelnationalnews.com/news/438490. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
-          "author": "ABC News (AU) Staff",
-          "title": "Cyberattack took major UK retailer's services offline for weeks in 2025",
-          "outlet": "ABC News (AU)",
-          "published": "December 13, 2026",
-          "publishedAt": "2026-12-13T03:02:38Z",
-          "link": "https://www.abc.net.au/news/2026-12-13/marks-spencer-hack-downed-services-for-weeks/107483874",
-          "citation": "(U) ABC News (AU) Staff. \"Cyberattack took major UK retailer's services offline for weeks in 2025.\" ABC News (AU), December 13, 2026. https://www.abc.net.au/news/2026-12-13/marks-spencer-hack-downed-services-for-weeks/107483874. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
         }
       ]
     },
@@ -1683,7 +1731,7 @@
     },
     {
       "query": "(Terrorism OR terrorist OR \"extremist group\") AND (plot OR arrested OR charged OR foiled OR bombing) NOT memorial NOT anniversary",
-      "count": 23,
+      "count": 21,
       "error": null,
       "articles": [
         {
@@ -1941,30 +1989,6 @@
           "ci_match_patterns": [
             "\\bbombing\\b"
           ]
-        },
-        {
-          "author": "Emma Bussey",
-          "title": "Russia strike unfolds amid Fox News interview after Kyiv car bomb: 'Explosions behind me'",
-          "outlet": "Fox News",
-          "published": "December 11, 2026",
-          "publishedAt": "2026-12-11T20:36:30Z",
-          "link": "https://www.foxnews.com/world/russia-strike-unfolds-fox-news-interview-kyiv-car-bomb-explosions-behind-me",
-          "citation": "(U) Emma Bussey. \"Russia strike unfolds amid Fox News interview after Kyiv car bomb: 'Explosions behind me'.\" Fox News, December 11, 2026. https://www.foxnews.com/world/russia-strike-unfolds-fox-news-interview-kyiv-car-bomb-explosions-behind-me. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bcar bomb\\b"
-          ]
-        },
-        {
-          "author": "Christian K. Caruzo",
-          "title": "Colombia Arrests Four Linked to Failed Drone Attack Against President de la Espriella",
-          "outlet": "Breitbart News",
-          "published": "December 11, 2026",
-          "publishedAt": "2026-12-11T19:47:09Z",
-          "link": "https://www.breitbart.com/latin-america/2026/12/11/colombia-arrests-four-individuals-linked-to-failed-drone-attack-against-president-de-la-espriella/",
-          "citation": "(U) Christian K. Caruzo. \"Colombia Arrests Four Linked to Failed Drone Attack Against President de la Espriella.\" Breitbart News, December 11, 2026. https://www.breitbart.com/latin-america/2026/12/11/colombia-arrests-four-individuals-linked-to-failed-drone-attack-against-president-de-la-espriella/. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bdrone (attack|strike|incursion|sighting)\\b"
-          ]
         }
       ]
     },
@@ -2025,7 +2049,7 @@
     },
     {
       "query": "\"Emerging threats\" AND (infrastructure OR drone OR cyber OR terrorism OR \"data center\")",
-      "count": 9,
+      "count": 8,
       "error": null,
       "articles": [
         {
@@ -2125,18 +2149,6 @@
           "ci_match_patterns": [
             "\\bcritical infrastructure\\b"
           ]
-        },
-        {
-          "author": "TNN",
-          "title": "No space for criminals, terrorists in UP, no compromise on nat’l security: Yogi",
-          "outlet": "The Times of India",
-          "published": "November 18, 2026",
-          "publishedAt": "2026-11-18T18:03:07Z",
-          "link": "https://timesofindia.indiatimes.com/city/lucknow/no-space-for-criminals-terrorists-in-up-no-compromise-on-natl-security-yogi/articleshow/135969285.cms",
-          "citation": "(U) TNN. \"No space for criminals, terrorists in UP, no compromise on nat’l security: Yogi.\" The Times of India, November 18, 2026. https://timesofindia.indiatimes.com/city/lucknow/no-space-for-criminals-terrorists-in-up-no-compromise-on-natl-security-yogi/articleshow/135969285.cms. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bterroris(m|t|ts)\\b"
-          ]
         }
       ]
     },
@@ -2145,6 +2157,30 @@
       "count": 13,
       "error": null,
       "articles": [
+        {
+          "author": "SAMY MAGDY Associated Press",
+          "title": "Saudi Arabia intercepts a Houthi missile headed for Riyadh, and other Mideast news",
+          "outlet": "Abcnews.com",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T08:25:45Z",
+          "link": "https://abcnews.com/International/wireStory/saudi-arabia-intercepts-houthi-missile-headed-riyadh-mideast-138933086",
+          "citation": "(U) SAMY MAGDY Associated Press. \"Saudi Arabia intercepts a Houthi missile headed for Riyadh, and other Mideast news.\" Abcnews.com, December 15, 2026. https://abcnews.com/International/wireStory/saudi-arabia-intercepts-houthi-missile-headed-riyadh-mideast-138933086. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Mahima Sharma",
+          "title": "Saudi Arabia shoots down Houthi missile headed towards capital Riyadh",
+          "outlet": "The Times of India",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T08:04:42Z",
+          "link": "https://timesofindia.indiatimes.com/world/middle-east/saudi-arabia-shoots-down-houthi-missile-headed-towards-capital-riyadh/articleshow/136750895.cms",
+          "citation": "(U) Mahima Sharma. \"Saudi Arabia shoots down Houthi missile headed towards capital Riyadh.\" The Times of India, December 15, 2026. https://timesofindia.indiatimes.com/world/middle-east/saudi-arabia-shoots-down-houthi-missile-headed-towards-capital-riyadh/articleshow/136750895.cms. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
         {
           "author": "Liam Akiba Wright",
           "title": "Houthis claim attack on Saudi Arabia’s Hormuz bypass. Here’s why Yanbu matters",
@@ -2278,38 +2314,38 @@
             "\\bpipeline\\b",
             "\\bhouthi(s)?\\b"
           ]
-        },
-        {
-          "author": "Al Jazeera Staff",
-          "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
-          "outlet": "Al Jazeera English",
-          "published": "December 12, 2026",
-          "publishedAt": "2026-12-12T16:27:37Z",
-          "link": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities",
-          "citation": "(U) Al Jazeera Staff. \"Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities.\" Al Jazeera English, December 12, 2026. https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bdrone (attack|strike|incursion|sighting)\\b"
-          ]
-        },
-        {
-          "author": "Anthony Will",
-          "title": "Serbia Explosives Factory Blasts Kill 11, Injure Over 1,600 Near Belgrade As Sabotage Is Not Ruled Out",
-          "outlet": "Ibtimes.com.au",
-          "published": "December 12, 2026",
-          "publishedAt": "2026-12-12T13:38:33Z",
-          "link": "https://www.ibtimes.com.au/serbia-baric-explosives-factory-blasts-1880357",
-          "citation": "(U) Anthony Will. \"Serbia Explosives Factory Blasts Kill 11, Injure Over 1,600 Near Belgrade As Sabotage Is Not Ruled Out.\" Ibtimes.com.au, December 12, 2026. https://www.ibtimes.com.au/serbia-baric-explosives-factory-blasts-1880357. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bsabotage\\b"
-          ]
         }
       ]
     },
     {
       "query": "(ISIS OR \"Islamic State\" OR \"al-Qaeda\" OR \"al-Shabaab\" OR Houthi OR Houthis) AND (attack OR plot OR claimed OR drone OR missile)",
-      "count": 39,
+      "count": 37,
       "error": null,
       "articles": [
+        {
+          "author": "SAMY MAGDY Associated Press",
+          "title": "Saudi Arabia intercepts a Houthi missile headed for Riyadh, and other Mideast news",
+          "outlet": "Abcnews.com",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T08:25:45Z",
+          "link": "https://abcnews.com/International/wireStory/saudi-arabia-intercepts-houthi-missile-headed-riyadh-mideast-138933086",
+          "citation": "(U) SAMY MAGDY Associated Press. \"Saudi Arabia intercepts a Houthi missile headed for Riyadh, and other Mideast news.\" Abcnews.com, December 15, 2026. https://abcnews.com/International/wireStory/saudi-arabia-intercepts-houthi-missile-headed-riyadh-mideast-138933086. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
+        {
+          "author": "Mahima Sharma",
+          "title": "Saudi Arabia shoots down Houthi missile headed towards capital Riyadh",
+          "outlet": "The Times of India",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T08:04:42Z",
+          "link": "https://timesofindia.indiatimes.com/world/middle-east/saudi-arabia-shoots-down-houthi-missile-headed-towards-capital-riyadh/articleshow/136750895.cms",
+          "citation": "(U) Mahima Sharma. \"Saudi Arabia shoots down Houthi missile headed towards capital Riyadh.\" The Times of India, December 15, 2026. https://timesofindia.indiatimes.com/world/middle-east/saudi-arabia-shoots-down-houthi-missile-headed-towards-capital-riyadh/articleshow/136750895.cms. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bhouthi(s)?\\b"
+          ]
+        },
         {
           "author": "Emma Bussey",
           "title": "ISIS terrorist tied to al-Baghdadi, 2019 Manbij bombing captured in major Syrian raid",
@@ -2702,18 +2738,6 @@
           ]
         },
         {
-          "author": "Google News Staff",
-          "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen - France 24",
-          "outlet": "Google News",
-          "published": "December 12, 2026",
-          "publishedAt": "2026-12-12T21:59:37Z",
-          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzdlakhfMDlIcC03Rml6NnhzYVkwaHZDNkYtbGtTSDFpU2hrcjRWaUZLLTJWZHoxZW1oa2pMXzVjMnJYU1JrdWowcnc0R3JxN1FRR2dWd29VVFo3NElVSmJic2JUQUl2MF9ldWxLRE9iV3Q3ZGQ0ZWVicVRteEZOaFRPWjZzS2l5b3FsMXlPWkdhT0NFWTB4NW5OS1A2eUYwQW5oVXlfakxRaG15S1E?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jB-ipDVkvr69VqwvzW3Gvr0GIPRuT2Z8R0furRbdiKyd_vOTJ5gbv4L4JFf2himCAIZqlsd1FJJAQfDV4aD7BydEWWxykzg",
-          "citation": "(U) Google News Staff. \"Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen - France 24.\" Google News, December 12, 2026. https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzdlakhfMDlIcC03Rml6NnhzYVkwaHZDNkYtbGtTSDFpU2hrcjRWaUZLLTJWZHoxZW1oa2pMXzVjMnJYU1JrdWowcnc0R3JxN1FRR2dWd29VVFo3NElVSmJic2JUQUl2MF9ldWxLRE9iV3Q3ZGQ0ZWVicVRteEZOaFRPWjZzS2l5b3FsMXlPWkdhT0NFWTB4NW5OS1A2eUYwQW5oVXlfakxRaG15S1E?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jB-ipDVkvr69VqwvzW3Gvr0GIPRuT2Z8R0furRbdiKyd_vOTJ5gbv4L4JFf2himCAIZqlsd1FJJAQfDV4aD7BydEWWxykzg. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
           "author": "Pranjal Pandey",
           "title": "Yemen civil war escalates: Houthis strike Yemini coast guard HQ, 4 dead",
           "outlet": "The Times of India",
@@ -2745,42 +2769,6 @@
           "publishedAt": "2026-12-12T15:32:12Z",
           "link": "https://rt-english.com/news/650066-saudi-crown-prince-to-skip/",
           "citation": "(U) RT. \"Saudi crown prince to skip G20 summit over Houthi attacks – media.\" Rt-english.com, December 12, 2026. https://rt-english.com/news/650066-saudi-crown-prince-to-skip/. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Pranjal Pandey",
-          "title": "Bombed behind bars: Houthis claim over 50 killed in Saudi airstrike on prison",
-          "outlet": "The Times of India",
-          "published": "December 12, 2026",
-          "publishedAt": "2026-12-12T11:01:28Z",
-          "link": "https://timesofindia.indiatimes.com/world/middle-east/bombed-behind-bars-houthis-claim-over-50-killed-in-saudi-airstrike-on-prison/articleshow/136678572.cms",
-          "citation": "(U) Pranjal Pandey. \"Bombed behind bars: Houthis claim over 50 killed in Saudi airstrike on prison.\" The Times of India, December 12, 2026. https://timesofindia.indiatimes.com/world/middle-east/bombed-behind-bars-houthis-claim-over-50-killed-in-saudi-airstrike-on-prison/articleshow/136678572.cms. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Nils Adler",
-          "title": "Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?",
-          "outlet": "Al Jazeera English",
-          "published": "December 12, 2026",
-          "publishedAt": "2026-12-12T09:13:31Z",
-          "link": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city",
-          "citation": "(U) Nils Adler. \"Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?.\" Al Jazeera English, December 12, 2026. https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city. Accessed December 16, 2026.",
-          "ci_match_patterns": [
-            "\\bhouthi(s)?\\b"
-          ]
-        },
-        {
-          "author": "Chris Brown",
-          "title": "Why Saudi Arabia is struggling to stop Houthi drones from hitting Riyadh's skyline",
-          "outlet": "CBC News",
-          "published": "December 12, 2026",
-          "publishedAt": "2026-12-12T09:00:00Z",
-          "link": "https://www.cbc.ca/news/world/houthi-attacks-saudi-arabia-riyadh-skyscrapers-9.7457627",
-          "citation": "(U) Chris Brown. \"Why Saudi Arabia is struggling to stop Houthi drones from hitting Riyadh's skyline.\" CBC News, December 12, 2026. https://www.cbc.ca/news/world/houthi-attacks-saudi-arabia-riyadh-skyscrapers-9.7457627. Accessed December 16, 2026.",
           "ci_match_patterns": [
             "\\bhouthi(s)?\\b"
           ]
@@ -4339,9 +4327,21 @@
     },
     {
       "query": "\"Supply chain\" AND (compromise OR breach OR poisoned OR \"software supply\")",
-      "count": 10,
+      "count": 11,
       "error": null,
       "articles": [
+        {
+          "author": "Pierluigi Paganini",
+          "title": "AI-Assisted Supply Chain Attack Hits Hundreds of Organizations Through DEUTZ Software",
+          "outlet": "Securityaffairs.com",
+          "published": "December 15, 2026",
+          "publishedAt": "2026-12-15T08:29:01Z",
+          "link": "https://securityaffairs.com/205569/ai/ai-assisted-supply-chain-attack-hits-hundreds-of-organizations-through-deutz-software.html",
+          "citation": "(U) Pierluigi Paganini. \"AI-Assisted Supply Chain Attack Hits Hundreds of Organizations Through DEUTZ Software.\" Securityaffairs.com, December 15, 2026. https://securityaffairs.com/205569/ai/ai-assisted-supply-chain-attack-hits-hundreds-of-organizations-through-deutz-software.html. Accessed December 16, 2026.",
+          "ci_match_patterns": [
+            "\\bsupply[- ]chain (compromise|breach|attack|poison)\\b"
+          ]
+        },
         {
           "author": "Microsoft Security Research, Suriyaraj Natarajan, Geoff McDonald, Caroline Royster",
           "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",

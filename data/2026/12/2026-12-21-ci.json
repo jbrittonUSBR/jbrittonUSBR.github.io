@@ -1,12 +1,12 @@
 {
-  "pulled_at_utc": "2026-12-21T15:58:35Z",
+  "pulled_at_utc": "2026-12-21T19:44:42Z",
   "accessed": "December 21, 2026",
-  "filtered_at_utc": "2026-12-21T16:04:18Z",
+  "filtered_at_utc": "2026-12-21T19:50:17Z",
   "filter": "manual_title_review_terrorism_or_CI",
   "source_file": "newspull_merged.json",
   "source_article_count": 2254,
-  "article_count": 331,
-  "dropped_count": 1923,
+  "article_count": 337,
+  "dropped_count": 1917,
   "term_count": 24,
   "note": "Title-only CI/terrorism screen. Transactional contract/award/market pieces excluded. Biztoc dropped.",
   "results": [
@@ -188,9 +188,21 @@
     },
     {
       "query": "(Bombing OR explosion OR IED OR \"improvised explosive device\") AND (plot OR arrested OR detonat OR foiled OR blast OR VBIED)",
-      "count": 7,
+      "count": 8,
       "error": null,
       "articles": [
+        {
+          "author": "ABC News (AU) Staff",
+          "title": "Deadly car explosion in Iran labelled 'targeted assassination'",
+          "outlet": "ABC News (AU)",
+          "published": "December 20, 2026",
+          "publishedAt": "2026-12-20T19:02:13Z",
+          "link": "https://www.abc.net.au/news/2026-12-21/iran-targeted-assassination-car-explosion/107522346",
+          "citation": "(U) ABC News (AU) Staff. \"Deadly car explosion in Iran labelled 'targeted assassination'.\" ABC News (AU), December 20, 2026. https://www.abc.net.au/news/2026-12-21/iran-targeted-assassination-car-explosion/107522346. Accessed December 21, 2026.",
+          "ci_match_patterns": [
+            "\\bassassination\\b"
+          ]
+        },
         {
           "author": "Al Jazeera Staff",
           "title": "Explosion near Tehran kills two in suspected assassination",
@@ -1006,9 +1018,21 @@
     },
     {
       "query": "(CBRN OR chemical OR biological OR radiological OR nuclear) AND (weapon OR plot OR attack OR seized OR ricin OR \"dirty bomb\")",
-      "count": 3,
+      "count": 4,
       "error": null,
       "articles": [
+        {
+          "author": "ABC News (AU) Staff",
+          "title": "Deadly car explosion in Iran labelled 'targeted assassination'",
+          "outlet": "ABC News (AU)",
+          "published": "December 20, 2026",
+          "publishedAt": "2026-12-20T19:02:13Z",
+          "link": "https://www.abc.net.au/news/2026-12-21/iran-targeted-assassination-car-explosion/107522346",
+          "citation": "(U) ABC News (AU) Staff. \"Deadly car explosion in Iran labelled 'targeted assassination'.\" ABC News (AU), December 20, 2026. https://www.abc.net.au/news/2026-12-21/iran-targeted-assassination-car-explosion/107522346. Accessed December 21, 2026.",
+          "ci_match_patterns": [
+            "\\bassassination\\b"
+          ]
+        },
         {
           "author": "Help Net Security Staff",
           "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
@@ -1049,9 +1073,33 @@
     },
     {
       "query": "(Cyberattack OR SCADA OR \"Industrial Control Systems\") AND (hack OR ransomware OR breach OR sabotage OR outage OR \"water utility\" OR \"power grid\")",
-      "count": 33,
+      "count": 35,
       "error": null,
       "articles": [
+        {
+          "author": "First Alert 6 Staff Reports",
+          "title": "Officials continue to work on service restoration",
+          "outlet": "WOWT",
+          "published": "December 20, 2026",
+          "publishedAt": "2026-12-20T19:43:22Z",
+          "link": "https://www.wowt.com/2026/12/20/omaha-douglas-county-cyberattack-officials-continue-work-service-restoration/",
+          "citation": "(U) First Alert 6 Staff Reports. \"Officials continue to work on service restoration.\" WOWT, December 20, 2026. https://www.wowt.com/2026/12/20/omaha-douglas-county-cyberattack-officials-continue-work-service-restoration/. Accessed December 21, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Benjamin Lopez Steven",
+          "title": "Feds, bank representatives assuring Canadians on money security after cyberattack warnings",
+          "outlet": "CBC News",
+          "published": "December 20, 2026",
+          "publishedAt": "2026-12-20T16:26:03Z",
+          "link": "https://www.cbc.ca/news/politics/canada-bank-security-cyberattack-finance-minister-champagne-9.7469533",
+          "citation": "(U) Benjamin Lopez Steven. \"Feds, bank representatives assuring Canadians on money security after cyberattack warnings.\" CBC News, December 20, 2026. https://www.cbc.ca/news/politics/canada-bank-security-cyberattack-finance-minister-champagne-9.7469533. Accessed December 21, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
         {
           "author": "Help Net Security Staff",
           "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
@@ -1089,18 +1137,6 @@
           ]
         },
         {
-          "author": "Tyler Durden",
-          "title": "US Intel Reportedly Blames Russia For Serbian TNT Plant Blast As Ukraine War Spillover Fears Mount",
-          "outlet": "Zerohedge.com",
-          "published": "December 20, 2026",
-          "publishedAt": "2026-12-20T06:00:00Z",
-          "link": "https://www.zerohedge.com/geopolitical/cyberattack-hitting-polands-energy-giant-mysterious-explosions-eu-defense-plans-has",
-          "citation": "(U) Tyler Durden. \"US Intel Reportedly Blames Russia For Serbian TNT Plant Blast As Ukraine War Spillover Fears Mount.\" Zerohedge.com, December 20, 2026. https://www.zerohedge.com/geopolitical/cyberattack-hitting-polands-energy-giant-mysterious-explosions-eu-defense-plans-has. Accessed December 21, 2026.",
-          "ci_match_patterns": [
-            "\\bcyber ?attack\\b"
-          ]
-        },
-        {
           "author": "Douglas Harrington",
           "title": "Canada’s Intelligence Agency Issues Preparedness Checklist Citing Cyberattack Threat Within Two Years",
           "outlet": "Naturalnews.com",
@@ -1108,6 +1144,18 @@
           "publishedAt": "2026-12-20T06:00:00Z",
           "link": "https://www.naturalnews.com/2026-12-20-canada-intelligence-agency-issues-preparedness-checklist.html",
           "citation": "(U) Douglas Harrington. \"Canada’s Intelligence Agency Issues Preparedness Checklist Citing Cyberattack Threat Within Two Years.\" Naturalnews.com, December 20, 2026. https://www.naturalnews.com/2026-12-20-canada-intelligence-agency-issues-preparedness-checklist.html. Accessed December 21, 2026.",
+          "ci_match_patterns": [
+            "\\bcyber ?attack\\b"
+          ]
+        },
+        {
+          "author": "Tyler Durden",
+          "title": "US Intel Reportedly Blames Russia For Serbian TNT Plant Blast As Ukraine War Spillover Fears Mount",
+          "outlet": "Zerohedge.com",
+          "published": "December 20, 2026",
+          "publishedAt": "2026-12-20T06:00:00Z",
+          "link": "https://www.zerohedge.com/geopolitical/cyberattack-hitting-polands-energy-giant-mysterious-explosions-eu-defense-plans-has",
+          "citation": "(U) Tyler Durden. \"US Intel Reportedly Blames Russia For Serbian TNT Plant Blast As Ukraine War Spillover Fears Mount.\" Zerohedge.com, December 20, 2026. https://www.zerohedge.com/geopolitical/cyberattack-hitting-polands-energy-giant-mysterious-explosions-eu-defense-plans-has. Accessed December 21, 2026.",
           "ci_match_patterns": [
             "\\bcyber ?attack\\b"
           ]
@@ -2939,9 +2987,21 @@
     },
     {
       "query": "(Espionage OR \"murder for hire\" OR assassination OR \"finance terrorism\" OR \"material support\") AND (charged OR indictment OR arrested OR plot OR expelled OR diplomat OR \"trade secret\" OR classified)",
-      "count": 12,
+      "count": 13,
       "error": null,
       "articles": [
+        {
+          "author": "ABC News (AU) Staff",
+          "title": "Deadly car explosion in Iran labelled 'targeted assassination'",
+          "outlet": "ABC News (AU)",
+          "published": "December 20, 2026",
+          "publishedAt": "2026-12-20T19:02:13Z",
+          "link": "https://www.abc.net.au/news/2026-12-21/iran-targeted-assassination-car-explosion/107522346",
+          "citation": "(U) ABC News (AU) Staff. \"Deadly car explosion in Iran labelled 'targeted assassination'.\" ABC News (AU), December 20, 2026. https://www.abc.net.au/news/2026-12-21/iran-targeted-assassination-car-explosion/107522346. Accessed December 21, 2026.",
+          "ci_match_patterns": [
+            "\\bassassination\\b"
+          ]
+        },
         {
           "author": "December 20",
           "title": "Articles On: Cross-Strait Dialogue, Nvidia, Espionage Allegations, Rare Earths and Chip Controls, EU Trade, Research Security, Trump-Xi Diplomacy, and UK-China Relations",
@@ -3092,9 +3152,21 @@
     },
     {
       "query": "(\"Russian intelligence\" OR GRU OR FSB OR SVR) AND (charged OR plot OR arrest OR sabotage OR surveillance)",
-      "count": 35,
+      "count": 36,
       "error": null,
       "articles": [
+        {
+          "author": "Mark Tanos, Mark TanosMTanoshttps://api.dailycaller.com/static/default-author.pngmarktanosdc@gmail.com , Mark Tanos",
+          "title": "Russia Reportedly Behind Massive Blast At European Explosives Factory",
+          "outlet": "The Daily Caller",
+          "published": "December 20, 2026",
+          "publishedAt": "2026-12-20T19:38:34Z",
+          "link": "https://dailycaller.com/2026/12/20/us-intelligence-russia-gru-serbia-explosives-factory-blastsrussia-reportedly-behind-massive-blast-at-european-explosives-factory/",
+          "citation": "(U) Mark Tanos, Mark TanosMTanoshttps://api.dailycaller.com/static/default-author.pngmarktanosdc@gmail.com , Mark Tanos. \"Russia Reportedly Behind Massive Blast At European Explosives Factory.\" The Daily Caller, December 20, 2026. https://dailycaller.com/2026/12/20/us-intelligence-russia-gru-serbia-explosives-factory-blastsrussia-reportedly-behind-massive-blast-at-european-explosives-factory/. Accessed December 21, 2026.",
+          "ci_match_patterns": [
+            "\\bgru\\b"
+          ]
+        },
         {
           "author": "Michael Weiss",
           "title": "A Deadly Attack in Serbia Fits a Pattern",
@@ -3547,6 +3619,18 @@
       "error": null,
       "articles": [
         {
+          "author": "ABC News (AU) Staff",
+          "title": "Deadly car explosion in Iran labelled 'targeted assassination'",
+          "outlet": "ABC News (AU)",
+          "published": "December 20, 2026",
+          "publishedAt": "2026-12-20T19:02:13Z",
+          "link": "https://www.abc.net.au/news/2026-12-21/iran-targeted-assassination-car-explosion/107522346",
+          "citation": "(U) ABC News (AU) Staff. \"Deadly car explosion in Iran labelled 'targeted assassination'.\" ABC News (AU), December 20, 2026. https://www.abc.net.au/news/2026-12-21/iran-targeted-assassination-car-explosion/107522346. Accessed December 21, 2026.",
+          "ci_match_patterns": [
+            "\\bassassination\\b"
+          ]
+        },
+        {
           "author": "Jessica Lyons",
           "title": "Never-before-seen cyberweapon used in US water system attacks",
           "outlet": "Theregister.com",
@@ -3701,18 +3785,6 @@
           "ci_match_patterns": [
             "\\biranian intelligence\\b"
           ]
-        },
-        {
-          "author": "Israelnationalnews.com Staff",
-          "title": "Suspicious package sparks alert at British base housing US and NATO intelligence",
-          "outlet": "Israelnationalnews.com",
-          "published": "December 2, 2026",
-          "publishedAt": "2026-12-02T01:08:28Z",
-          "link": "https://www.israelnationalnews.com/news/437611",
-          "citation": "(U) Israelnationalnews.com Staff. \"Suspicious package sparks alert at British base housing US and NATO intelligence.\" Israelnationalnews.com, December 2, 2026. https://www.israelnationalnews.com/news/437611. Accessed December 21, 2026.",
-          "ci_match_patterns": [
-            "\\bsuspicious package\\b"
-          ]
         }
       ]
     },
@@ -3721,6 +3793,18 @@
       "count": 25,
       "error": null,
       "articles": [
+        {
+          "author": "Mark Tanos, Mark TanosMTanoshttps://api.dailycaller.com/static/default-author.pngmarktanosdc@gmail.com , Mark Tanos",
+          "title": "Russia Reportedly Behind Massive Blast At European Explosives Factory",
+          "outlet": "The Daily Caller",
+          "published": "December 20, 2026",
+          "publishedAt": "2026-12-20T19:38:34Z",
+          "link": "https://dailycaller.com/2026/12/20/us-intelligence-russia-gru-serbia-explosives-factory-blastsrussia-reportedly-behind-massive-blast-at-european-explosives-factory/",
+          "citation": "(U) Mark Tanos, Mark TanosMTanoshttps://api.dailycaller.com/static/default-author.pngmarktanosdc@gmail.com , Mark Tanos. \"Russia Reportedly Behind Massive Blast At European Explosives Factory.\" The Daily Caller, December 20, 2026. https://dailycaller.com/2026/12/20/us-intelligence-russia-gru-serbia-explosives-factory-blastsrussia-reportedly-behind-massive-blast-at-european-explosives-factory/. Accessed December 21, 2026.",
+          "ci_match_patterns": [
+            "\\bgru\\b"
+          ]
+        },
         {
           "author": "Michael Weiss",
           "title": "A Deadly Attack in Serbia Fits a Pattern",
@@ -4011,21 +4095,6 @@
           "citation": "(U) ABC News (AU) Staff. \"Serbian government not ruling out sabotage after deadly explosion.\" ABC News (AU), December 13, 2026. https://www.abc.net.au/news/2026-12-13/what-we-know-serbia-prva-iskra-explosion-why-it-matters/107493994. Accessed December 21, 2026.",
           "ci_match_patterns": [
             "\\bsabotage\\b"
-          ]
-        },
-        {
-          "author": "intelNews",
-          "title": "Germany formally charges two with helping plan Russian assassination plot",
-          "outlet": "Intelnews.org",
-          "published": "December 12, 2026",
-          "publishedAt": "2026-12-12T02:57:00Z",
-          "link": "https://intelnews.org/2026/12/11/01-3473/",
-          "citation": "(U) intelNews. \"Germany formally charges two with helping plan Russian assassination plot.\" Intelnews.org, December 12, 2026. https://intelnews.org/2026/12/11/01-3473/. Accessed December 21, 2026.",
-          "ci_match_patterns": [
-            "\\bassassination\\b",
-            "\\b(charg(e|es|ed)|indictment|arrest(ed|s)?)\\b.*\\b(russian|china|chinese|iran|iranian)\\b.*\\b(plot|plots|assassination|murder)\\b",
-            "\\b(russian|china|chinese|iran|iranian)\\b.*\\b(charg(e|es|ed)|indictment)\\b.*\\b(plot|plots|assassination|murder)\\b",
-            "\\bassassination plots?\\b"
           ]
         }
       ]

@@ -1,0 +1,13 @@
+{
+  "pulled_at_utc": "2026-12-22T17:28:22Z",
+  "accessed": "December 22, 2026",
+  "filtered_at_utc": "2026-12-22T17:33:38Z",
+  "filter": "manual_title_review_terrorism_or_CI",
+  "source_file": "newspull_merged.json",
+  "source_article_count": 0,
+  "article_count": 0,
+  "dropped_count": 0,
+  "term_count": 0,
+  "note": "Title-only CI/terrorism screen. Transactional contract/award/market pieces excluded. Biztoc dropped.",
+  "results": []
+}
